@@ -1,0 +1,302 @@
+[
+ {
+  "id": "arabica",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "rumors",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "gregorius",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "atticlab",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "voyage",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "moon",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "lumiere",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "yushan",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "dingmu",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "volcan",
+  "url": "https://cafevolcan.com/",
+  "type": "web",
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "bathe",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "bigsur",
+  "url": "https://bigsurcafe.com/pages/about",
+  "type": "web",
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "softfocus",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "threehalf",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "ops",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "captain",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "asayuki",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "siddhartha",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "dealer",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "roastery",
+  "url": "https://roastery.starbucks.com.cn/",
+  "type": "web",
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "manner",
+  "url": "https://www.wearemanner.com/",
+  "type": "web",
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "coffeespot",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "page",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "gms",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "luckydraw",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "dorino",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "arecoffee",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "oaks19",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "cancompany",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "miaclement",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "bluebottle",
+  "url": "https://www.bluebottlecoffee.com.cn/",
+  "type": "web",
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "radar",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "blacksheep",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "liveliness",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "cunkou",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "omnibus",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "always",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "horiguchi",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "yuanli",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "sweetback",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "goat",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "hawside",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "aftertaste",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "stop",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "blatage",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "brewisland",
+  "url": "https://brewislandcoffee.com/zh/",
+  "type": "web",
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "baima",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "core",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "tuanzi",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ },
+ {
+  "id": "tictactoe",
+  "url": null,
+  "type": null,
+  "checked": "2026-11-20"
+ }
+]

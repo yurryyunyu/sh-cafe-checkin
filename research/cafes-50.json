@@ -1,0 +1,1321 @@
+[
+  {
+    "id": "arabica",
+    "region": "city",
+    "short": "% Arabica 武康路",
+    "name": "% Arabica（武康庭）",
+    "en": "% Arabica Wukang Road",
+    "district": "徐汇区",
+    "address": "徐汇区武康路376号武康庭1层",
+    "lat": 31.208773,
+    "lng": 121.434459,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "京都品牌",
+      "中国内地首店"
+    ],
+    "blurb": "京都 % Arabica 在中国内地的第一家店，藏在武康路武康庭（Ferguson Lane）后院。",
+    "amapRating": "4.4",
+    "hours": "周一至周日 09:00–18:00",
+    "amap": "https://uri.amap.com/marker?position=121.439081,31.206905&name=%25%20Arabica%EF%BC%88%E6%AD%A6%E5%BA%B7%E5%BA%AD%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://worldcoffeemap.com/reviews/shanghai",
+      "https://coffeemap.city/zh/shop/arabica-hu-nan"
+    ],
+    "dianping": "98535546"
+  },
+  {
+    "id": "rumors",
+    "region": "city",
+    "short": "Rumors 鲁马滋",
+    "name": "Rumors Coffee 鲁马滋咖啡",
+    "en": "Rumors Coffee",
+    "district": "徐汇区",
+    "address": "徐汇区湖南路9号甲(近上海图书馆)",
+    "lat": 31.210097,
+    "lng": 121.437728,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "自家烘焙",
+      "日式手冲"
+    ],
+    "blurb": "2010 年开业的老牌精品店，中日夫妇经营，常备约 30 款自家烘焙豆，主打日式手冲。",
+    "amapRating": "4.6",
+    "hours": "周一至周日 11:00–19:30",
+    "amap": "https://uri.amap.com/marker?position=121.442344,31.208225&name=Rumors%20Coffee%20%E9%B2%81%E9%A9%AC%E6%BB%8B%E5%92%96%E5%95%A1&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://www.tatlerasia.com/dining/drinks/cafe-coffee-shops-shanghai-zh-hant",
+      "https://archive.shine.cn/news/A-taste-of-home-a-world-away-discovering-Shanghais-coffee-culture/shdaily.shtml",
+      "https://coffeemap.city/zh/shop/rumors-coffeelu-ma-zi-ka-fei-hu-nan"
+    ],
+    "dianping": "4677586"
+  },
+  {
+    "id": "gregorius",
+    "region": "city",
+    "short": "Gregorius SHADE",
+    "name": "Gregorius SHADE",
+    "en": "Gregorius SHADE",
+    "district": "徐汇区",
+    "address": "徐汇区安福路53号(常熟路地铁站8号口步行300米)",
+    "lat": 31.216668,
+    "lng": 121.44249,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "美式复古",
+      "安福路"
+    ],
+    "blurb": "安福路上的美式复古咖啡店，店主是 vintage 爱好者；Tatler、Vogue 都提到招牌「木星 Dirty」。",
+    "amapRating": "4.7",
+    "hours": "周一至周日 10:00–18:00",
+    "amap": "https://uri.amap.com/marker?position=121.447097,31.214790&name=Gregorius%20SHADE&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://www.tatlerasia.com/dining/drinks/cafe-coffee-shops-shanghai-zh-hant",
+      "https://www.voguehk.com/zh/article/art-lifestyle/shanghai-cafe/",
+      "https://coffeemap.city/zh/shop/gregorius-shade-hu-nan"
+    ],
+    "dianping": "587357260"
+  },
+  {
+    "id": "atticlab",
+    "region": "city",
+    "short": "AtticLab",
+    "name": "AtticLab 阁楼手冲",
+    "en": "AtticLab",
+    "district": "徐汇区",
+    "address": "徐汇区武康路98号",
+    "lat": 31.213811,
+    "lng": 121.435824,
+    "coordSource": "高德「武康路98号」地址点 (GCJ-02→WGS84)",
+    "approx": "门牌地址点",
+    "tags": [
+      "手冲",
+      "老洋房阁楼"
+    ],
+    "blurb": "穿过武康路、爬上种满花草的楼梯，在老洋房阁楼里的手冲空间。",
+    "amapRating": null,
+    "hours": null,
+    "amap": "https://uri.amap.com/marker?position=121.440444,31.211943&name=AtticLab%20%E9%98%81%E6%A5%BC%E6%89%8B%E5%86%B2&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260206A02VCO00",
+      "https://www.wingontravel.com/discovery/restaurant-154299495"
+    ],
+    "dianping": "l3UIUqtMRI9eLXZI"
+  },
+  {
+    "id": "voyage",
+    "region": "city",
+    "short": "Voyage",
+    "name": "VOYAGE COFFEE（永嘉路）",
+    "en": "Voyage Coffee",
+    "district": "徐汇区",
+    "address": "徐汇区永嘉路502号",
+    "lat": 31.208027,
+    "lng": 121.448143,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "意式",
+      "永嘉路"
+    ],
+    "blurb": "永嘉路上的小店，企鹅吃喝指南 2025 年推荐它的意式。",
+    "amapRating": "4.7",
+    "hours": "周一至周日 09:30–17:30",
+    "amap": "https://uri.amap.com/marker?position=121.452736,31.206135&name=VOYAGE%20COFFEE%EF%BC%88%E6%B0%B8%E5%98%89%E8%B7%AF%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20250329A04AOL00",
+      "https://coffeemap.city/zh/shop/voyage-coffee-yue-yang"
+    ],
+    "dianping": "982280426"
+  },
+  {
+    "id": "moon",
+    "region": "city",
+    "short": "月球咖啡",
+    "name": "月球咖啡（永嘉路）",
+    "en": "Moon Coffee",
+    "district": "徐汇区",
+    "address": "徐汇区永嘉路527弄1号",
+    "lat": 31.207218,
+    "lng": 121.446296,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "自家烘焙",
+      "社区小店"
+    ],
+    "blurb": "上海本土独立咖啡品牌，专注自家烘焙精品豆；有多家店，这里收录高德上的永嘉路 527 弄店。",
+    "amapRating": "4.6",
+    "hours": "周一至周日 09:30–19:00",
+    "amap": "https://uri.amap.com/marker?position=121.450894,31.205329&name=%E6%9C%88%E7%90%83%E5%92%96%E5%95%A1%EF%BC%88%E6%B0%B8%E5%98%89%E8%B7%AF%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://www.gafei.com/kafeibiji-53307",
+      "https://coffeemap.city/zh/shop/yue-qiu-ka-fei-yue-yang"
+    ],
+    "dianping": "94305266"
+  },
+  {
+    "id": "lumiere",
+    "region": "city",
+    "short": "珈琲光景",
+    "name": "珈琲光景 Cafe Lumière",
+    "en": "Cafe Lumière",
+    "district": "徐汇区",
+    "address": "徐汇区淮海中路1640-3号",
+    "lat": 31.209436,
+    "lng": 121.438544,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "意式",
+      "淮海中路"
+    ],
+    "blurb": "淮海中路西段的小店，企鹅吃喝指南 2025 年推荐它的意式。",
+    "amapRating": "4.5",
+    "hours": "周一至周日 08:30–18:30",
+    "amap": "https://uri.amap.com/marker?position=121.443158,31.207562&name=%E7%8F%88%E7%90%B2%E5%85%89%E6%99%AF%20Cafe%20Lumi%C3%A8re&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20250329A04AOL00",
+      "https://coffeemap.city/zh/shop/jia-bei-guang-jingcafe-lumiere-hu-nan"
+    ],
+    "dianping": "katHXbVXOnNtE8Kv"
+  },
+  {
+    "id": "yushan",
+    "region": "city",
+    "short": "雨山咖啡",
+    "name": "雨山咖啡（吴兴路店）",
+    "en": "Yushan Coffee",
+    "district": "徐汇区",
+    "address": "徐汇区吴兴路26号(上海图书馆地铁站3号口步行350米)",
+    "lat": 31.207454,
+    "lng": 121.437316,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "十年老店",
+      "SOE 意式"
+    ],
+    "blurb": "坚持了十多年的日常好咖啡：4 支经典产区 SOE 意式豆，从浅烘到深烘；吴兴路店空间更舒适。",
+    "amapRating": "4.5",
+    "hours": "周一至周日 10:00–18:00",
+    "amap": "https://uri.amap.com/marker?position=121.441932,31.205580&name=%E9%9B%A8%E5%B1%B1%E5%92%96%E5%95%A1%EF%BC%88%E5%90%B4%E5%85%B4%E8%B7%AF%E5%BA%97%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260206A02VCO00",
+      "https://coffeemap.city/zh/shop/yu-shan-ka-fei-hu-nan"
+    ],
+    "dianping": "H2yuq55LbscApFSR"
+  },
+  {
+    "id": "dingmu",
+    "region": "city",
+    "short": "酊暮",
+    "name": "酊暮 Coffee Laboratory",
+    "en": "Dingmu Coffee Laboratory",
+    "district": "长宁区",
+    "address": "长宁区平武路38号(平武Space)2楼203B",
+    "lat": 31.210447,
+    "lng": 121.425457,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "omakase",
+      "周四至周日"
+    ],
+    "blurb": "平武 SPACE 二楼的咖啡实验室，意式、手冲之外还有 omakase 套餐；目前周四至周日营业。",
+    "amapRating": "4.4",
+    "hours": "周四至周日 12:00–17:00",
+    "amap": "https://uri.amap.com/marker?position=121.430092,31.208590&name=%E9%85%8A%E6%9A%AE%20Coffee%20Laboratory&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20250329A04AOL00",
+      "https://coffeemap.city/zh/shop/ding-mu-coffee-laboratory-hu-nan"
+    ],
+    "dianping": "1434161025"
+  },
+  {
+    "id": "volcan",
+    "region": "richmond",
+    "short": "Café del Volcán",
+    "name": "Café del Volcán 火山咖啡",
+    "en": "Café del Volcán",
+    "district": "徐汇区",
+    "address": "徐汇区永康路25号",
+    "lat": 31.212994,
+    "lng": 121.454348,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "烘焙商",
+      "危地马拉庄园"
+    ],
+    "blurb": "在上海烘焙自家庄园的豆子：危地马拉 Faldas del Volcán，同一家族经营 120 多年。",
+    "amapRating": "4.6",
+    "hours": "周一至周日 09:00–19:00",
+    "amap": "https://uri.amap.com/marker?position=121.458927,31.211091&name=Caf%C3%A9%20del%20Volc%C3%A1n%20%E7%81%AB%E5%B1%B1%E5%92%96%E5%95%A1&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://cafevolcan.com/",
+      "https://worldcoffeemap.com/reviews/shanghai",
+      "https://coffeemap.city/zh/shop/cafe-del-volcan-huai-hai"
+    ],
+    "dianping": "6210774"
+  },
+  {
+    "id": "bathe",
+    "region": "richmond",
+    "short": "BATHE",
+    "name": "BATHE COFFEE（永康路）",
+    "en": "Bathe Coffee",
+    "district": "徐汇区",
+    "address": "徐汇区永康路70号",
+    "lat": 31.212906,
+    "lng": 121.453533,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "一豆三喝",
+      "特调"
+    ],
+    "blurb": "时隔六年回到永康路，招牌是「一豆三喝」：同一支豆做奶咖、黑咖和特调；也有含酒精的特调。",
+    "amapRating": "4.6",
+    "hours": "周一至周日 10:00–18:00",
+    "amap": "https://uri.amap.com/marker?position=121.458114,31.211005&name=BATHE%20COFFEE%EF%BC%88%E6%B0%B8%E5%BA%B7%E8%B7%AF%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://archive.shine.cn/news/How-modern-cafes-are-brewing-a-revolution-in-the-city/shdaily.shtml",
+      "https://coffeemap.city/zh/shop/bathe-coffee-huai-hai"
+    ],
+    "dianping": "130828231"
+  },
+  {
+    "id": "bigsur",
+    "region": "richmond",
+    "short": "Big Sur",
+    "name": "BIG SUR COFFEE（永嘉路）",
+    "en": "Big Sur Coffee",
+    "district": "徐汇区",
+    "address": "徐汇区永嘉路277号底层",
+    "lat": 31.211275,
+    "lng": 121.454837,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "烘焙商",
+      "瑰夏"
+    ],
+    "blurb": "2016 年起在上海烘豆，极浅烘，直接贸易的巴拿马瑰夏和埃塞批次是看家本领。",
+    "amapRating": "4.7",
+    "hours": "周一 12:00–19:00；周二至周日 09:00–19:00",
+    "amap": "https://uri.amap.com/marker?position=121.459415,31.209370&name=BIG%20SUR%20COFFEE%EF%BC%88%E6%B0%B8%E5%98%89%E8%B7%AF%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://bigsurcafe.com/pages/about",
+      "https://worldcoffeemap.com/reviews/shanghai",
+      "https://coffeemap.city/zh/shop/big-sur-coffee-yin-yue"
+    ]
+  },
+  {
+    "id": "softfocus",
+    "region": "richmond",
+    "short": "纽巷",
+    "name": "纽巷咖啡 SOFTFOCUS",
+    "en": "Softfocus Coffee",
+    "district": "徐汇区",
+    "address": "徐汇区天平路街道襄阳南路500号巴黎时韵2511室",
+    "lat": 31.207543,
+    "lng": 121.453239,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "只开周末",
+      "25 楼"
+    ],
+    "blurb": "开在写字楼 25 楼、只在周末营业的自烘焙工作室，几乎每周都换新豆；窗外是梧桐区。",
+    "amapRating": "4.6",
+    "hours": "周六至周日 10:00–17:00",
+    "amap": "https://uri.amap.com/marker?position=121.457820,31.205640&name=%E7%BA%BD%E5%B7%B7%E5%92%96%E5%95%A1%20SOFTFOCUS&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://www.sohu.com/a/877121125_113612",
+      "https://news.qq.com/rain/a/20260206A02VCO00",
+      "https://coffeemap.city/zh/shop/niu-xiang-ka-fei-yin-yue"
+    ],
+    "dianping": "G8hWo6Sso68tXZQC"
+  },
+  {
+    "id": "threehalf",
+    "region": "richmond",
+    "short": "3½",
+    "name": "3½ 三又二分之一",
+    "en": "3½ Coffee",
+    "district": "徐汇区",
+    "address": "徐汇区太原路305弄1-10号太原路305弄",
+    "lat": 31.20476,
+    "lng": 121.451586,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "意式",
+      "极浅烘"
+    ],
+    "blurb": "O.P.S. 团队的意式店。名字来自意式比赛的评分：3 分是好，3½ 是再好一点。",
+    "amapRating": "4.7",
+    "hours": "周一至周日 09:00–18:00",
+    "amap": "https://uri.amap.com/marker?position=121.456171,31.202860&name=3%C2%BD%20%E4%B8%89%E5%8F%88%E4%BA%8C%E5%88%86%E4%B9%8B%E4%B8%80&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://www.tatlerasia.com/dining/drinks/cafe-coffee-shops-shanghai-zh-hant",
+      "https://archive.shine.cn/news/A-taste-of-home-a-world-away-discovering-Shanghais-coffee-culture/shdaily.shtml",
+      "https://coffeemap.city/zh/shop/3-san-you-er-fen-zhi-yi-zhao-jia"
+    ]
+  },
+  {
+    "id": "ops",
+    "region": "richmond",
+    "short": "O.P.S.",
+    "name": "O.P.S. CAFE（太原路）",
+    "en": "O.P.S. Cafe",
+    "district": "徐汇区",
+    "address": "徐汇区太原路177弄1号临(近建国西路)",
+    "lat": 31.207516,
+    "lng": 121.450744,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "创意特调",
+      "季节菜单"
+    ],
+    "blurb": "上海创意特调的先锋，季节菜单常换，两位创始人都是竞赛级选手和赛事感官评审。",
+    "amapRating": "4.8",
+    "hours": "周一至周日 10:00–18:00",
+    "amap": "https://uri.amap.com/marker?position=121.455332,31.205619&name=O.P.S.%20CAFE%EF%BC%88%E5%A4%AA%E5%8E%9F%E8%B7%AF%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260206A02VCO00",
+      "https://www.yeeyi.com/news/details/3240274/",
+      "https://coffeemap.city/zh/shop/o-p-s-cafe-heng-shan"
+    ],
+    "dianping": "93378921"
+  },
+  {
+    "id": "captain",
+    "region": "richmond",
+    "short": "乔治队长",
+    "name": "Captain George 风味博物馆",
+    "en": "Captain George Flavor Museum",
+    "district": "徐汇区",
+    "address": "徐汇区太原路236号",
+    "lat": 31.205948,
+    "lng": 121.450948,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "世界冠军",
+      "比赛手冲室"
+    ],
+    "blurb": "2025 世界咖啡冲煮大赛（WBrC）冠军彭近洋「乔治队长」的店，设有比赛级手冲室。",
+    "amapRating": "4.8",
+    "hours": "周一至周日 10:00–19:00",
+    "amap": "https://uri.amap.com/marker?position=121.455535,31.204050&name=Captain%20George%20%E9%A3%8E%E5%91%B3%E5%8D%9A%E7%89%A9%E9%A6%86&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://www.prnasia.com/story/490632-1.shtml",
+      "https://worldcoffeemap.com/reviews/shanghai",
+      "https://coffeemap.city/zh/shop/captaingeorgefeng-wei-bo-wu-guan-yue-yang"
+    ]
+  },
+  {
+    "id": "asayuki",
+    "region": "richmond",
+    "short": "浅行深作",
+    "name": "浅行深作咖啡坊",
+    "en": "Asayuki Fukasaku Coffee",
+    "district": "徐汇区",
+    "address": "徐汇区太原路315-2号",
+    "lat": 31.204425,
+    "lng": 121.451558,
+    "coordSource": "coffeemap.city 相邻门牌（太原路315-3号 i17 CAFE）",
+    "approx": "相邻门牌",
+    "tags": [
+      "法兰绒手冲",
+      "日式"
+    ],
+    "blurb": "日式咖啡屋，自家烘焙、以中深烘为主，用法兰绒滤布手冲；新店在太原路 315-2 号。",
+    "amapRating": null,
+    "hours": null,
+    "amap": "https://uri.amap.com/marker?position=121.456143,31.202524&name=%E6%B5%85%E8%A1%8C%E6%B7%B1%E4%BD%9C%E5%92%96%E5%95%A1%E5%9D%8A&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://worldcoffeemap.com/reviews/shanghai",
+      "https://news.qq.com/rain/a/20260206A02VCO00",
+      "https://www.sina.cn/news/detail/5251360129287268.html"
+    ],
+    "dianping": "1843067298"
+  },
+  {
+    "id": "siddhartha",
+    "region": "richmond",
+    "short": "悉达多",
+    "name": "悉达多咖啡工作室",
+    "en": "Siddhartha Coffee Studio",
+    "district": "徐汇区",
+    "address": "徐汇区建国西路395弄小区门口内右边第一楼302",
+    "lat": 31.205639,
+    "lng": 121.449692,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "日式手冲",
+      "需上楼"
+    ],
+    "blurb": "居民楼三楼的日式手冲屋，三只 Kono 滤杯一字排开，从极浅烘到极深烘都有。",
+    "amapRating": "4.6",
+    "hours": "周四至周日 12:00–18:00",
+    "amap": "https://uri.amap.com/marker?position=121.454282,31.203743&name=%E6%82%89%E8%BE%BE%E5%A4%9A%E5%92%96%E5%95%A1%E5%B7%A5%E4%BD%9C%E5%AE%A4&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://www.sohu.com/a/877121125_113612",
+      "https://www.thepaper.cn/newsDetail_forward_30385565",
+      "https://coffeemap.city/zh/shop/xi-da-duo-ka-fei-gong-zuo-shi-yue-yang"
+    ]
+  },
+  {
+    "id": "dealer",
+    "region": "richmond",
+    "short": "咖啡丢了",
+    "name": "COFFEE DEALER 咖啡丢了",
+    "en": "Coffee Dealer",
+    "district": "徐汇区",
+    "address": "徐汇区建国西路310号",
+    "lat": 31.206995,
+    "lng": 121.453286,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "意式",
+      "建国西路"
+    ],
+    "blurb": "建国西路上的小店，企鹅吃喝指南 2025 年推荐它的意式。",
+    "amapRating": "4.6",
+    "hours": "周一至周日 10:00–19:00",
+    "amap": "https://uri.amap.com/marker?position=121.457867,31.205092&name=COFFEE%20DEALER%20%E5%92%96%E5%95%A1%E4%B8%A2%E4%BA%86&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20250329A04AOL00",
+      "https://coffeemap.city/zh/shop/coffeedealerka-fei-diu-le-zhao-jia"
+    ],
+    "dianping": "1824949876"
+  },
+  {
+    "id": "roastery",
+    "region": "northmel",
+    "short": "臻选烘焙工坊",
+    "name": "星巴克臻选上海烘焙工坊",
+    "en": "Starbucks Reserve Roastery Shanghai",
+    "district": "静安区",
+    "address": "静安区南京西路789号兴业太古汇N110-N201",
+    "lat": 31.231359,
+    "lng": 121.457616,
+    "coordSource": "coffeemap.city 同一商场（兴业太古汇）",
+    "approx": "同一商场",
+    "tags": [
+      "烘焙工坊",
+      "地标"
+    ],
+    "blurb": "南京西路兴业太古汇里的两层烘焙工坊，可以看到从烘豆到出杯的整个过程。",
+    "amapRating": null,
+    "hours": null,
+    "amap": "https://uri.amap.com/marker?position=121.462188,31.229458&name=%E6%98%9F%E5%B7%B4%E5%85%8B%E8%87%BB%E9%80%89%E4%B8%8A%E6%B5%B7%E7%83%98%E7%84%99%E5%B7%A5%E5%9D%8A&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://roastery.starbucks.com.cn/en/",
+      "https://news.qq.com/rain/a/20260408A06EJF00"
+    ],
+    "dianping": "91629192"
+  },
+  {
+    "id": "manner",
+    "region": "northmel",
+    "short": "Manner 南阳路",
+    "name": "Manner Coffee（南阳路 205 号窗口）",
+    "en": "Manner Coffee Nanyang Rd",
+    "district": "静安区",
+    "address": "静安区南阳路205号",
+    "lat": 31.229439,
+    "lng": 121.44566,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "本土品牌原点",
+      "窗口店"
+    ],
+    "blurb": "本土品牌 Manner 从南阳路一个 2 平米的袖珍门头起家；这里是那家窗口店。",
+    "amapRating": "4.5",
+    "hours": "周一至周日 07:00–17:00",
+    "amap": "https://uri.amap.com/marker?position=121.450261,31.227562&name=Manner%20Coffee%EF%BC%88%E5%8D%97%E9%98%B3%E8%B7%AF%20205%20%E5%8F%B7%E7%AA%97%E5%8F%A3%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260408A06EJF00",
+      "https://www.wearemanner.com/",
+      "https://coffeemap.city/zh/shop/manner-coffee-205hao-chuang-kou"
+    ],
+    "dianping": "G71ih0Jmnq9QMUnD"
+  },
+  {
+    "id": "coffeespot",
+    "region": "northmel",
+    "short": "Coffee Spot",
+    "name": "Coffee Spot（北京西路 838 弄）",
+    "en": "Coffee Spot",
+    "district": "静安区",
+    "address": "静安区北京西路838弄4号(南京西路地铁站1号口步行320米)",
+    "lat": 31.233928,
+    "lng": 121.454735,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "一豆三喝",
+      "门卫室改造"
+    ],
+    "blurb": "藏在小区里、由门卫室改造的小店，主打「一豆三喝」，曾拿下企鹅咖啡榜单第一。",
+    "amapRating": "4.6",
+    "hours": "周一至周日 10:00–18:00",
+    "amap": "https://uri.amap.com/marker?position=121.459315,31.232034&name=Coffee%20Spot%EF%BC%88%E5%8C%97%E4%BA%AC%E8%A5%BF%E8%B7%AF%20838%20%E5%BC%84%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://www.tatlerasia.com/dining/drinks/cafe-coffee-shops-shanghai-zh-hant",
+      "https://www.voguehk.com/zh/article/art-lifestyle/shanghai-cafe/",
+      "https://news.qq.com/rain/a/20260408A06EJF00",
+      "https://coffeemap.city/zh/shop/coffeespot-huai-hai"
+    ]
+  },
+  {
+    "id": "page",
+    "region": "northmel",
+    "short": "page coffee",
+    "name": "page coffee",
+    "en": "page coffee",
+    "district": "静安区",
+    "address": "静安区陕西北路495号",
+    "lat": 31.23309,
+    "lng": 121.4479,
+    "coordSource": "OpenStreetMap node/6557306277 (page coffee, 陕西北路495号)",
+    "approx": null,
+    "tags": [
+      "硬核菜单",
+      "何东旧居旁"
+    ],
+    "blurb": "何东旧居旁的小绿门，进店是一张十分硬核的菜单。",
+    "amapRating": "4.6",
+    "hours": null,
+    "amap": "https://uri.amap.com/marker?position=121.452497,31.231210&name=page%20coffee&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260206A02VCO00",
+      "https://news.qq.com/rain/a/20260408A06EJF00",
+      "https://www.yeeyi.com/news/details/3240274/"
+    ]
+  },
+  {
+    "id": "gms",
+    "region": "northmel",
+    "short": "GMS",
+    "name": "GMS coffee lab",
+    "en": "GMS Coffee Lab",
+    "district": "静安区",
+    "address": "静安区陕西北路143号(南京西路地铁站12号口步行470米)",
+    "lat": 31.228047,
+    "lng": 121.451321,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "手冲",
+      "陕西北路"
+    ],
+    "blurb": "陕西北路上的咖啡小店，在企鹅吃喝指南 2026 静安咖啡手册里。",
+    "amapRating": "4.5",
+    "hours": "周一、周三至周日 10:00–18:30；周二 12:30–18:30",
+    "amap": "https://uri.amap.com/marker?position=121.455909,31.226158&name=GMS%20coffee%20lab&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260408A06EJF00",
+      "https://news.qq.com/rain/a/20250329A04AOL00",
+      "https://coffeemap.city/zh/shop/gms-coffee-lab-huai-hai"
+    ]
+  },
+  {
+    "id": "luckydraw",
+    "region": "northmel",
+    "short": "有容乃大",
+    "name": "有容乃大 LuckyDraw",
+    "en": "LuckyDraw Coffee",
+    "district": "静安区",
+    "address": "静安区北京西路1622号(静安寺地铁站出入口步行470米)",
+    "lat": 31.228285,
+    "lng": 121.440468,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "烘焙商",
+      "高性价比"
+    ],
+    "blurb": "从张园小店长成全国知名的烘焙品牌；豆单丰富，意式性价比高，2019 年企鹅咖啡榜单首冠。",
+    "amapRating": "4.7",
+    "hours": "周六至周日 08:30–18:30；周一至周五 08:30–17:30",
+    "amap": "https://uri.amap.com/marker?position=121.445080,31.226417&name=%E6%9C%89%E5%AE%B9%E4%B9%83%E5%A4%A7%20LuckyDraw&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260206A02VCO00",
+      "https://news.qq.com/rain/a/20260408A06EJF00",
+      "https://www.yeeyi.com/news/details/3240274/",
+      "https://coffeemap.city/zh/shop/you-rong-nai-daluckydraw-jing-an"
+    ],
+    "dianping": "k1S8UDo60FhHs40F"
+  },
+  {
+    "id": "dorino",
+    "region": "northmel",
+    "short": "D.ORINO",
+    "name": "D.ORINO COFFEE",
+    "en": "D.ORINO Coffee",
+    "district": "静安区",
+    "address": "静安区康定路833号(昌平路地铁站3号口步行380米)",
+    "lat": 31.23307,
+    "lng": 121.436717,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "澳白天花板",
+      "排队"
+    ],
+    "blurb": "被称为「上海澳白天花板」，店主从烘焙到出品亲自负责，单品豆每隔几天就换。",
+    "amapRating": "4.7",
+    "hours": "周二至周六 10:00–16:30",
+    "amap": "https://uri.amap.com/marker?position=121.441337,31.231209&name=D.ORINO%20COFFEE&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260206A02VCO00",
+      "https://news.qq.com/rain/a/20260408A06EJF00",
+      "https://coffeemap.city/zh/shop/d-orino-coffee-cao-jia"
+    ],
+    "dianping": "1728944562"
+  },
+  {
+    "id": "arecoffee",
+    "region": "northmel",
+    "short": "Are Coffee",
+    "name": "Are Coffee Roasters Living Room",
+    "en": "Are Coffee Roasters Living Room",
+    "district": "静安区",
+    "address": "静安区襄阳北路44弄3号",
+    "lat": 31.221275,
+    "lng": 121.449796,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "烘焙商",
+      "黑色铁门"
+    ],
+    "blurb": "襄阳北路 44 弄进门、黑色铁门里的烘焙商「客厅」，意式和手冲都有。",
+    "amapRating": "4.5",
+    "hours": "周二至周日 10:30–18:30",
+    "amap": "https://uri.amap.com/marker?position=121.454387,31.219386&name=Are%20Coffee%20Roasters%20Living%20Room&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260408A06EJF00",
+      "https://news.qq.com/rain/a/20250329A04AOL00",
+      "https://coffeemap.city/zh/shop/are-coffee-roasters-living-room-jing-an"
+    ]
+  },
+  {
+    "id": "oaks19",
+    "region": "northmel",
+    "short": "Oaks 19",
+    "name": "Oaks 19",
+    "en": "Oaks 19",
+    "district": "静安区",
+    "address": "静安区南阳路72-1号",
+    "lat": 31.230369,
+    "lng": 121.447875,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "意式",
+      "omakase"
+    ],
+    "blurb": "南阳路上的小店，企鹅吃喝指南推荐它的意式和 omakase。",
+    "amapRating": "4.6",
+    "hours": "周六至周日 10:00–18:30；周一至周五 08:30–18:00",
+    "amap": "https://uri.amap.com/marker?position=121.452471,31.228488&name=Oaks%2019&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260408A06EJF00",
+      "https://news.qq.com/rain/a/20250329A04AOL00",
+      "https://coffeemap.city/zh/shop/oaks-19-huai-hai"
+    ]
+  },
+  {
+    "id": "cancompany",
+    "region": "northmel",
+    "short": "CAN COMPANY",
+    "name": "CAN COMPANY（延平路）",
+    "en": "Can Company",
+    "district": "静安区",
+    "address": "静安区延平路247号",
+    "lat": 31.232536,
+    "lng": 121.434939,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "特调",
+      "社区店"
+    ],
+    "blurb": "延平路上的社区店，企鹅吃喝指南推荐它的特调。",
+    "amapRating": "4.5",
+    "hours": "周一、周六至周日 09:30–17:30；周二至周五 08:00–17:30",
+    "amap": "https://uri.amap.com/marker?position=121.439562,31.230678&name=CAN%20COMPANY%EF%BC%88%E5%BB%B6%E5%B9%B3%E8%B7%AF%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260408A06EJF00",
+      "https://news.qq.com/rain/a/20250329A04AOL00",
+      "https://coffeemap.city/zh/shop/can-company-cao-jia"
+    ],
+    "dianping": "labOJpzgD0LDQiXR"
+  },
+  {
+    "id": "miaclement",
+    "region": "northmel",
+    "short": "MCB",
+    "name": "Mia&Clément's Brand",
+    "en": "Mia & Clément's Brand (MCB)",
+    "district": "静安区",
+    "address": "静安区愚园路472号",
+    "lat": 31.223966,
+    "lng": 121.435106,
+    "coordSource": "Apple Maps (GCJ-02→WGS84)",
+    "approx": null,
+    "tags": [
+      "五台磨豆机",
+      "河野式手冲"
+    ],
+    "blurb": "配了五台磨豆机的精品店，有浓缩玛奇朵、康宝蓝、小卡布这些少见的小杯，手冲以河野式为主。",
+    "amapRating": null,
+    "hours": null,
+    "amap": "https://uri.amap.com/marker?position=121.439728,31.222104&name=Mia%26Cl%C3%A9ment%27s%20Brand&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260408A06EJF00",
+      "https://news.qq.com/rain/a/20260206A02VCO00",
+      "https://maps.apple.com/place?place-id=H2710I3F994ABAEE9BA"
+    ]
+  },
+  {
+    "id": "bluebottle",
+    "region": "northmel",
+    "short": "蓝瓶 苏州河",
+    "name": "Blue Bottle Coffee 蓝瓶咖啡（裕通店）",
+    "en": "Blue Bottle Coffee Yutong",
+    "district": "静安区",
+    "address": "静安区长安路908号",
+    "lat": 31.244653,
+    "lng": 121.448164,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "中国内地首店",
+      "苏州河畔"
+    ],
+    "blurb": "2022 年 2 月 25 日开业的蓝瓶咖啡中国内地首店，在苏州河畔的清水红砖老建筑里。",
+    "amapRating": "4.7",
+    "hours": "周一至周日 08:00–19:00",
+    "amap": "https://uri.amap.com/marker?position=121.452761,31.242778&name=Blue%20Bottle%20Coffee%20%E8%93%9D%E7%93%B6%E5%92%96%E5%95%A1%EF%BC%88%E8%A3%95%E9%80%9A%E5%BA%97%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://www.nestle.com.cn/media/pressreleases/20220225-blue-bottle-coffee-opens-its-first-cafe-in-mainland-china",
+      "https://news.qq.com/rain/a/20260408A06EJF00",
+      "https://coffeemap.city/zh/shop/blue-bottle-coffeelan-ping-ka-fei-chang-an"
+    ],
+    "dianping": "543050760"
+  },
+  {
+    "id": "radar",
+    "region": "brunswick",
+    "short": "Radar",
+    "name": "RADAR COFFEE（思南路）",
+    "en": "Radar Coffee",
+    "district": "黄浦区",
+    "address": "黄浦区思南路27号(淮海中路地铁站1号口步行230米)",
+    "lat": 31.220436,
+    "lng": 121.461841,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "意式",
+      "手冲"
+    ],
+    "blurb": "2021 年开业半年就拿下企鹅榜单第一，此后一直在榜；门店很小，店主乐于分享萃取参数。",
+    "amapRating": "4.6",
+    "hours": "周一至周五 08:00–16:30；周六至周日 08:00–17:00",
+    "amap": "https://uri.amap.com/marker?position=121.466400,31.218519&name=RADAR%20COFFEE%EF%BC%88%E6%80%9D%E5%8D%97%E8%B7%AF%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260206A02VCO00",
+      "https://www.yeeyi.com/news/details/3240274/",
+      "https://coffeemap.city/zh/shop/radar-coffeeka-fei-huai-hai"
+    ],
+    "dianping": "665595739"
+  },
+  {
+    "id": "blacksheep",
+    "region": "brunswick",
+    "short": "Blacksheep",
+    "name": "BLACKSHEEP ESPRESSO",
+    "en": "Blacksheep Espresso",
+    "district": "黄浦区",
+    "address": "黄浦区茂名南路124号(陕西南路地铁站4号口步行260米)",
+    "lat": 31.217294,
+    "lng": 121.457341,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "SOE",
+      "烘焙商"
+    ],
+    "blurb": "上海早期精品烘焙品牌的原点店，以单一产区意式（SOE）出名，阿芙佳朵顶着一只小羊。",
+    "amapRating": "4.7",
+    "hours": "周一至周日 08:00–18:00",
+    "amap": "https://uri.amap.com/marker?position=121.461912,31.215387&name=BLACKSHEEP%20ESPRESSO&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://worldcoffeemap.com/reviews/shanghai",
+      "https://www.tatlerasia.com/dining/drinks/cafe-coffee-shops-shanghai-zh-hant",
+      "https://coffeemap.city/zh/shop/blacksheep-espresso-huai-hai"
+    ]
+  },
+  {
+    "id": "liveliness",
+    "region": "brunswick",
+    "short": "禧兴",
+    "name": "禧兴 Liveliness coffee shop",
+    "en": "Liveliness Coffee Shop",
+    "district": "黄浦区",
+    "address": "黄浦区重庆南路12号乙",
+    "lat": 31.223043,
+    "lng": 121.466772,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "肯尼亚",
+      "手冲"
+    ],
+    "blurb": "店主深信肯尼亚的潜力，用自己的烘焙和萃取「把肯尼亚做到极致」。",
+    "amapRating": "4.6",
+    "hours": "周一至周五 09:00–18:00；周六至周日 09:00–19:00",
+    "amap": "https://uri.amap.com/marker?position=121.471316,31.221116&name=%E7%A6%A7%E5%85%B4%20Liveliness%20coffee%20shop&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260206A02VCO00",
+      "https://www.yeeyi.com/news/details/3240274/",
+      "https://coffeemap.city/zh/shop/xi-xingliveliness-coffee-shop-huai-hai"
+    ],
+    "dianping": "1613301456"
+  },
+  {
+    "id": "cunkou",
+    "region": "brunswick",
+    "short": "村口大树",
+    "name": "村口大树（长乐路）",
+    "en": "Cunkou Dashu",
+    "district": "黄浦区",
+    "address": "黄浦区长乐路366弄1-32号幸福公寓",
+    "lat": 31.223018,
+    "lng": 121.457325,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "季节特调",
+      "首店"
+    ],
+    "blurb": "上海特调品牌的首店，季节菜单以清澈、果香为主，在企鹅 2025 年度榜单里。",
+    "amapRating": "4.7",
+    "hours": "周一至周日 10:00–18:00",
+    "amap": "https://uri.amap.com/marker?position=121.461897,31.221114&name=%E6%9D%91%E5%8F%A3%E5%A4%A7%E6%A0%91%EF%BC%88%E9%95%BF%E4%B9%90%E8%B7%AF%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://worldcoffeemap.com/reviews/shanghai",
+      "https://news.qq.com/rain/a/20260206A02VCO00",
+      "https://www.thepaper.cn/newsDetail_forward_30587173",
+      "https://coffeemap.city/zh/shop/cun-kou-da-shu-huai-hai"
+    ],
+    "dianping": "916837935"
+  },
+  {
+    "id": "omnibus",
+    "region": "brunswick",
+    "short": "Omnibus",
+    "name": "Omnibus Coffee",
+    "en": "Omnibus Coffee",
+    "district": "黄浦区",
+    "address": "黄浦区云南北路16号",
+    "lat": 31.238599,
+    "lng": 121.470841,
+    "coordSource": "Apple Maps (GCJ-02→WGS84)",
+    "approx": null,
+    "tags": [
+      "手冲豆单",
+      "人民广场"
+    ],
+    "blurb": "人民广场附近的公交车主题小店，约 10 支手冲豆随产季更换，白板上写着每支豆的研磨度和水温。",
+    "amapRating": null,
+    "hours": null,
+    "amap": "https://uri.amap.com/marker?position=121.475374,31.236668&name=Omnibus%20Coffee&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://www.sohu.com/a/877121125_113612",
+      "https://archive.shine.cn/news/How-modern-cafes-are-brewing-a-revolution-in-the-city/shdaily.shtml",
+      "https://maps.apple.com/place?place-id=H2710I3F97B258773E7"
+    ]
+  },
+  {
+    "id": "always",
+    "region": "brunswick",
+    "short": "Always",
+    "name": "Always Coffee Roaster",
+    "en": "Always Coffee Roaster",
+    "district": "黄浦区",
+    "address": "黄浦区九江路501号106室(南京东路地铁站4号口步行100米)",
+    "lat": 31.237531,
+    "lng": 121.477351,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "烘焙商",
+      "外滩"
+    ],
+    "blurb": "外滩附近九江路老建筑里的烘焙商咖啡吧，企鹅吃喝指南推荐它的手冲。",
+    "amapRating": "4.6",
+    "hours": "周一至周五 08:30–18:30；周六至周日 09:30–20:00",
+    "amap": "https://uri.amap.com/marker?position=121.481862,31.235582&name=Always%20Coffee%20Roaster&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://worldcoffeemap.com/reviews/shanghai",
+      "https://news.qq.com/rain/a/20250329A04AOL00",
+      "https://coffeemap.city/zh/shop/always-coffee-roaster-bei-jing"
+    ]
+  },
+  {
+    "id": "horiguchi",
+    "region": "brunswick",
+    "short": "堀口珈琲",
+    "name": "HORIGUCHI COFFEE 堀口珈琲（外滩源）",
+    "en": "Horiguchi Coffee",
+    "district": "黄浦区",
+    "address": "黄浦区圆明园路133号女青年会大楼1层",
+    "lat": 31.243805,
+    "lng": 121.483521,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "日式手冲",
+      "历史建筑"
+    ],
+    "blurb": "东京堀口珈琲在上海的店，开在外滩源女青年会大楼一层；Tatler 称它是第一家海外分店。",
+    "amapRating": "4.6",
+    "hours": "周一至周日 10:00–19:00",
+    "amap": "https://uri.amap.com/marker?position=121.488012,31.241841&name=HORIGUCHI%20COFFEE%20%E5%A0%80%E5%8F%A3%E7%8F%88%E7%90%B2%EF%BC%88%E5%A4%96%E6%BB%A9%E6%BA%90%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://www.tatlerasia.com/dining/drinks/cafe-coffee-shops-shanghai-zh-hant",
+      "https://coffeemap.city/zh/shop/horiguchi-coffeeku-kou-ka-fei-bei-jing"
+    ],
+    "dianping": "97772606"
+  },
+  {
+    "id": "yuanli",
+    "region": "more",
+    "short": "原力飞行",
+    "name": "into the force 原力飞行",
+    "en": "Into the Force",
+    "district": "长宁区",
+    "address": "长宁区愚园路1107号A106(入口位于凤冈路)",
+    "lat": 31.2199,
+    "lng": 121.423439,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "三顿半线下店",
+      "特调"
+    ],
+    "blurb": "三顿半的线下店，在愚园路创邑 SPACE 里，企鹅推荐它的特调。",
+    "amapRating": "4.7",
+    "hours": "周一至周日 10:00–20:00",
+    "amap": "https://uri.amap.com/marker?position=121.428077,31.218050&name=into%20the%20force%20%E5%8E%9F%E5%8A%9B%E9%A3%9E%E8%A1%8C&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20250329A04AOL00",
+      "https://www.xiaoyuzhoufm.com/episode/6823f0ef24f8559346791676",
+      "https://coffeemap.city/zh/shop/into-the-forceyuan-li-fei-xing-zhong-shan"
+    ],
+    "dianping": "1622499955"
+  },
+  {
+    "id": "sweetback",
+    "region": "more",
+    "short": "Sweetback",
+    "name": "SWEETBACK COFFEE",
+    "en": "Sweetback Coffee",
+    "district": "长宁区",
+    "address": "长宁区法华镇路889号",
+    "lat": 31.209462,
+    "lng": 121.414683,
+    "coordSource": "Apple Maps (GCJ-02→WGS84)",
+    "approx": null,
+    "tags": [
+      "社区店",
+      "意式"
+    ],
+    "blurb": "安静居民区里的社区小店，四款意式豆常换，出品稳定；企鹅 2024 年榜单第 4。",
+    "amapRating": null,
+    "hours": null,
+    "amap": "https://uri.amap.com/marker?position=121.419328,31.207614&name=SWEETBACK%20COFFEE&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://www.sohu.com/a/877121125_113612",
+      "https://maps.apple.com/place?place-id=H2710I3F9687FCAC79F"
+    ]
+  },
+  {
+    "id": "goat",
+    "region": "more",
+    "short": "Goat is Dancing",
+    "name": "Goat is Dancing cafe",
+    "en": "Goat is Dancing Cafe",
+    "district": "徐汇区",
+    "address": "徐汇区广元路194号",
+    "lat": 31.200759,
+    "lng": 121.434103,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "一人店",
+      "社区店"
+    ],
+    "blurb": "广元路上像日剧里一样的社区小店，店主一个人、一台 La Marzocco 撑起整家店。",
+    "amapRating": "4.4",
+    "hours": "周一至周日 08:00–19:00",
+    "amap": "https://uri.amap.com/marker?position=121.438724,31.198887&name=Goat%20is%20Dancing%20cafe&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260206A02VCO00",
+      "https://news.qq.com/rain/a/20250329A04AOL00",
+      "https://coffeemap.city/zh/shop/goat-is-dancing-cafe-xu-jia"
+    ]
+  },
+  {
+    "id": "hawside",
+    "region": "more",
+    "short": "Haw Side",
+    "name": "Haw Side Coffee",
+    "en": "Haw Side Coffee",
+    "district": "徐汇区",
+    "address": "徐汇区中山南二路2031-4号",
+    "lat": 31.179682,
+    "lng": 121.437074,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "企鹅年度第一",
+      "爱乐压"
+    ],
+    "blurb": "企鹅吃喝指南 2025 年度上海第一；用爱乐压做浓郁果香的豆子，让口感更圆润。",
+    "amapRating": "4.6",
+    "hours": "周二至周日 11:00–18:30",
+    "amap": "https://uri.amap.com/marker?position=121.441688,31.177795&name=Haw%20Side%20Coffee&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260206A02VCO00",
+      "https://coffeemap.city/zh/shop/haw-side-coffee-long-hua"
+    ]
+  },
+  {
+    "id": "aftertaste",
+    "region": "more",
+    "short": "aftertaste",
+    "name": "aftertaste Coffee（前滩）",
+    "en": "aftertaste Coffee",
+    "district": "浦东新区",
+    "address": "浦东新区江泳路86号W3-102单元（前滩公园巷）",
+    "lat": 31.155561,
+    "lng": 121.468387,
+    "coordSource": "coffeemap.city 同一街区（前滩公园巷 AOKKA）",
+    "approx": "同一街区",
+    "tags": [
+      "手动拉杆意式",
+      "瑰夏"
+    ],
+    "blurb": "前滩的冠军店：一排 Flair 58 手动拉杆做意式，另一侧是手冲吧台；主理人张晓博是爱乐压大赛全球亚军。",
+    "amapRating": null,
+    "hours": null,
+    "amap": "https://uri.amap.com/marker?position=121.472921,31.153596&name=aftertaste%20Coffee%EF%BC%88%E5%89%8D%E6%BB%A9%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://www.sohu.com/a/877121125_113612",
+      "https://archive.shine.cn/news/How-modern-cafes-are-brewing-a-revolution-in-the-city/shdaily.shtml",
+      "https://worldcoffeemap.com/reviews/shanghai"
+    ],
+    "dianping": "642487805"
+  },
+  {
+    "id": "stop",
+    "region": "more",
+    "short": "STOP",
+    "name": "STOP COFFEE（福山路）",
+    "en": "Stop Coffee",
+    "district": "浦东新区",
+    "address": "浦东新区福山路309号1幢临4(世纪大道地铁站6号口步行120米)",
+    "lat": 31.231261,
+    "lng": 121.524964,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "陆家嘴",
+      "手冲"
+    ],
+    "blurb": "世纪大道地铁站旁的独立咖啡店，精品手冲和意式都有。",
+    "amapRating": "4.6",
+    "hours": "周一至周日 07:30–19:00",
+    "amap": "https://uri.amap.com/marker?position=121.529307,31.229170&name=STOP%20COFFEE%EF%BC%88%E7%A6%8F%E5%B1%B1%E8%B7%AF%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://nomadcafe.work/plan/gwc8qwga?lng=zh",
+      "https://coffeemap.city/zh/shop/stop-coffee-shi-ji"
+    ],
+    "dianping": "102384368"
+  },
+  {
+    "id": "blatage",
+    "region": "more",
+    "short": "BLATAGE",
+    "name": "BLATAGE COFFEE",
+    "en": "Blatage Coffee",
+    "district": "浦东新区",
+    "address": "浦东新区滨江大道4594号",
+    "lat": 31.220578,
+    "lng": 121.507319,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "滨江",
+      "手冲"
+    ],
+    "blurb": "浦东滨江大道边的独立咖啡馆，坐在江边喝一杯手冲。",
+    "amapRating": "4.6",
+    "hours": "周一至周日 08:00–20:00",
+    "amap": "https://uri.amap.com/marker?position=121.511723,31.218533&name=BLATAGE%20COFFEE&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://nomadcafe.work/plan/gwc8qwga?lng=zh",
+      "https://www.trip.com/restaurant/china/shanghai/detail/blatage-coffee-36391781/",
+      "https://coffeemap.city/zh/shop/blatage-coffee-lu-jia"
+    ],
+    "dianping": "95687428"
+  },
+  {
+    "id": "brewisland",
+    "region": "more",
+    "short": "煮屿",
+    "name": "煮屿 BREW ISLAND",
+    "en": "Brew Island",
+    "district": "虹口区",
+    "address": "虹口区溧阳路739号",
+    "lat": 31.256941,
+    "lng": 121.484288,
+    "coordSource": "Apple Maps (GCJ-02→WGS84)",
+    "approx": null,
+    "tags": [
+      "咖啡 fine dining",
+      "定制杯具"
+    ],
+    "blurb": "像咖啡界的 fine dining：所有杯子都是定制的，自烘焙、只用单一产区豆，每位客人都有细致讲解。",
+    "amapRating": null,
+    "hours": null,
+    "amap": "https://uri.amap.com/marker?position=121.488778,31.254981&name=%E7%85%AE%E5%B1%BF%20BREW%20ISLAND&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://www.sohu.com/a/877121125_113612",
+      "https://archive.shine.cn/news/A-taste-of-home-a-world-away-discovering-Shanghais-coffee-culture/shdaily.shtml",
+      "https://brewislandcoffee.com/zh/",
+      "https://maps.apple.com/place?place-id=H2710I3F97F73AB3FCA"
+    ]
+  },
+  {
+    "id": "baima",
+    "region": "more",
+    "short": "白马咖啡馆",
+    "name": "白马咖啡馆 White Horse Inn",
+    "en": "White Horse Inn",
+    "district": "虹口区",
+    "address": "虹口区长阳路67号犹太难民纪念馆对面",
+    "lat": 31.256793,
+    "lng": 121.504389,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "历史",
+      "北外滩"
+    ],
+    "blurb": "上海犹太难民纪念馆对面的咖啡馆，2025 年修缮后重新开放。",
+    "amapRating": "4.6",
+    "hours": "周一至周日 10:00–22:00",
+    "amap": "https://uri.amap.com/marker?position=121.508807,31.254773&name=%E7%99%BD%E9%A9%AC%E5%92%96%E5%95%A1%E9%A6%86%20White%20Horse%20Inn&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://www.shhkjrm.com/info/1011/9562.htm",
+      "https://paper.xinmin.cn/html/xmwb/2025-09-03/19/220020.html",
+      "https://coffeemap.city/zh/shop/bai-ma-ka-fei-guan-bei-wai"
+    ]
+  },
+  {
+    "id": "core",
+    "region": "more",
+    "short": "CORE",
+    "name": "CORE COFFEE（星汇广场）",
+    "en": "CORE Coffee",
+    "district": "杨浦区",
+    "address": "杨浦区国安路758弄45-46号（星汇广场一期步行街）",
+    "lat": 31.322035,
+    "lng": 121.500817,
+    "coordSource": "Apple Maps (GCJ-02→WGS84)",
+    "approx": null,
+    "tags": [
+      "咖啡学院",
+      "超萃手冲"
+    ],
+    "blurb": "杨浦的咖啡吧和培训学校，曾是企鹅 2020 年上海最佳，现在仍以手冲闻名，每月开小班课。",
+    "amapRating": null,
+    "hours": null,
+    "amap": "https://uri.amap.com/marker?position=121.505253,31.320052&name=CORE%20COFFEE%EF%BC%88%E6%98%9F%E6%B1%87%E5%B9%BF%E5%9C%BA%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://worldcoffeemap.com/reviews/shanghai",
+      "https://news.qq.com/rain/a/20250329A04AOL00",
+      "https://maps.apple.com/place?place-id=H2710I3F956EF399847"
+    ]
+  },
+  {
+    "id": "tuanzi",
+    "region": "more",
+    "short": "团子咖啡",
+    "name": "团子咖啡（凤城巷）",
+    "en": "Tuanzi Coffee",
+    "district": "杨浦区",
+    "address": "杨浦区凤城路1号同和凤城巷5号107单元",
+    "lat": 31.275682,
+    "lng": 121.52027,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "自家烘焙",
+      "手冲"
+    ],
+    "blurb": "杨浦凤城巷里的小店，自家烘焙，有手冲和竞赛级豆子可选。",
+    "amapRating": "4.5",
+    "hours": "周一至周日 10:00–18:00",
+    "amap": "https://uri.amap.com/marker?position=121.524633,31.273623&name=%E5%9B%A2%E5%AD%90%E5%92%96%E5%95%A1%EF%BC%88%E5%87%A4%E5%9F%8E%E5%B7%B7%EF%BC%89&coordinate=gaode&callnative=1",
+    "sources": [
+      "http://szconifers.com/forum-post/2395.html",
+      "https://coffeemap.city/zh/shop/tuan-zi-ka-fei-yan-ji"
+    ]
+  },
+  {
+    "id": "tictactoe",
+    "region": "more",
+    "short": "井字棋",
+    "name": "井字棋 Tic-Tac-Toe Coffee",
+    "en": "Tic-Tac-Toe Coffee",
+    "district": "松江区",
+    "address": "松江区谷阳北路138-1号底层",
+    "lat": 31.017396,
+    "lng": 121.23194,
+    "coordSource": "coffeemap.city（高德 POI，转 WGS84）",
+    "approx": null,
+    "tags": [
+      "远征",
+      "高性价比"
+    ],
+    "blurb": "值得跨区去喝的实力派：主理人在澳洲做过 6 年咖啡，Combo 价格比市区亲民。",
+    "amapRating": "4.6",
+    "hours": "周一至周日 06:30–17:00",
+    "amap": "https://uri.amap.com/marker?position=121.236353,31.015265&name=%E4%BA%95%E5%AD%97%E6%A3%8B%20Tic-Tac-Toe%20Coffee&coordinate=gaode&callnative=1",
+    "sources": [
+      "https://news.qq.com/rain/a/20260206A02VCO00",
+      "https://www.sohu.com/a/877121125_113612",
+      "https://coffeemap.city/zh/shop/jing-zi-qi-ka-feitic-tac-toe-coffee-zhong-shan"
+    ],
+    "dianping": "k2EEmWYaYK6SnwFp"
+  }
+]

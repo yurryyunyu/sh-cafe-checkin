@@ -1,0 +1,302 @@
+{
+ "arabica": {
+  "file": "img/logos/arabica.png",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%25_Arabica_percent_logo.svg",
+  "confidence": "high",
+  "note": "% Arabica '%' brand mark; Commons file sourced from arabica.coffee (official site blocks bots). Chain brand logo."
+ },
+ "rumors": {
+  "file": "img/logos/rumors.png",
+  "source_url": "https://appid.gqmg.com/mp/-XcwF5xvzcw9",
+  "confidence": "high",
+  "note": "Icon of WeChat mini program '鲁马滋咖啡Rumors Coffee' (operator 上海隆融咖啡馆第二分店), via 微信雷达 listing; matches the double-R emblem described in the designer's case study (ArchDaily/寻长设计)."
+ },
+ "gregorius": {
+  "file": "img/logos/gregorius.png",
+  "source_url": "https://www.sina.cn/media/6567247939",
+  "confidence": "medium",
+  "note": "Avatar of Weibo account 'Gregorius-' (Gregorius wordmark + 'Raise a cup of voyage'). Brand-level logo (also used by 航迹 shop); not verified as SHADE-specific."
+ },
+ "atticlab": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "voyage": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "moon": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "lumiere": {
+  "file": "img/logos/lumiere.png",
+  "source_url": "https://m.okjike.com/users/08AE9039-2EBC-4251-BE8F-653554C4A738",
+  "confidence": "medium",
+  "note": "Avatar of the cafe's own Jike account '珈琲光景CafeLumiere' (光景珈琲 CAFE LUMIÈRE lockup)."
+ },
+ "yushan": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "dingmu": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "volcan": {
+  "file": "img/logos/volcan.png",
+  "source_url": "https://cafevolcan.com/design-system/assets/Brand/logos/faldas-roundel.svg",
+  "confidence": "high",
+  "note": "Roundel 'Faldas del Volcán' from the cafe's official site (cafevolcan.com); the site lockup reads 'Café del Volcán by Faldas del Volcán'. Roundel chosen because the wide lockup is unreadable in a round badge."
+ },
+ "bathe": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "bigsur": {
+  "file": "img/logos/bigsur.png",
+  "source_url": "https://bigsurcafe.com/",
+  "confidence": "high",
+  "note": "Header logo (bear + BIG SUR COFFEE) on official site."
+ },
+ "softfocus": {
+  "file": "img/logos/softfocus.png",
+  "source_url": "https://m.okjike.com/users/94FFF9B6-BD96-47AF-AB0C-CB82524A3D13",
+  "confidence": "medium",
+  "note": "Avatar of the cafe's own Jike account '纽巷SoftFocus' (纽巷 calligraphy mark); cropped edge line."
+ },
+ "threehalf": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "ops": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "captain": {
+  "file": "img/logos/captain.png",
+  "source_url": "https://www.timer.coffee/roasters/2498/",
+  "confidence": "high",
+  "note": "Captain George 'Coffee Factory · Flavor Museum' logo from Timer.Coffee roaster listing (Shanghai); names the Flavor Museum shop."
+ },
+ "asayuki": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "siddhartha": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "dealer": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "roastery": {
+  "file": "img/logos/roastery.png",
+  "source_url": "https://roastery.starbucks.com.cn/_assets/img/logo.bd14dff.png",
+  "confidence": "high",
+  "note": "Starbucks Reserve star-R mark, og:image of the official Shanghai Roastery site."
+ },
+ "manner": {
+  "file": "img/logos/manner.png",
+  "source_url": "https://cdn.wearemanner.com/themes/sh.manner/public/assets/images/mannerlogo.png",
+  "confidence": "high",
+  "note": "Logo from official site wearemanner.com. Source is only 100x85, so upscaled: slightly soft."
+ },
+ "coffeespot": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "page": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "gms": {
+  "file": "img/logos/gms.png",
+  "source_url": "https://appid.gqmg.com/mp/_9EAbIGuRFie",
+  "confidence": "medium",
+  "note": "Icon of WeChat mini program 'GMS COFFEE LAB' (operator 上海市静安区宇宇餐饮店), via 微信雷达 listing."
+ },
+ "luckydraw": {
+  "file": "img/logos/luckydraw.png",
+  "source_url": "https://www.timer.coffee/roasters/2371/",
+  "confidence": "medium",
+  "note": "Parent brand 有容乃大 / Small Arms Big Heart seal logo, from Timer.Coffee roaster listing (Shanghai). LuckyDraw is 有容乃大's shop, so this is the parent brand mark."
+ },
+ "dorino": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "arecoffee": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "oaks19": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "cancompany": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "miaclement": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "bluebottle": {
+  "file": "img/logos/bluebottle.png",
+  "source_url": "https://www.bluebottlecoffee.com.cn/assets/images/common/icon2.png",
+  "confidence": "high",
+  "note": "Blue bottle icon from the official China site."
+ },
+ "radar": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "blacksheep": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "liveliness": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "cunkou": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "omnibus": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "always": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "horiguchi": {
+  "file": "img/logos/horiguchi.png",
+  "source_url": "https://www.kohikobo.co.jp/apple-touch-icon.png",
+  "confidence": "high",
+  "note": "Apple-touch icon (H mark) of official Horiguchi Coffee site kohikobo.co.jp; Shanghai Rockbund shop is the same brand."
+ },
+ "yuanli": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "sweetback": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "goat": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "hawside": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "aftertaste": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "stop": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "blatage": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "brewisland": {
+  "file": "img/logos/brewisland.png",
+  "source_url": "https://brewislandcoffee.com/v/5e32be39302ce2c1ee54/assets/logo.svg",
+  "confidence": "high",
+  "note": "Header logo on official site brewislandcoffee.com."
+ },
+ "baima": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "core": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "tuanzi": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ },
+ "tictactoe": {
+  "file": null,
+  "source_url": null,
+  "confidence": null,
+  "note": "No confident logo found (searched web/official site/mini-program listings/Jike/Weibo/Timer.Coffee). App shows a comic monogram badge instead."
+ }
+}

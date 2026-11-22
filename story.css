@@ -1,0 +1,217 @@
+/* 📜 main story: cutscene overlay (#storyDlg) + story page + objective banner. Per-theme dialog skins at the bottom. */
+#storyDlg.edu-dlg{position:fixed;inset:0;bottom:0;padding:0 10px calc(16px + env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:flex-end;z-index:700;transform:none;cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;transition:opacity .25s}
+#storyDlg .sd-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 38%,rgba(40,26,14,.5),rgba(10,6,2,.82));backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px)}
+#storyDlg .sd-place{position:absolute;top:calc(12px + env(safe-area-inset-top));left:14px;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff3d2;font-size:12px;letter-spacing:.04em}
+#storyDlg .ed-box{position:relative;width:100%;box-sizing:border-box;align-items:center;animation:sdRise .35s ease-out}
+#storyDlg .ed-text{min-height:5.1em}
+#storyDlg .st-ava-w{display:flex;flex:none;align-items:center;justify-content:center;min-width:0}
+#storyDlg .st-ava-w:empty{display:none}
+#storyDlg .edu-ava.st-ava{width:60px;height:60px}
+#storyDlg .edu-ava.st-ava.px{background:#f4e4cc}
+#storyDlg .edu-ava.st-seal{font-size:30px;background:#fdf0d8;border:2px solid #c9a45a}
+#storyDlg .ed-box.narr .ed-text{font-style:italic;opacity:.92}
+#storyDlg .ed-box.narr .ed-name{display:none}
+#storyDlg .ed-skip.hidden{display:none}
+#storyDlg .np-rw{display:flex;flex-wrap:wrap;gap:6px;align-items:center}#storyDlg .np-rw b{width:100%;font-size:15px}#storyDlg .np-rw span{padding:3px 9px;border-radius:999px;background:#fdf0d8;font-weight:700;font-size:13px;color:#3a2414;border:1px solid rgba(122,74,37,.25)}#storyDlg .np-rw small{width:100%;font-size:11px;opacity:.75}
+/* chapter title card */
+#storyDlg .sd-card{position:absolute;left:0;right:0;top:36%;transform:translateY(-50%);display:none;flex-direction:column;align-items:center;gap:8px;text-align:center;color:#fff3d2;text-shadow:0 2px 12px rgba(0,0,0,.6);animation:sdCard .9s ease-out}
+#storyDlg.carding .sd-card{display:flex}#storyDlg.carding .ed-box,#storyDlg.carding .sd-place{visibility:hidden}
+#storyDlg .sd-card small{font-size:15px;letter-spacing:.5em;padding-left:.5em;opacity:.85}
+#storyDlg .sd-card b{font-size:34px;letter-spacing:.14em;padding-left:.14em;font-weight:700}
+#storyDlg .sd-card i{display:block;width:140px;height:2px;background:linear-gradient(90deg,transparent,#e7cf8e,transparent)}
+@keyframes sdRise{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+@keyframes sdCard{from{opacity:0;letter-spacing:.9em}to{opacity:1}}
+/* story page + banner (reuse the themed .edu-* cards) */
+.story-head .st-book{font-size:34px;background:transparent}
+.story-cur .st-acts{margin-top:8px}.story-cur .st-acts .btn{width:100%}.story-cur.ready{box-shadow:0 0 0 2px #e8a33a inset}
+.story-ch .st-acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}.story-ch .st-acts .chip{font-size:12px;padding:3px 10px}
+.story-ch.locked .ec-t b{letter-spacing:.05em}
+.story-entry{border-left:5px solid #b3342b}
+.edu-entry.story-bar{padding:6px 10px;margin:0 0 8px;border-radius:10px;gap:8px}.story-bar .ee-ic{font-size:18px}.story-bar .ee-t small{font-size:12px;opacity:.9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.story-bar.ready{box-shadow:0 0 0 2px #e8a33a inset}
+.st-titles{margin-bottom:8px}
+/* ---- 城镇 (foundation) / 牧场 (ranch): the shared .edu-dlg skin already applies; add the dim backdrop tint + title card ---- */
+html[data-theme=foundation] #storyDlg .sd-card b{font-family:var(--serif);color:#f6dc9a}
+html[data-theme=foundation] #storyDlg .sd-place{background:rgba(74,46,22,.7);border:1px solid #c9a45a}
+html[data-theme=foundation] #storyDlg .np-rw span{background:#f4e6c0}
+html[data-theme=foundation] .story-entry{border-left-color:#8a2a22}
+html[data-ranch] #storyDlg .sd-bg{background:radial-gradient(ellipse at 50% 38%,rgba(70,40,10,.4),rgba(20,50,20,.78))}
+html[data-ranch] #storyDlg .sd-card b{color:#fff;text-shadow:3px 3px 0 var(--woodX,#5a3418),0 0 14px rgba(0,0,0,.4)}
+html[data-ranch] #storyDlg .sd-place{border:3px solid var(--woodX,#5a3418);border-radius:6px;background:#38b030;color:#fff}
+html[data-ranch] #storyDlg .ed-box{padding-top:22px}html[data-ranch] #storyDlg .ed-name{margin-top:-34px}
+/* ---- 田园 (valley, non-ranch) ---- */
+html[data-theme][data-skin=valley]:not([data-ranch]) #storyDlg .ed-box{background:var(--cream);border:3px solid var(--woodX);border-radius:6px;box-shadow:var(--winb);color:var(--ink)}
+html[data-theme][data-skin=valley]:not([data-ranch]) #storyDlg .ed-name{color:#8a4a1c;font-weight:700}
+html[data-theme][data-skin=valley]:not([data-ranch]) #storyDlg button{border:3px solid var(--woodX);border-radius:4px;background:#fff6d6;color:var(--ink)}
+html[data-theme][data-skin=valley]:not([data-ranch]) #storyDlg .ed-next{background:#7ab55c;color:#fff;text-shadow:1px 1px 0 var(--woodX)}
+html[data-theme][data-skin=valley]:not([data-ranch]) #storyDlg .sd-card b{font-family:"FusionPixel",monospace;color:#fff6d6;text-shadow:3px 3px 0 var(--woodX)}
+html[data-theme][data-skin=valley]:not([data-ranch]) #storyDlg .sd-place{border:3px solid var(--woodX);border-radius:4px;background:var(--cream);color:var(--ink)}
+html[data-theme][data-skin=valley] #storyDlg .edu-ava.st-ava.px{border:3px solid var(--woodX);border-radius:4px}
+/* ---- ⚔️ JRPG (default blue window) ---- */
+html[data-theme=jrpg]:not([data-skin]):not([data-xuan]) #storyDlg .sd-bg{background:radial-gradient(ellipse at 50% 38%,rgba(20,30,90,.5),rgba(2,4,24,.88))}
+html[data-theme=jrpg]:not([data-skin]):not([data-xuan]) #storyDlg .ed-box{background:linear-gradient(180deg,#14246e,#0a1048);color:#fff;border:3px solid #fff;border-radius:8px;box-shadow:0 0 0 2px #0a1048,0 0 0 4px #8a98ff,0 10px 26px rgba(0,0,0,.5)}
+html[data-theme=jrpg]:not([data-skin]):not([data-xuan]) #storyDlg .ed-name{color:#ffd23f;text-shadow:1px 1px 0 #000}
+html[data-theme=jrpg]:not([data-skin]):not([data-xuan]) #storyDlg button{background:#1a2060;color:#fff;border:2px solid #c8d0ff;border-radius:4px}
+html[data-theme=jrpg]:not([data-skin]):not([data-xuan]) #storyDlg .ed-next{background:#2a3aa0}
+html[data-theme=jrpg]:not([data-skin]):not([data-xuan]) #storyDlg .np-rw span{background:#1a2060;color:#ffd23f;border-color:#c8d0ff}
+html[data-theme=jrpg]:not([data-skin]):not([data-xuan]) #storyDlg .sd-card b{font-family:"FusionPixel",monospace;color:#fff;text-shadow:3px 3px 0 #1a2a8a,0 0 16px #6a7aff}
+html[data-theme=jrpg]:not([data-skin]):not([data-xuan]) #storyDlg .sd-place{background:#0a1048;border:2px solid #c8d0ff;border-radius:3px}
+html[data-theme=jrpg]:not([data-skin]):not([data-xuan]) #storyDlg .edu-ava.st-ava{border:3px solid #c8d0ff;border-radius:4px}
+html[data-theme=jrpg]:not([data-skin]):not([data-xuan]) .story-entry,html[data-theme=jrpg]:not([data-skin]):not([data-xuan]) .story-bar{background:rgba(10,14,60,.85);border:2px solid #c8d0ff;color:#fff}
+/* ---- ✏️ sketch ---- */
+html[data-theme=sketch] #storyDlg .sd-bg{background:rgba(250,248,240,.78)}
+html[data-theme=sketch] #storyDlg .ed-box{background:#fffefa;color:#222;border:2px solid #222;border-radius:255px 14px 225px 14px/14px 225px 14px 255px;box-shadow:4px 4px 0 #222;padding:14px 18px}
+html[data-theme=sketch] #storyDlg .ed-name{color:#222;border-bottom:2px solid #222;display:inline-block}
+html[data-theme=sketch] #storyDlg button{border:2px solid #222;background:#fff;color:#222;border-radius:3px 10px 3px 10px}
+html[data-theme=sketch] #storyDlg .ed-next{background:#222;color:#fff}
+html[data-theme=sketch] #storyDlg .sd-card{color:#222;text-shadow:none}html[data-theme=sketch] #storyDlg .sd-card i{background:#222}
+html[data-theme=sketch] #storyDlg .sd-place{background:#fff;border:2px solid #222;color:#222}
+html[data-theme=sketch] #storyDlg .np-rw span{background:#fff;border:2px solid #222;color:#222}
+html[data-theme=sketch] #storyDlg .edu-ava.st-ava{border:2px solid #222;border-radius:50%}
+/* ---- 🏮 古风 (painted): silk frame, round painted medallion, painted area backdrop ---- */
+html[data-xuan] #storyDlg .sd-bg{background:linear-gradient(180deg,rgba(20,12,6,.35),rgba(20,12,6,.7)),var(--sdbg) center/cover no-repeat;backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-xuan] #storyDlg[data-place=city]{--sdbg:url(img/xuan/bg-city.webp)}html[data-xuan] #storyDlg[data-place=richmond]{--sdbg:url(img/xuan/bg-richmond.webp)}
+html[data-xuan] #storyDlg[data-place=northmel]{--sdbg:url(img/xuan/bg-northmel.webp)}html[data-xuan] #storyDlg[data-place=brunswick],html[data-xuan] #storyDlg[data-place=more]{--sdbg:url(img/xuan/bg-brunswick.webp)}
+html[data-xuan] #storyDlg .ed-box{background:linear-gradient(180deg,rgba(255,251,242,.98),rgba(244,235,215,.98));border:1px solid rgba(138,106,58,.7);border-radius:8px;box-shadow:inset 0 0 0 3px rgba(255,253,247,.85),inset 0 0 0 4px rgba(160,122,62,.28),0 10px 28px rgba(40,26,10,.4);color:#2a2018;padding:14px 16px 12px;gap:12px}
+html[data-xuan] #storyDlg .edu-ava.st-ava{width:76px;height:76px;border-radius:50%;border:2px solid #c9a45a;box-shadow:0 0 0 2px #fffaf0,0 0 0 3px rgba(63,122,99,.65),0 3px 8px rgba(40,26,10,.25);background:#efe4cc;overflow:hidden;padding:0}
+html[data-xuan] #storyDlg .edu-ava.st-ava img{width:100%;height:100%;object-fit:cover;display:block}
+html[data-xuan] #storyDlg .edu-ava.st-ava.px canvas{width:100%;height:100%;image-rendering:pixelated}
+html[data-xuan] #storyDlg .edu-ava.st-seal{background:#fdf0d8;font-size:34px}
+html[data-xuan] #storyDlg .ed-name{color:#a3322a;font-weight:700;letter-spacing:.14em;border-bottom:1px solid rgba(163,50,42,.35);display:inline-block;margin-bottom:6px}
+html[data-xuan] #storyDlg .ed-name small{color:#6b5a44;letter-spacing:.04em}
+html[data-xuan] #storyDlg .ed-text{font-size:16px;line-height:1.62;color:#2a2018}
+html[data-xuan] #storyDlg button{background:linear-gradient(#fffaf0,#f1e6cd);color:#3a2a1a;border:1px solid rgba(138,106,58,.7);border-radius:3px}
+html[data-xuan] #storyDlg .ed-next{background:var(--xcin);color:#fff3dc;border-color:#7e1f1a;letter-spacing:.1em}
+html[data-xuan] #storyDlg .np-rw span{background:#f6ecd4;border:1px solid rgba(138,106,58,.5);color:#6b2a1a}
+html[data-xuan] #storyDlg .sd-place{background:rgba(26,14,7,.62);border:1px solid #c9a45a;color:#e7cf8e;border-radius:2px;letter-spacing:.12em}
+html[data-xuan] #storyDlg .sd-card{color:#fff3dc;text-shadow:0 2px 14px rgba(0,0,0,.8)}
+html[data-xuan] #storyDlg .sd-card b{font-family:var(--px);letter-spacing:.3em;padding-left:.3em;font-size:38px;background:linear-gradient(180deg,#fff3dc,#e7cf8e);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 2px 8px rgba(0,0,0,.7))}
+html[data-xuan] #storyDlg .sd-card small{font-family:var(--px);color:#e7cf8e}
+html[data-xuan] .story-entry,html[data-xuan] .story-bar{border-left:4px solid var(--xcin)}
+html:not([data-xuan]) #storyDlg.carding .sd-bg{background:rgba(14,8,3,.84)}
+html[data-theme=sketch] #storyDlg.carding .sd-bg{background:rgba(250,248,240,.94)}
+html[data-theme=jrpg]:not([data-skin]):not([data-xuan]) #storyDlg.carding .sd-bg{background:rgba(2,4,24,.92)}
+
+/* ---- v2: scene layers, stage, effects, choices (all themes share the structure; 古风 gets the painted art) ---- */
+#storyDlg .sd-shade{position:absolute;inset:0;pointer-events:none}
+#storyDlg .sd-fx{position:absolute;inset:0;pointer-events:none;opacity:0;z-index:3}
+#storyDlg .sd-fx.fade{background:#000}#storyDlg .sd-fx.flash{background:#fff}
+#storyDlg .sd-fx.fade.go{animation:sdFade 1s ease-in-out}#storyDlg .sd-fx.flash.go{animation:sdFlash .7s ease-out}
+@keyframes sdFade{0%{opacity:0}35%{opacity:1}65%{opacity:1}100%{opacity:0}}@keyframes sdFlash{0%{opacity:.9}100%{opacity:0}}
+@keyframes sdShake{0%,100%{transform:none}12%{transform:translate(-9px,3px)}25%{transform:translate(8px,-4px)}38%{transform:translate(-7px,-3px)}52%{transform:translate(6px,4px)}66%{transform:translate(-4px,2px)}80%{transform:translate(3px,-2px)}}
+#storyDlg.fx-shake .sd-bg,#storyDlg.fx-shake #sdScenes,#storyDlg.fx-shake .sd-stage,#storyDlg.fx-shake .sd-place{animation:sdShake .6s ease-in-out}
+#storyDlg.fx-shake .ed-box{animation:sdShake .6s ease-in-out}
+#storyDlg .sd-fav{position:absolute;left:0;right:0;bottom:calc(var(--sd-box,176px) + 6px);text-align:center;font-weight:700;font-size:15px;color:#ffd7d0;text-shadow:0 1px 6px rgba(0,0,0,.7);opacity:0;pointer-events:none;z-index:4}
+#storyDlg .sd-fav.go{animation:sdFav 1.8s ease-out}@keyframes sdFav{0%{opacity:0;transform:translateY(10px)}15%{opacity:1}80%{opacity:1}100%{opacity:0;transform:translateY(-14px)}}
+#storyDlg .sd-ask{font-weight:700;margin-bottom:8px;line-height:1.5}
+#storyDlg .sd-opts{display:flex;flex-direction:column;gap:7px}
+#storyDlg .sd-opt{text-align:left;padding:9px 12px;font:inherit;font-size:14px;line-height:1.45;border-radius:8px;cursor:pointer;border:1.5px solid rgba(0,0,0,.35);background:rgba(255,255,255,.7);color:inherit;white-space:normal}
+#storyDlg .ed-box.choosing #sdNext{visibility:hidden}#storyDlg .ed-box.choosing .ed-text{min-height:0}
+#storyDlg .st-glyph{font-size:34px;background:#fdf0d8;border:2px solid #c9a45a;display:flex;align-items:center;justify-content:center}
+#storyDlg .st-getpg{margin-top:2px}
+#storyDlg.idle-pop .ed-box{align-items:flex-start}#storyDlg.idle-pop .ed-text{min-height:0;font-size:15px;line-height:1.6;display:flex;flex-direction:column;gap:8px}
+#storyDlg.idle-pop{justify-content:center}#storyDlg.idle-pop .ed-box{margin-bottom:6vh}
+.id-h{font-weight:700;font-size:18px}.id-line{font-size:14px;opacity:.9}.id-snip{font-size:15px;line-height:1.7;font-style:italic}
+html[data-theme=jrpg]:not([data-skin]):not([data-xuan]) #storyDlg .sd-opt{background:#1a2060;border-color:#c8d0ff;color:#fff;border-radius:4px}
+html[data-theme][data-skin=valley]:not([data-ranch]) #storyDlg .sd-opt,html[data-ranch] #storyDlg .sd-opt{background:#fff6d6;border:3px solid var(--woodX,#5a3418);border-radius:4px;color:var(--ink,#3a2414)}
+html[data-theme=sketch] #storyDlg .sd-opt{background:#fff;border:2px solid #222;border-radius:3px 10px 3px 10px;color:#222}
+html[data-theme=foundation] #storyDlg .sd-opt{background:#f8ecc8;border-color:#a88a4a}
+/* story page: 好感 / pages / side stories / choices */
+.st-fav-card .st-fav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0}.st-fav b{min-width:2.6em}.st-fav em{font-style:normal;font-size:12px;opacity:.85}
+.st-fbar{flex:1;min-width:70px;height:9px;border-radius:6px;background:rgba(0,0,0,.12);overflow:hidden}.st-fbar i{display:block;height:100%;background:linear-gradient(90deg,#e8736a,#f2a39a)}
+.st-gift{font-size:12px;padding:3px 9px}.st-gift[disabled]{opacity:.45}.st-gift small{opacity:.8}
+.st-pages{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+.st-pg{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 6px 8px;text-align:center;font:inherit;cursor:pointer;color:inherit}.st-pg b{font-size:11px;line-height:1.25}.st-pg.lock{opacity:.55;cursor:default}
+.st-pg .pg-em{font-size:30px;line-height:60px;height:60px}.st-pg .pg-th{display:block;width:100%;aspect-ratio:200/260;background:url(img/xuan/pg-sheet.webp) 0 0/300% 200% no-repeat;border-radius:4px;max-height:96px}
+.st-ch{margin:5px 0}.st-ch small{display:block;opacity:.7;font-size:11px}.st-ch b{font-size:13px;font-weight:600}
+.story-ch.due{box-shadow:0 0 0 2px #e8a33a inset}
+.pg-dlg{position:fixed;inset:0;z-index:760;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(20,12,6,.72);opacity:0;transition:opacity .25s;cursor:pointer}.pg-dlg.show{opacity:1}
+.pg-card{position:relative;width:min(340px,100%);box-sizing:border-box;padding:18px 20px 16px;background:#fbf3dc linear-gradient(180deg,rgba(255,255,255,.4),rgba(190,150,80,.14));color:#3a2a18;border-radius:3px;box-shadow:0 14px 36px rgba(0,0,0,.5),inset 0 0 0 1px rgba(150,110,50,.35),inset 0 0 28px rgba(160,110,40,.22);transform:rotate(-1.2deg);display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center}
+.pg-art{display:block;width:150px;height:195px;border-radius:3px;box-shadow:0 2px 8px rgba(60,40,10,.35)}.pg-art.xp{background:url(img/xuan/pg-sheet.webp) 0 0/300% 200% no-repeat}.pg-art.em{display:flex;align-items:center;justify-content:center;font-size:72px;background:#f1e4bd;height:120px;width:120px}
+.pg-no{letter-spacing:.2em;font-size:12px;color:#8a2a1e;font-weight:700}.pg-head{font-size:16px;font-weight:700;line-height:1.5}
+.pg-note{font-family:"STKaiti","Kaiti SC","KaiTi","楷体","LXGW WenKai",cursive,serif;font-size:17px;line-height:1.75;color:#2a2a5a;text-align:left;border-top:1px dashed rgba(120,90,40,.45);padding-top:8px;width:100%}.pg-note p{margin:0 0 2px;transform:rotate(-.4deg)}
+.pg-by{opacity:.7;align-self:flex-end;font-family:"STKaiti","Kaiti SC","KaiTi",serif}.pg-close{margin-top:4px}
+html[data-theme=sketch] .pg-card{background:#fffefa;border:2px solid #222;box-shadow:5px 5px 0 #222;border-radius:3px 12px 3px 12px;color:#222}
+html[data-theme][data-skin=valley] .pg-card{border:4px solid var(--woodX,#5a3418);border-radius:6px;box-shadow:var(--winb,0 6px 0 rgba(0,0,0,.35))}
+/* ---- 🏮 古风: painted backdrops, standing figures, silk frame ---- */
+html[data-xuan] #storyDlg .sd-shade{background:linear-gradient(180deg,rgba(14,8,4,.42) 0%,rgba(14,8,4,.05) 28%,rgba(14,8,4,.05) 52%,rgba(14,8,4,.62) 100%)}
+html[data-xuan] #storyDlg #sdScenes{position:absolute;inset:0;overflow:hidden}
+html[data-xuan] #storyDlg .sd-scene{position:absolute;inset:0;background:center/cover no-repeat;opacity:0;transform:scale(1.04);transition:opacity .8s ease,transform 6s ease-out}
+html[data-xuan] #storyDlg .sd-scene.in{opacity:1;transform:scale(1)}
+html[data-xuan] #storyDlg.carding .sd-stage{display:none}
+html[data-xuan] #storyDlg .sd-stage{position:absolute;left:0;right:0;bottom:var(--sd-box,176px);height:410px;opacity:0;transition:opacity .4s;pointer-events:none}
+html[data-xuan] #storyDlg .sd-stage.on{opacity:1}
+html[data-xuan] #storyDlg .sg{position:absolute;bottom:0;display:flex;align-items:flex-end;transition:opacity .4s,filter .4s,transform .4s}
+html[data-xuan] #storyDlg .sg img{display:block;height:100%;width:auto;max-width:none;filter:drop-shadow(0 6px 10px rgba(14,8,3,.55))}
+html[data-xuan] #storyDlg .sg.l{left:-8px;height:400px;z-index:1}html[data-xuan] #storyDlg .sg.r{right:-6px;z-index:2}
+html[data-xuan] #storyDlg .sg.r.fig{height:400px}html[data-xuan] #storyDlg .sg.r.fig.half{height:330px}
+html[data-xuan] #storyDlg .sg.r.vig{height:230px;bottom:16px;right:8px}
+html[data-xuan] #storyDlg .sg.r.vig img{-webkit-mask-image:radial-gradient(closest-side,#000 58%,rgba(0,0,0,.65) 78%,transparent 100%);mask-image:radial-gradient(closest-side,#000 58%,rgba(0,0,0,.65) 78%,transparent 100%)}
+html[data-xuan] #storyDlg .sg.dim{filter:brightness(.66) saturate(.75);transform:scale(.985)}html[data-xuan] #storyDlg .sg.off{opacity:0}html[data-xuan] #storyDlg .sg.r.ent{opacity:0;transform:translateX(22px)}
+html[data-xuan] #storyDlg .sg.dim img{filter:none}
+html[data-xuan] #storyDlg .sd-opt{background:linear-gradient(#fffaf0,#f4e8cc);border:1px solid rgba(138,106,58,.75);border-radius:3px;color:#2a2018;font-size:14.5px}
+html[data-xuan] #storyDlg .sd-opt:active,html[data-xuan] #storyDlg .sd-opt:hover{background:#f6e4b8;border-color:var(--xcin)}
+html[data-xuan] #storyDlg .sd-ask{color:#a3322a;letter-spacing:.04em}
+html[data-xuan] #storyDlg .st-glyph{border-radius:50%}
+html[data-xuan] .st-fbar i{background:linear-gradient(90deg,var(--xcin),#d9776b)}
+html[data-xuan] .st-pg .pg-th{box-shadow:0 1px 5px rgba(60,40,10,.4)}
+html[data-xuan] #storyDlg.idle-pop .ed-box{max-width:420px;margin-left:auto;margin-right:auto}
+html[data-xuan] #storyDlg .sg.half img{-webkit-mask-image:linear-gradient(180deg,#000 86%,transparent 100%);mask-image:linear-gradient(180deg,#000 86%,transparent 100%)}
+
+/* ---------- 🕯 finale (尾声「人走茶凉」): map → ink → paper, portraits fade to blank, ending card + credits ---------- */
+#storyDlg .sd-ink{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity 1.2s ease;overflow:hidden}
+#storyDlg[data-fin="map"] .sd-ink{opacity:1}
+#storyDlg .sd-ink::after{content:'';position:absolute;inset:0;background:#efe7d6;opacity:0;transition:opacity 3.4s ease .3s}
+#storyDlg .sd-ink.paper::after{opacity:1}
+#storyDlg .sd-ink .b{position:absolute;display:none;width:var(--r,150px);height:var(--r,150px);transform:translate(-50%,-50%) scale(.25);opacity:0;transition:opacity 1.4s ease,transform 2.4s ease}
+#storyDlg .sd-ink .b::before,#storyDlg .sd-ink .b::after{content:'';position:absolute;inset:0;border-radius:50%;transition:opacity 2.6s ease}
+#storyDlg .sd-ink .b::before{background:radial-gradient(circle,rgba(12,8,6,.96) 0,rgba(12,8,6,.86) 36%,rgba(12,8,6,.34) 62%,rgba(12,8,6,0) 74%)}
+#storyDlg .sd-ink .b::after{opacity:0;background:radial-gradient(circle,rgba(236,228,210,.97) 0,rgba(236,228,210,.84) 40%,rgba(236,228,210,.3) 64%,rgba(236,228,210,0) 76%);filter:blur(5px)}
+#storyDlg .sd-ink .b.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+#storyDlg .sd-ink .b.mist{transform:translate(-50%,-50%) scale(1.35)}
+#storyDlg .sd-ink .b.mist::before{opacity:0}#storyDlg .sd-ink .b.mist::after{opacity:1}
+#storyDlg .sd-ink .b span{display:none}
+html[data-xuan] #storyDlg .sd-ink .b{display:block}
+/* the other themes: six little shop icons on the dialog backdrop, greying out one by one */
+html:not([data-xuan]) #storyDlg .sd-ink{display:grid;grid-template-columns:repeat(3,1fr);align-content:center;gap:34px 0;padding:0 26px 120px;background:rgba(10,6,2,.25)}
+html:not([data-xuan]) #storyDlg .sd-ink .b{position:static;display:flex;align-items:center;justify-content:center;width:auto;height:auto;transform:none;opacity:1}
+html:not([data-xuan]) #storyDlg .sd-ink .b::before,html:not([data-xuan]) #storyDlg .sd-ink .b::after{display:none}
+html:not([data-xuan]) #storyDlg .sd-ink .b span{display:block;font-size:54px;line-height:1;filter:drop-shadow(0 0 14px rgba(255,200,110,.8));transition:filter 2.4s ease,opacity 3s ease,transform 3s ease}
+html:not([data-xuan]) #storyDlg .sd-ink .b.on span{filter:grayscale(1) brightness(.5) drop-shadow(0 0 0 transparent)}
+html:not([data-xuan]) #storyDlg .sd-ink .b.mist span{opacity:0;transform:translateY(-10px) scale(1.2)}
+html:not([data-xuan]) #storyDlg .sd-ink.paper::after{background:#f4efe4}
+html[data-theme=sketch]:not([data-xuan]) #storyDlg .sd-ink.paper::after{background:#fbfaf3}
+/* “alone”: the stage empties while the map plays or the rain falls */
+html[data-xuan] #storyDlg.alone .sd-stage{opacity:0!important}
+html[data-xuan] #storyDlg .sg.r.gone{opacity:0!important;filter:blur(7px) brightness(2.4) grayscale(1);transform:translateY(-8px);transition:opacity 2.6s ease,filter 2.6s ease,transform 2.6s ease}
+#storyDlg .st-ava-w.blank .st-ava{opacity:.05;filter:grayscale(1) brightness(2.4);transition:opacity 2.4s ease,filter 2.4s ease}
+#storyDlg .st-ava-w.blank{opacity:.55;transition:opacity 2.4s ease}
+/* final scene for the pixel themes (no painted art): dark rain + one cup */
+html:not([data-xuan]) #storyDlg[data-fin="rain"] .sd-bg{background:linear-gradient(180deg,#10151c,#1d2630 70%,#0b0f14);backdrop-filter:none;-webkit-backdrop-filter:none}
+html:not([data-xuan]) #storyDlg[data-fin="rain"] .sd-bg::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(100deg,rgba(180,200,225,.0) 0 9px,rgba(180,200,225,.22) 9px 10px);background-size:60px 100%;animation:sdRain .5s linear infinite}
+html:not([data-xuan]) #storyDlg[data-fin="rain"] .sd-bg::after{content:'☕';position:absolute;left:50%;top:42%;transform:translateX(-50%);font-size:46px;opacity:.55;filter:grayscale(1) brightness(1.4)}
+@keyframes sdRain{to{background-position:-60px 80px}}
+#storyDlg.ending .ed-box,#storyDlg.ending .sd-place,#storyDlg.ending .sd-stage{display:none}
+#storyDlg .sd-end{position:absolute;inset:0;z-index:5;display:none;flex-direction:column;align-items:center;background:linear-gradient(180deg,rgba(6,8,12,.55),rgba(6,8,12,.9));color:#ece6d6;overflow:hidden}
+#storyDlg.ending .sd-end{display:flex}
+#storyDlg .sd-end.on .se-roll{animation:seRoll 30s linear forwards}
+#storyDlg .se-roll{width:100%;padding:34vh 28px 40vh;text-align:center;will-change:transform}
+#storyDlg .se-card small{display:block;letter-spacing:.5em;font-size:13px;opacity:.7;margin-bottom:12px}
+#storyDlg .se-card b{display:block;font-size:46px;letter-spacing:.3em;text-indent:.3em;font-weight:700;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+#storyDlg .se-card i{display:block;width:84px;height:1px;background:rgba(236,230,214,.55);margin:16px auto}
+#storyDlg .se-card p{font-size:14px;line-height:1.9;opacity:.8;max-width:290px;margin:0 auto 90px}
+#storyDlg .se-cred p{margin:0 0 30px;font-size:17px;line-height:1.9;letter-spacing:.1em}
+#storyDlg .se-cred p.s{font-size:13px;opacity:.7;letter-spacing:.06em}
+#storyDlg #seDone{position:absolute;left:50%;bottom:calc(26px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:auto;min-width:200px;opacity:0;animation:seBtn 1s ease 3s forwards}
+#storyDlg .sd-end:not(.on) #seDone{opacity:0}
+@keyframes seRoll{from{transform:translateY(0)}to{transform:translateY(-62%)}}
+@keyframes seBtn{to{opacity:1}}
+html[data-xuan] #storyDlg .sd-end{background:linear-gradient(180deg,rgba(8,6,6,.5),rgba(8,6,6,.92))}
+html[data-xuan] #storyDlg .se-card b{font-family:inherit;color:#f1e8d0}
+html[data-xuan] #storyDlg #seDone{background:#a8302a;color:#f6ecd6;border:1px solid #d9b46a}
+@media (prefers-reduced-motion:reduce){#storyDlg .sd-end.on .se-roll{animation:none;transform:none;padding-top:12vh}#storyDlg #seDone{animation:none;opacity:1}}
+.story-fin .st-mem{opacity:.8;font-size:13px;margin-top:6px}
+.idle-hero .ih-t small,#idleEntry small{font-style:normal}
+html:not([data-xuan]) #storyDlg[data-fin="map"] .sd-bg{background:radial-gradient(ellipse at 50% 40%,#2c2218,#120d08 80%);backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-theme=sketch]:not([data-xuan]) #storyDlg[data-fin="map"] .sd-bg{background:#f1ecdf}
+html[data-theme=sketch]:not([data-xuan]) #storyDlg .sd-ink{background:transparent}
+html:not([data-xuan]) #storyDlg.ending .sd-bg::after{opacity:0}

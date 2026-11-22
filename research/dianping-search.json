@@ -1,0 +1,4347 @@
+[
+  {
+    "id": "arabica",
+    "name": "% Arabica（武康庭）",
+    "address": "徐汇区武康路376号武康庭1层",
+    "street": "武康路",
+    "query": "site:dianping.com/shop % Arabica（武康庭） 武康路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/98535546",
+        "title": "Arabica阿拉比卡咖啡 (武康路店)】电话_地址_价格_营业时间_复兴西路/丁香花园咖啡团购 - [undefined] - 大众点评网",
+        "shop": "98535546"
+      },
+      {
+        "url": "https://www.dianping.com/shop/98535546/photos",
+        "title": "% Arabica阿拉比卡咖啡 (武康路店)-图片-上海-大众点评网",
+        "shop": "98535546"
+      },
+      {
+        "url": "https://www.dianping.com/shop/98535546/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "% Arabica阿拉比卡咖啡 (武康路店)-价目表-菜单图片-上海-大众点评网",
+        "shop": "98535546"
+      },
+      {
+        "url": "https://m.dianping.com/shop/GabWdP8N9gFeTWHr",
+        "title": "Arabica阿拉比卡咖啡烘焙工坊】电话_地址_价格_营业时间_外滩商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "GabWdP8N9gFeTWHr"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k7Y2zVvZHlfNmqVO/photos/tag-%E7%8E%AF%E5%A2%83-%E9%97%A8%E9%9D%A2",
+        "title": "% Arabica阿拉比卡咖啡 (武康路店)-环境-门面图片-上海-大众点评网",
+        "shop": "k7Y2zVvZHlfNmqVO"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k7Y2zVvZHlfNmqVO/photos/tag-%E8%8F%9C-%E8%A5%BF%E7%8F%AD%E7%89%99%E6%8B%BF%E9%93%81",
+        "title": "% Arabica阿拉比卡咖啡 (武康路店)-菜-西班牙拿铁图片-上海-大众点评网",
+        "shop": "k7Y2zVvZHlfNmqVO"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k7Y2zVvZHlfNmqVO/photos/tag-%E8%8F%9C-%E6%9F%A0%E6%AA%AC%E7%89%B9%E9%A5%AE%E6%B0%94%E6%B3%A1%E6%B0%B4",
+        "title": "% Arabica阿拉比卡咖啡 (武康路店)-菜-柠檬特饮气泡水图片-上海-大众点评网",
+        "shop": "k7Y2zVvZHlfNmqVO"
+      },
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k7Y2zVvZHlfNmqVO/officialphotos",
+        "title": "% Arabica阿拉比卡咖啡 (武康路店)-商户官方图片-上海美食-大众点评网",
+        "shop": "k7Y2zVvZHlfNmqVO"
+      },
+      {
+        "url": "https://www.dianping.com/shop/102514593/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "title": "% Arabica阿拉比卡咖啡烘焙工坊-价目表图片-上海-大众点评网",
+        "shop": "102514593"
+      }
+    ],
+    "pick": {
+      "shop": "k7Y2zVvZHlfNmqVO",
+      "score": 12,
+      "freq": 4,
+      "titles": [
+        "% Arabica阿拉比卡咖啡 (武康路店)-环境-门面图片-上海-大众点评网",
+        "% Arabica阿拉比卡咖啡 (武康路店)-菜-西班牙拿铁图片-上海-大众点评网",
+        "% Arabica阿拉比卡咖啡 (武康路店)-菜-柠檬特饮气泡水图片-上海-大众点评网",
+        "% Arabica阿拉比卡咖啡 (武康路店)-商户官方图片-上海美食-大众点评网"
+      ],
+      "urls": [
+        "https://www.dianping.com/shop/k7Y2zVvZHlfNmqVO/photos/tag-%E7%8E%AF%E5%A2%83-%E9%97%A8%E9%9D%A2",
+        "https://www.dianping.com/shop/k7Y2zVvZHlfNmqVO/photos/tag-%E8%8F%9C-%E8%A5%BF%E7%8F%AD%E7%89%99%E6%8B%BF%E9%93%81",
+        "https://www.dianping.com/shop/k7Y2zVvZHlfNmqVO/photos/tag-%E8%8F%9C-%E6%9F%A0%E6%AA%AC%E7%89%B9%E9%A5%AE%E6%B0%94%E6%B3%A1%E6%B0%B4",
+        "https://www.dianping.com/shop/k7Y2zVvZHlfNmqVO/officialphotos"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "k7Y2zVvZHlfNmqVO",
+        "score": 12,
+        "freq": 4,
+        "titles": [
+          "% Arabica阿拉比卡咖啡 (武康路店)-环境-门面图片-上海-大众点评网",
+          "% Arabica阿拉比卡咖啡 (武康路店)-菜-西班牙拿铁图片-上海-大众点评网",
+          "% Arabica阿拉比卡咖啡 (武康路店)-菜-柠檬特饮气泡水图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "98535546",
+        "score": 12,
+        "freq": 3,
+        "titles": [
+          "Arabica阿拉比卡咖啡 (武康路店)】电话_地址_价格_营业时间_复兴西路/丁香花园咖啡团购 - [undefined] - 大众点评网",
+          "% Arabica阿拉比卡咖啡 (武康路店)-图片-上海-大众点评网",
+          "% Arabica阿拉比卡咖啡 (武康路店)-价目表-菜单图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "GabWdP8N9gFeTWHr",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "Arabica阿拉比卡咖啡烘焙工坊】电话_地址_价格_营业时间_外滩商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "102514593",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "% Arabica阿拉比卡咖啡烘焙工坊-价目表图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "70368634",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rumors",
+    "name": "Rumors Coffee 鲁马滋咖啡",
+    "address": "徐汇区湖南路9号甲(近上海图书馆)",
+    "street": "湖南路",
+    "query": "site:dianping.com/shop Rumors Coffee 鲁马滋咖啡 湖南路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/k8B7RJfUizIF8Wz3",
+        "title": "Rumors Coffee Roastery鲁马滋咖啡 (湖南路店)",
+        "shop": "k8B7RJfUizIF8Wz3"
+      },
+      {
+        "url": "https://m.dianping.com/shop/H33f6SzGPXO7gQzm",
+        "title": "【Rumors Coffee Roastery鲁马滋咖啡 (兴国路店)】电话_地址_价格_营业时间_上海影城/新华路咖啡团购 ...",
+        "shop": "H33f6SzGPXO7gQzm"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H33f6SzGPXO7gQzm/photos",
+        "title": "Rumors Coffee Roastery鲁马滋咖啡 (兴国路店)-图片-上海-大众点评网",
+        "shop": "H33f6SzGPXO7gQzm"
+      },
+      {
+        "url": "https://www.dianping.com/shop/4677586/photos/tag-%E8%8F%9C",
+        "title": "Rumors Coffee Roastery鲁马滋咖啡 (湖南路店)-菜图片-上海-大众点评网",
+        "shop": "4677586"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H33f6SzGPXO7gQzm/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "Rumors Coffee Roastery鲁马滋咖啡 (兴国路店)-价目表-菜单图片-上海-大众点评网",
+        "shop": "H33f6SzGPXO7gQzm"
+      },
+      {
+        "url": "https://www.dianping.com/shop/4677586/photos/tag-%E7%8E%AF%E5%A2%83-%E5%A4%A7%E5%A0%82",
+        "title": "Rumors Coffee Roastery鲁马滋咖啡 (湖南路店)-环境-大堂图片-上海-大众点评网",
+        "shop": "4677586"
+      },
+      {
+        "url": "https://www.dianping.com/shop/4677586/photos/tag-%E8%8F%9C-%E7%BB%B4%E4%B9%9F%E7%BA%B3%E5%92%96%E5%95%A1",
+        "title": "Rumors Coffee Roastery鲁马滋咖啡 (湖南路店)-菜-维也纳咖啡图片-上海-大众点评网",
+        "shop": "4677586"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k8B7RJfUizIF8Wz3/photos/tag-%E8%8F%9C-%E5%8D%B1%E5%9C%B0%E9%A9%AC%E6%8B%89%E5%92%96%E5%95%A1",
+        "title": "Rumors Coffee Roastery鲁马滋咖啡 (湖南路店)-菜-危地马拉咖啡图片-上海-大众点评网",
+        "shop": "k8B7RJfUizIF8Wz3"
+      },
+      {
+        "url": "https://www.dianping.com/shop/17823304/officialphotos",
+        "title": "Rumors Coffee Roastery鲁马滋咖啡 (兴国路店)-商户官方图片-上海美食-大众点评网",
+        "shop": "17823304"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k8B7RJfUizIF8Wz3/photos/tag-%E8%8F%9C-%E7%84%A6%E7%B3%96%E9%A6%99%E8%8D%89%E5%B8%83%E4%B8%81",
+        "title": "Rumors Coffee Roastery鲁马滋咖啡 (湖南路店)-菜-焦糖香草布丁图片-上海-大众点评网",
+        "shop": "k8B7RJfUizIF8Wz3"
+      }
+    ],
+    "pick": {
+      "shop": "k8B7RJfUizIF8Wz3",
+      "score": 18,
+      "freq": 3,
+      "titles": [
+        "Rumors Coffee Roastery鲁马滋咖啡 (湖南路店)",
+        "Rumors Coffee Roastery鲁马滋咖啡 (湖南路店)-菜-危地马拉咖啡图片-上海-大众点评网",
+        "Rumors Coffee Roastery鲁马滋咖啡 (湖南路店)-菜-焦糖香草布丁图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/k8B7RJfUizIF8Wz3",
+        "https://www.dianping.com/shop/k8B7RJfUizIF8Wz3/photos/tag-%E8%8F%9C-%E5%8D%B1%E5%9C%B0%E9%A9%AC%E6%8B%89%E5%92%96%E5%95%A1",
+        "https://www.dianping.com/shop/k8B7RJfUizIF8Wz3/photos/tag-%E8%8F%9C-%E7%84%A6%E7%B3%96%E9%A6%99%E8%8D%89%E5%B8%83%E4%B8%81"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "k8B7RJfUizIF8Wz3",
+        "score": 18,
+        "freq": 3,
+        "titles": [
+          "Rumors Coffee Roastery鲁马滋咖啡 (湖南路店)",
+          "Rumors Coffee Roastery鲁马滋咖啡 (湖南路店)-菜-危地马拉咖啡图片-上海-大众点评网",
+          "Rumors Coffee Roastery鲁马滋咖啡 (湖南路店)-菜-焦糖香草布丁图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "4677586",
+        "score": 18,
+        "freq": 3,
+        "titles": [
+          "Rumors Coffee Roastery鲁马滋咖啡 (湖南路店)-菜图片-上海-大众点评网",
+          "Rumors Coffee Roastery鲁马滋咖啡 (湖南路店)-环境-大堂图片-上海-大众点评网",
+          "Rumors Coffee Roastery鲁马滋咖啡 (湖南路店)-菜-维也纳咖啡图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "H33f6SzGPXO7gQzm",
+        "score": 4,
+        "freq": 3,
+        "titles": [
+          "【Rumors Coffee Roastery鲁马滋咖啡 (兴国路店)】电话_地址_价格_营业时间_上海影城/新华路咖啡团购 ...",
+          "Rumors Coffee Roastery鲁马滋咖啡 (兴国路店)-图片-上海-大众点评网",
+          "Rumors Coffee Roastery鲁马滋咖啡 (兴国路店)-价目表-菜单图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "17823304",
+        "score": 4,
+        "freq": 1,
+        "titles": [
+          "Rumors Coffee Roastery鲁马滋咖啡 (兴国路店)-商户官方图片-上海美食-大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gregorius",
+    "name": "Gregorius SHADE",
+    "address": "徐汇区安福路53号(常熟路地铁站8号口步行300米)",
+    "street": "安福路",
+    "query": "site:dianping.com/shop Gregorius SHADE 安福路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/587357260",
+        "title": "【Gregorius SHADE (安福路店)】电话_地址_价格_营业时间_复兴西路/丁香花园咖啡团购 - [undefined] - 大众点评网",
+        "shop": "587357260"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G4jpzS47fU5ShTHE/photos",
+        "title": "Gregorius SHADE (安福路店)-图片-上海-大众点评网",
+        "shop": "G4jpzS47fU5ShTHE"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G4jpzS47fU5ShTHE/photos/tag-%E7%8E%AF%E5%A2%83-%E5%A4%A7%E5%A0%82",
+        "title": "Gregorius SHADE (安福路店)-环境-大堂图片-上海-大众点评网",
+        "shop": "G4jpzS47fU5ShTHE"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1032979685",
+        "title": "【13DE MARZO CAFÉ (上海安福路店)】电话_地址_价格_营业时间_衡山路/复兴西路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1032979685"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G4jpzS47fU5ShTHE/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "title": "Gregorius SHADE (安福路店)-价目表图片-上海-大众点评网",
+        "shop": "G4jpzS47fU5ShTHE"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G4jpzS47fU5ShTHE/photos?pg=2",
+        "title": "Gregorius SHADE-图片-上海-第2页-大众点评网",
+        "shop": "G4jpzS47fU5ShTHE"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G4jpzS47fU5ShTHE/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "Gregorius SHADE-价目表-菜单图片-上海-大众点评网",
+        "shop": "G4jpzS47fU5ShTHE"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1999743438",
+        "title": "【D.Desirable (安福路店)】电话_地址_价格_营业时间_复兴西路/丁香花园服装团购 - [undefined] - 大众点评网",
+        "shop": "1999743438"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l3PxjPWfQKMSzkOP/photos",
+        "title": "Gregorius 航迹-图片-上海-大众点评网",
+        "shop": "l3PxjPWfQKMSzkOP"
+      }
+    ],
+    "pick": {
+      "shop": "G4jpzS47fU5ShTHE",
+      "score": 12,
+      "freq": 5,
+      "titles": [
+        "Gregorius SHADE (安福路店)-图片-上海-大众点评网",
+        "Gregorius SHADE (安福路店)-环境-大堂图片-上海-大众点评网",
+        "Gregorius SHADE (安福路店)-价目表图片-上海-大众点评网",
+        "Gregorius SHADE-图片-上海-第2页-大众点评网",
+        "Gregorius SHADE-价目表-菜单图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://www.dianping.com/shop/G4jpzS47fU5ShTHE/photos",
+        "https://www.dianping.com/shop/G4jpzS47fU5ShTHE/photos/tag-%E7%8E%AF%E5%A2%83-%E5%A4%A7%E5%A0%82",
+        "https://www.dianping.com/shop/G4jpzS47fU5ShTHE/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "https://www.dianping.com/shop/G4jpzS47fU5ShTHE/photos?pg=2",
+        "https://www.dianping.com/shop/G4jpzS47fU5ShTHE/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "G4jpzS47fU5ShTHE",
+        "score": 12,
+        "freq": 5,
+        "titles": [
+          "Gregorius SHADE (安福路店)-图片-上海-大众点评网",
+          "Gregorius SHADE (安福路店)-环境-大堂图片-上海-大众点评网",
+          "Gregorius SHADE (安福路店)-价目表图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "587357260",
+        "score": 12,
+        "freq": 1,
+        "titles": [
+          "【Gregorius SHADE (安福路店)】电话_地址_价格_营业时间_复兴西路/丁香花园咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1032979685",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【13DE MARZO CAFÉ (上海安福路店)】电话_地址_价格_营业时间_衡山路/复兴西路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1999743438",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【D.Desirable (安福路店)】电话_地址_价格_营业时间_复兴西路/丁香花园服装团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "l3PxjPWfQKMSzkOP",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "Gregorius 航迹-图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "1728337528",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "atticlab",
+    "name": "AtticLab 阁楼手冲",
+    "address": "徐汇区武康路98号",
+    "street": "武康路",
+    "query": "site:dianping.com/shop AtticLab 阁楼手冲 武康路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://www.dianping.com/shop/l3UIUqtMRI9eLXZI/photos/tag-%E7%8E%AF%E5%A2%83",
+        "title": "AtticLab Kaffe-环境图片-上海-大众点评网",
+        "shop": "l3UIUqtMRI9eLXZI"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l3UIUqtMRI9eLXZI/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%B4%A6%E5%8D%95",
+        "title": "AtticLab Kaffe-价目表-账单图片-上海-大众点评网",
+        "shop": "l3UIUqtMRI9eLXZI"
+      },
+      {
+        "url": "https://m.dianping.com/shop/G58m51Vc4ikIL0Lv",
+        "title": "【ATELIER IZAKAYA 2.0 (外滩店)】电话_地址_价格_营业时间_外滩商圈日本料理团购 - [undefined] - 大众点评网",
+        "shop": "G58m51Vc4ikIL0Lv"
+      },
+      {
+        "url": "https://m.dianping.com/shop/770105561",
+        "title": "【上海牌咖啡·上海老字号 (华山路店)】电话_地址_价格_营业时间_静安寺商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "770105561"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l3UIUqtMRI9eLXZI/photos/tag-%E7%8E%AF%E5%A2%83-%E9%A4%90%E5%85%B7%E6%91%86%E8%AE%BE",
+        "title": "AtticLab Kaffe-环境-餐具摆设图片-上海-大众点评网",
+        "shop": "l3UIUqtMRI9eLXZI"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l3UIUqtMRI9eLXZI/photos/tag-%E8%8F%9C-%E8%82%AF%E5%B0%BC%E4%BA%9A%E5%90%89%E7%BC%87%E5%9B%BE%E6%B0%B4%E6%B4%97%E5%BE%AE%E6%89%B9%E6%AC%A1%E6%89%8B%E5%86%B2%E5%92%96%E5%95%A1",
+        "title": "AtticLab By LeanVoice嶺聲-菜-肯尼亚吉缇图水洗微批次手冲咖啡图片-上海-大众点评网",
+        "shop": "l3UIUqtMRI9eLXZI"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l3UIUqtMRI9eLXZI/officialphotos",
+        "title": "AtticLab By LeanVoice嶺聲-商户官方图片-上海美食-大众点评网",
+        "shop": "l3UIUqtMRI9eLXZI"
+      },
+      {
+        "url": "https://www.dianping.com/shop/40419238",
+        "title": "大众点评网",
+        "shop": "40419238"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l3UIUqtMRI9eLXZI/photos/tag-%E8%8F%9C-%E6%BE%B3%E7%99%BD",
+        "title": "AtticLab Kaffe-菜-澳白图片-上海-大众点评网",
+        "shop": "l3UIUqtMRI9eLXZI"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H2NnweVAEb4mQOZP/photos",
+        "title": "Atelier Izakaya-图片-上海-大众点评网",
+        "shop": "H2NnweVAEb4mQOZP"
+      }
+    ],
+    "pick": {
+      "shop": "l3UIUqtMRI9eLXZI",
+      "score": 3,
+      "freq": 6,
+      "titles": [
+        "AtticLab Kaffe-环境图片-上海-大众点评网",
+        "AtticLab Kaffe-价目表-账单图片-上海-大众点评网",
+        "AtticLab Kaffe-环境-餐具摆设图片-上海-大众点评网",
+        "AtticLab By LeanVoice嶺聲-菜-肯尼亚吉缇图水洗微批次手冲咖啡图片-上海-大众点评网",
+        "AtticLab By LeanVoice嶺聲-商户官方图片-上海美食-大众点评网",
+        "AtticLab Kaffe-菜-澳白图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://www.dianping.com/shop/l3UIUqtMRI9eLXZI/photos/tag-%E7%8E%AF%E5%A2%83",
+        "https://www.dianping.com/shop/l3UIUqtMRI9eLXZI/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%B4%A6%E5%8D%95",
+        "https://www.dianping.com/shop/l3UIUqtMRI9eLXZI/photos/tag-%E7%8E%AF%E5%A2%83-%E9%A4%90%E5%85%B7%E6%91%86%E8%AE%BE",
+        "https://www.dianping.com/shop/l3UIUqtMRI9eLXZI/photos/tag-%E8%8F%9C-%E8%82%AF%E5%B0%BC%E4%BA%9A%E5%90%89%E7%BC%87%E5%9B%BE%E6%B0%B4%E6%B4%97%E5%BE%AE%E6%89%B9%E6%AC%A1%E6%89%8B%E5%86%B2%E5%92%96%E5%95%A1",
+        "https://www.dianping.com/shop/l3UIUqtMRI9eLXZI/officialphotos",
+        "https://www.dianping.com/shop/l3UIUqtMRI9eLXZI/photos/tag-%E8%8F%9C-%E6%BE%B3%E7%99%BD"
+      ]
+    },
+    "confidence": "low",
+    "ranked": [
+      {
+        "shop": "l3UIUqtMRI9eLXZI",
+        "score": 3,
+        "freq": 6,
+        "titles": [
+          "AtticLab Kaffe-环境图片-上海-大众点评网",
+          "AtticLab Kaffe-价目表-账单图片-上海-大众点评网",
+          "AtticLab Kaffe-环境-餐具摆设图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "G58m51Vc4ikIL0Lv",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "【ATELIER IZAKAYA 2.0 (外滩店)】电话_地址_价格_营业时间_外滩商圈日本料理团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "40419238",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "H2NnweVAEb4mQOZP",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "Atelier Izakaya-图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "770105561",
+        "score": -8,
+        "freq": 0,
+        "titles": [
+          "【上海牌咖啡·上海老字号 (华山路店)】电话_地址_价格_营业时间_静安寺商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "voyage",
+    "name": "VOYAGE COFFEE（永嘉路）",
+    "address": "徐汇区永嘉路502号",
+    "street": "永嘉路",
+    "query": "site:dianping.com/shop VOYAGE COFFEE（永嘉路） 永嘉路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/982280426",
+        "title": "【VOYAGE COFFEE (永嘉路店)】电话_地址_价格_营业时间_音乐学院/五官科医院咖啡团购 - [undefined] - 大众点评网",
+        "shop": "982280426"
+      },
+      {
+        "url": "https://m.dianping.com/shop/l7XPpcoCF34M4wTX",
+        "title": "【VOYAGE COFFEE (永嘉路店)】电话_地址_价格_营业时间_音乐学院/五官科医院咖啡团购 - [undefined] - 大众点评网",
+        "shop": "l7XPpcoCF34M4wTX"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l7XPpcoCF34M4wTX/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "Voyage Coffee (永嘉路店)-价目表-菜单图片-上海-大众点评网",
+        "shop": "l7XPpcoCF34M4wTX"
+      },
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1537848858",
+        "title": "【VOYAGE COFFEE (南锣鼓巷店)】电话_地址_价格_营业时间_地安门咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1537848858"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1990798479",
+        "title": "【VOYAGE COFFEE (三里河公园店)】电话_地址_价格_营业时间_前门商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1990798479"
+      },
+      {
+        "url": "https://m.dianping.com/shop/19013119",
+        "title": "【VOYAGE COFFEE 咖啡烘焙工坊店 (798艺术区店)】电话_地址_价格_营业时间_798/大山子咖啡团购 - [undefined ...",
+        "shop": "19013119"
+      },
+      {
+        "url": "https://m.dianping.com/shop/32668352",
+        "title": "【遊·咖啡CAFE VOYAGE】电话_地址_价格_营业时间_澳门半岛咖啡团购 - [undefined] - 大众点评网",
+        "shop": "32668352"
+      },
+      {
+        "url": "https://m.dianping.com/shop/90947090",
+        "title": "【VOYAGE COFFEE (杨梅竹店)】电话_地址_价格_营业时间_前门/大栅栏咖啡团购 - [undefined] - 大众点评网",
+        "shop": "90947090"
+      },
+      {
+        "url": "https://www.dianping.com/shop/90104816",
+        "title": "大众点评网",
+        "shop": "90104816"
+      }
+    ],
+    "pick": {
+      "shop": "l7XPpcoCF34M4wTX",
+      "score": 15,
+      "freq": 2,
+      "titles": [
+        "【VOYAGE COFFEE (永嘉路店)】电话_地址_价格_营业时间_音乐学院/五官科医院咖啡团购 - [undefined] - 大众点评网",
+        "Voyage Coffee (永嘉路店)-价目表-菜单图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/l7XPpcoCF34M4wTX",
+        "https://www.dianping.com/shop/l7XPpcoCF34M4wTX/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "l7XPpcoCF34M4wTX",
+        "score": 15,
+        "freq": 2,
+        "titles": [
+          "【VOYAGE COFFEE (永嘉路店)】电话_地址_价格_营业时间_音乐学院/五官科医院咖啡团购 - [undefined] - 大众点评网",
+          "Voyage Coffee (永嘉路店)-价目表-菜单图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "982280426",
+        "score": 15,
+        "freq": 1,
+        "titles": [
+          "【VOYAGE COFFEE (永嘉路店)】电话_地址_价格_营业时间_音乐学院/五官科医院咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1990798479",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【VOYAGE COFFEE (三里河公园店)】电话_地址_价格_营业时间_前门商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "19013119",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【VOYAGE COFFEE 咖啡烘焙工坊店 (798艺术区店)】电话_地址_价格_营业时间_798/大山子咖啡团购 - [undefined ..."
+        ]
+      },
+      {
+        "shop": "90947090",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【VOYAGE COFFEE (杨梅竹店)】电话_地址_价格_营业时间_前门/大栅栏咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "32668352",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【遊·咖啡CAFE VOYAGE】电话_地址_价格_营业时间_澳门半岛咖啡团购 - [undefined] - 大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moon",
+    "name": "月球咖啡（永嘉路）",
+    "address": "徐汇区永嘉路527弄1号",
+    "street": "永嘉路",
+    "query": "site:dianping.com/shop 月球咖啡（永嘉路） 永嘉路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://www.dianping.com/shop/k9NhbCgqpOWX6YWv/photos",
+        "title": "月球咖啡retro-图片-上海-大众点评网",
+        "shop": "k9NhbCgqpOWX6YWv"
+      },
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://m.dianping.com/shop/94305266",
+        "title": "【月球咖啡】电话_地址_价格_营业时间_复兴西路/丁香花园咖啡团购 - [undefined] - 大众点评网",
+        "shop": "94305266"
+      },
+      {
+        "url": "https://m.dianping.com/shop/k9NhbCgqpOWX6YWv",
+        "title": "【月球咖啡retro】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "k9NhbCgqpOWX6YWv"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k9NhbCgqpOWX6YWv/photos/tag-%E8%8F%9C-%E5%B0%8F%E6%9C%88%E7%90%83",
+        "title": "月球咖啡retro-菜-小月球图片-上海-大众点评网",
+        "shop": "k9NhbCgqpOWX6YWv"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k9NhbCgqpOWX6YWv/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "月球咖啡retro-价目表-菜单图片-上海-大众点评网",
+        "shop": "k9NhbCgqpOWX6YWv"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://www.dianping.com/shop/18273502/photos/tag-%E8%8F%9C-%E6%8B%BF%E9%93%81%E5%92%96%E5%95%A1",
+        "title": "月球咖啡retro-菜-拿铁咖啡图片-上海-大众点评网",
+        "shop": "18273502"
+      },
+      {
+        "url": "https://m.dianping.com/shop/534394736",
+        "title": "【铁手咖啡制造局Metal Hands (永嘉路店)】电话_地址_价格_营业时间_瑞金宾馆区咖啡团购 - [undefined] - 大众点评网",
+        "shop": "534394736"
+      },
+      {
+        "url": "https://m.dianping.com/shop/18273502",
+        "title": "【月球咖啡retro】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "18273502"
+      }
+    ],
+    "pick": {
+      "shop": "534394736",
+      "score": 9,
+      "freq": 1,
+      "titles": [
+        "【铁手咖啡制造局Metal Hands (永嘉路店)】电话_地址_价格_营业时间_瑞金宾馆区咖啡团购 - [undefined] - 大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/534394736"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "534394736",
+        "score": 9,
+        "freq": 1,
+        "titles": [
+          "【铁手咖啡制造局Metal Hands (永嘉路店)】电话_地址_价格_营业时间_瑞金宾馆区咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "k9NhbCgqpOWX6YWv",
+        "score": 3,
+        "freq": 4,
+        "titles": [
+          "月球咖啡retro-图片-上海-大众点评网",
+          "【月球咖啡retro】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined] - 大众点评网",
+          "月球咖啡retro-菜-小月球图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "18273502",
+        "score": 3,
+        "freq": 2,
+        "titles": [
+          "月球咖啡retro-菜-拿铁咖啡图片-上海-大众点评网",
+          "【月球咖啡retro】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "94305266",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【月球咖啡】电话_地址_价格_营业时间_复兴西路/丁香花园咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "70368634",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "1728337528",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lumiere",
+    "name": "珈琲光景 Cafe Lumière",
+    "address": "徐汇区淮海中路1640-3号",
+    "street": "淮海中路",
+    "query": "site:dianping.com/shop 珈琲光景 Cafe Lumière 淮海中路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://www.dianping.com/shop/katHXbVXOnNtE8Kv/photos",
+        "title": "珈琲光景 Lumière Cafe-图片-上海-大众点评网",
+        "shop": "katHXbVXOnNtE8Kv"
+      },
+      {
+        "url": "https://www.dianping.com/shop/katHXbVXOnNtE8Kv/photos/tag-%E7%8E%AF%E5%A2%83-%E5%A4%A7%E5%A0%82",
+        "title": "珈琲光景 Lumière Cafe-环境-大堂图片-上海-大众点评网",
+        "shop": "katHXbVXOnNtE8Kv"
+      },
+      {
+        "url": "https://www.dianping.com/shop/katHXbVXOnNtE8Kv/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95?pg=3",
+        "title": "珈琲光景 Lumière Cafe-价目表-菜单图片-上海-第3页-大众点评网",
+        "shop": "katHXbVXOnNtE8Kv"
+      },
+      {
+        "url": "https://www.dianping.com/shop/katHXbVXOnNtE8Kv/photos/tag-%E8%8F%9C",
+        "title": "珈琲光景 Lumière Cafe-菜图片-上海-大众点评网",
+        "shop": "katHXbVXOnNtE8Kv"
+      },
+      {
+        "url": "https://www.dianping.com/shop/katHXbVXOnNtE8Kv/officialphotos",
+        "title": "珈琲光景 Lumière Cafe-商户官方图片-上海美食-大众点评网",
+        "shop": "katHXbVXOnNtE8Kv"
+      },
+      {
+        "url": "https://www.dianping.com/shop/katHXbVXOnNtE8Kv/photos/tag-%E8%8F%9C-%E5%93%A5%E6%96%AF%E8%BE%BE%E9%BB%8E%E5%8A%A0",
+        "title": "珈琲光景 Lumière Cafe-菜-哥斯达黎加图片-上海-大众点评网",
+        "shop": "katHXbVXOnNtE8Kv"
+      },
+      {
+        "url": "https://m.dianping.com/shop/841037626",
+        "title": "【上海牌咖啡·上海老字号 (淮海中路店)】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "841037626"
+      },
+      {
+        "url": "https://m.dianping.com/shop/l9qwmkX3FoD9tExc/review_all",
+        "title": "大众点评网 - m.dianping.com",
+        "shop": "l9qwmkX3FoD9tExc"
+      },
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1692055566",
+        "title": "大众点评网",
+        "shop": "1692055566"
+      }
+    ],
+    "pick": {
+      "shop": "katHXbVXOnNtE8Kv",
+      "score": 9,
+      "freq": 6,
+      "titles": [
+        "珈琲光景 Lumière Cafe-图片-上海-大众点评网",
+        "珈琲光景 Lumière Cafe-环境-大堂图片-上海-大众点评网",
+        "珈琲光景 Lumière Cafe-价目表-菜单图片-上海-第3页-大众点评网",
+        "珈琲光景 Lumière Cafe-菜图片-上海-大众点评网",
+        "珈琲光景 Lumière Cafe-商户官方图片-上海美食-大众点评网",
+        "珈琲光景 Lumière Cafe-菜-哥斯达黎加图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://www.dianping.com/shop/katHXbVXOnNtE8Kv/photos",
+        "https://www.dianping.com/shop/katHXbVXOnNtE8Kv/photos/tag-%E7%8E%AF%E5%A2%83-%E5%A4%A7%E5%A0%82",
+        "https://www.dianping.com/shop/katHXbVXOnNtE8Kv/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95?pg=3",
+        "https://www.dianping.com/shop/katHXbVXOnNtE8Kv/photos/tag-%E8%8F%9C",
+        "https://www.dianping.com/shop/katHXbVXOnNtE8Kv/officialphotos",
+        "https://www.dianping.com/shop/katHXbVXOnNtE8Kv/photos/tag-%E8%8F%9C-%E5%93%A5%E6%96%AF%E8%BE%BE%E9%BB%8E%E5%8A%A0"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "katHXbVXOnNtE8Kv",
+        "score": 9,
+        "freq": 6,
+        "titles": [
+          "珈琲光景 Lumière Cafe-图片-上海-大众点评网",
+          "珈琲光景 Lumière Cafe-环境-大堂图片-上海-大众点评网",
+          "珈琲光景 Lumière Cafe-价目表-菜单图片-上海-第3页-大众点评网"
+        ]
+      },
+      {
+        "shop": "841037626",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【上海牌咖啡·上海老字号 (淮海中路店)】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "l9qwmkX3FoD9tExc",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网 - m.dianping.com"
+        ]
+      },
+      {
+        "shop": "70368634",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "1692055566",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yushan",
+    "name": "雨山咖啡（吴兴路店）",
+    "address": "徐汇区吴兴路26号(上海图书馆地铁站3号口步行350米)",
+    "street": "吴兴路",
+    "query": "site:dianping.com/shop 雨山咖啡（吴兴路店） 吴兴路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://www.dianping.com/shop/H2yuq55LbscApFSR/photos",
+        "title": "雨山咖啡 (吴兴路店)-图片-上海-大众点评网",
+        "shop": "H2yuq55LbscApFSR"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H2yuq55LbscApFSR/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "雨山咖啡 (吴兴路店)-价目表-菜单图片-上海-大众点评网",
+        "shop": "H2yuq55LbscApFSR"
+      },
+      {
+        "url": "https://m.dianping.com/shop/796386277",
+        "title": "【J3 coffee&bakery (吴兴路店)】电话_地址_价格_营业时间_衡山路/复兴西路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "796386277"
+      },
+      {
+        "url": "https://m.dianping.com/shop/H33f6SzGPXO7gQzm",
+        "title": "【Rumors Coffee Roastery鲁马滋咖啡 (兴国路店)】电话_地址_价格_营业时间_上海影城/新华路咖啡团购 ...",
+        "shop": "H33f6SzGPXO7gQzm"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H2yuq55LbscApFSR/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "title": "雨山咖啡 (吴兴路店)-价目表图片-上海-大众点评网",
+        "shop": "H2yuq55LbscApFSR"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H2yuq55LbscApFSR/photos/tag-%E7%8E%AF%E5%A2%83-%E5%A4%A7%E5%A0%82",
+        "title": "雨山咖啡 (吴兴路店)-环境-大堂图片-上海-大众点评网",
+        "shop": "H2yuq55LbscApFSR"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l5b5Cid8pKbkyafd/photos?pg=1",
+        "title": "雨山咖啡-图片-上海-大众点评网",
+        "shop": "l5b5Cid8pKbkyafd"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l5b5Cid8pKbkyafd/photos",
+        "title": "雨山咖啡-图片-上海-大众点评网",
+        "shop": "l5b5Cid8pKbkyafd"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l5b5Cid8pKbkyafd/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "雨山咖啡-价目表-菜单图片-上海-大众点评网",
+        "shop": "l5b5Cid8pKbkyafd"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1692055566",
+        "title": "大众点评网",
+        "shop": "1692055566"
+      }
+    ],
+    "pick": {
+      "shop": "H2yuq55LbscApFSR",
+      "score": 12,
+      "freq": 4,
+      "titles": [
+        "雨山咖啡 (吴兴路店)-图片-上海-大众点评网",
+        "雨山咖啡 (吴兴路店)-价目表-菜单图片-上海-大众点评网",
+        "雨山咖啡 (吴兴路店)-价目表图片-上海-大众点评网",
+        "雨山咖啡 (吴兴路店)-环境-大堂图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://www.dianping.com/shop/H2yuq55LbscApFSR/photos",
+        "https://www.dianping.com/shop/H2yuq55LbscApFSR/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "https://www.dianping.com/shop/H2yuq55LbscApFSR/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "https://www.dianping.com/shop/H2yuq55LbscApFSR/photos/tag-%E7%8E%AF%E5%A2%83-%E5%A4%A7%E5%A0%82"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "H2yuq55LbscApFSR",
+        "score": 12,
+        "freq": 4,
+        "titles": [
+          "雨山咖啡 (吴兴路店)-图片-上海-大众点评网",
+          "雨山咖啡 (吴兴路店)-价目表-菜单图片-上海-大众点评网",
+          "雨山咖啡 (吴兴路店)-价目表图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "796386277",
+        "score": 12,
+        "freq": 1,
+        "titles": [
+          "【J3 coffee&bakery (吴兴路店)】电话_地址_价格_营业时间_衡山路/复兴西路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "l5b5Cid8pKbkyafd",
+        "score": 3,
+        "freq": 3,
+        "titles": [
+          "雨山咖啡-图片-上海-大众点评网",
+          "雨山咖啡-图片-上海-大众点评网",
+          "雨山咖啡-价目表-菜单图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "1692055566",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "H33f6SzGPXO7gQzm",
+        "score": -5,
+        "freq": 0,
+        "titles": [
+          "【Rumors Coffee Roastery鲁马滋咖啡 (兴国路店)】电话_地址_价格_营业时间_上海影城/新华路咖啡团购 ..."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dingmu",
+    "name": "酊暮 Coffee Laboratory",
+    "address": "长宁区平武路38号(平武Space)2楼203B",
+    "street": "平武路",
+    "query": "site:dianping.com/shop 酊暮 Coffee Laboratory 平武路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/1434161025",
+        "title": "【酊暮 Coffee Laboratory】电话_地址_价格_营业时间_中山公园/江苏路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1434161025"
+      },
+      {
+        "url": "https://www.dianping.com/shop/40419238",
+        "title": "大众点评网",
+        "shop": "40419238"
+      },
+      {
+        "url": "https://www.dianping.com/shop/867791495",
+        "title": "大众点评网",
+        "shop": "867791495"
+      },
+      {
+        "url": "https://m.dianping.com/shop/986159218",
+        "title": "1919酒饮生活馆·Mojt莫其托咖啡 (一品天下店)",
+        "shop": "986159218"
+      },
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1641907700",
+        "title": "【slooow coffee&bar (两岸大楼店)】电话_地址_价格_营业时间_梅林商圈精酿酒吧团购 - [undefined] - 大众点评网",
+        "shop": "1641907700"
+      },
+      {
+        "url": "https://m.dianping.com/shop/545830748",
+        "title": "【棉里咖啡MulyCoffee&Bistro】电话_地址_价格_营业时间_张江商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "545830748"
+      },
+      {
+        "url": "https://m.dianping.com/shop/737085831",
+        "title": "【P COFFEE by夏朵】电话_地址_价格_营业时间_上海影城/新华路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "737085831"
+      },
+      {
+        "url": "https://m.dianping.com/shop/2115859",
+        "title": "【Alt Coffee】电话_地址_价格_营业时间_海宁路/七浦路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "2115859"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1618259602",
+        "title": "【悦悦咖啡·YUEYUE COFFEE】电话_地址_价格_营业时间_五角场/大学路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1618259602"
+      }
+    ],
+    "pick": {
+      "shop": "1434161025",
+      "score": 8,
+      "freq": 1,
+      "titles": [
+        "【酊暮 Coffee Laboratory】电话_地址_价格_营业时间_中山公园/江苏路咖啡团购 - [undefined] - 大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/1434161025"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "1434161025",
+        "score": 8,
+        "freq": 1,
+        "titles": [
+          "【酊暮 Coffee Laboratory】电话_地址_价格_营业时间_中山公园/江苏路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1641907700",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【slooow coffee&bar (两岸大楼店)】电话_地址_价格_营业时间_梅林商圈精酿酒吧团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "545830748",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【棉里咖啡MulyCoffee&Bistro】电话_地址_价格_营业时间_张江商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "737085831",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【P COFFEE by夏朵】电话_地址_价格_营业时间_上海影城/新华路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "2115859",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【Alt Coffee】电话_地址_价格_营业时间_海宁路/七浦路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1618259602",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【悦悦咖啡·YUEYUE COFFEE】电话_地址_价格_营业时间_五角场/大学路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "volcan",
+    "name": "Café del Volcán 火山咖啡",
+    "address": "徐汇区永康路25号",
+    "street": "永康路",
+    "query": "site:dianping.com/shop Café del Volcán 火山咖啡 永康路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/H1pzfitxnY7Us4Ap",
+        "title": "【Cafe del Volcan (永康路店)】电话_地址_价格_营业时间_音乐学院/五官科医院咖啡团购 - [undefined] - 大众点评网",
+        "shop": "H1pzfitxnY7Us4Ap"
+      },
+      {
+        "url": "https://m.dianping.com/shop/6210774",
+        "title": "【Cafe del Volcan (永康路店)】电话_地址_价格_营业时间_音乐学院/五官科医院咖啡团购 - [undefined] - 大众点评网",
+        "shop": "6210774"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H1pzfitxnY7Us4Ap/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "title": "Cafe del Volcan (永康路店)-价目表图片-上海-大众点评网",
+        "shop": "H1pzfitxnY7Us4Ap"
+      },
+      {
+        "url": "https://www.dianping.com/shop/6210774/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "Cafe del Volcan (永康路店)-价目表-菜单图片-上海-大众点评网",
+        "shop": "6210774"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H1pzfitxnY7Us4Ap/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "Cafe del Volcan (永康路店)-价目表-菜单图片-上海-大众点评网",
+        "shop": "H1pzfitxnY7Us4Ap"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H1pzfitxnY7Us4Ap/photos/tag-%E7%8E%AF%E5%A2%83-%E6%99%AF%E8%A7%82%E4%BD%8D",
+        "title": "Cafe del Volcan (永康路店)-环境-景观位图片-上海-大众点评网",
+        "shop": "H1pzfitxnY7Us4Ap"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://www.dianping.com/shop/867791495",
+        "title": "大众点评网",
+        "shop": "867791495"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H1pzfitxnY7Us4Ap/photos/tag-%E8%8F%9C-%E6%8B%BF%E9%93%81",
+        "title": "Cafe del Volcan (永康路店)-菜-拿铁图片-上海-大众点评网",
+        "shop": "H1pzfitxnY7Us4Ap"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H1pzfitxnY7Us4Ap/photos/tag-%E8%8F%9C-%E9%A6%99%E8%95%89%E6%A0%B8%E6%A1%83%E6%9B%B2%E5%A5%87",
+        "title": "Cafe del Volcan (永康路店)-菜-香蕉核桃曲奇图片-上海-大众点评网",
+        "shop": "H1pzfitxnY7Us4Ap"
+      }
+    ],
+    "pick": {
+      "shop": "H1pzfitxnY7Us4Ap",
+      "score": 9,
+      "freq": 6,
+      "titles": [
+        "【Cafe del Volcan (永康路店)】电话_地址_价格_营业时间_音乐学院/五官科医院咖啡团购 - [undefined] - 大众点评网",
+        "Cafe del Volcan (永康路店)-价目表图片-上海-大众点评网",
+        "Cafe del Volcan (永康路店)-价目表-菜单图片-上海-大众点评网",
+        "Cafe del Volcan (永康路店)-环境-景观位图片-上海-大众点评网",
+        "Cafe del Volcan (永康路店)-菜-拿铁图片-上海-大众点评网",
+        "Cafe del Volcan (永康路店)-菜-香蕉核桃曲奇图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/H1pzfitxnY7Us4Ap",
+        "https://www.dianping.com/shop/H1pzfitxnY7Us4Ap/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "https://www.dianping.com/shop/H1pzfitxnY7Us4Ap/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "https://www.dianping.com/shop/H1pzfitxnY7Us4Ap/photos/tag-%E7%8E%AF%E5%A2%83-%E6%99%AF%E8%A7%82%E4%BD%8D",
+        "https://www.dianping.com/shop/H1pzfitxnY7Us4Ap/photos/tag-%E8%8F%9C-%E6%8B%BF%E9%93%81",
+        "https://www.dianping.com/shop/H1pzfitxnY7Us4Ap/photos/tag-%E8%8F%9C-%E9%A6%99%E8%95%89%E6%A0%B8%E6%A1%83%E6%9B%B2%E5%A5%87"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "H1pzfitxnY7Us4Ap",
+        "score": 9,
+        "freq": 6,
+        "titles": [
+          "【Cafe del Volcan (永康路店)】电话_地址_价格_营业时间_音乐学院/五官科医院咖啡团购 - [undefined] - 大众点评网",
+          "Cafe del Volcan (永康路店)-价目表图片-上海-大众点评网",
+          "Cafe del Volcan (永康路店)-价目表-菜单图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "6210774",
+        "score": 9,
+        "freq": 2,
+        "titles": [
+          "【Cafe del Volcan (永康路店)】电话_地址_价格_营业时间_音乐学院/五官科医院咖啡团购 - [undefined] - 大众点评网",
+          "Cafe del Volcan (永康路店)-价目表-菜单图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "1728337528",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "867791495",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bathe",
+    "name": "BATHE COFFEE（永康路）",
+    "address": "徐汇区永康路70号",
+    "street": "永康路",
+    "query": "site:dianping.com/shop BATHE COFFEE（永康路） 永康路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/130828231",
+        "title": "【BATHE COFFEE (永康路店)】电话_地址_价格_营业时间_音乐学院/五官科医院咖啡团购 - [undefined] - 大众点评网",
+        "shop": "130828231"
+      },
+      {
+        "url": "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos",
+        "title": "Bathe Coffee (永康路店)-图片-上海-大众点评网",
+        "shop": "ESCH1woNXdWIq6sZ"
+      },
+      {
+        "url": "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "title": "Bathe Coffee (永康路店)-价目表图片-上海-大众点评网",
+        "shop": "ESCH1woNXdWIq6sZ"
+      },
+      {
+        "url": "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos/tag-%E7%8E%AF%E5%A2%83-%E5%8C%85%E6%88%BF",
+        "title": "Bathe Coffee (永康路店)-环境-包房图片-上海-大众点评网",
+        "shop": "ESCH1woNXdWIq6sZ"
+      },
+      {
+        "url": "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos/tag-%E7%8E%AF%E5%A2%83-%E9%97%A8%E9%9D%A2?pg=2",
+        "title": "Bathe Coffee (永康路店)-环境-门面图片-上海-第2页-大众点评网",
+        "shop": "ESCH1woNXdWIq6sZ"
+      },
+      {
+        "url": "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos/tag-%E8%8F%9C-%E4%B8%80%E5%9D%97%E8%82%A5%E7%9A%82",
+        "title": "Bathe Coffee (永康路店)-菜-一块肥皂图片-上海-大众点评网",
+        "shop": "ESCH1woNXdWIq6sZ"
+      },
+      {
+        "url": "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos/tag-%E8%8F%9C-%E6%A4%8D%E7%89%A9%E5%9B%AD%E5%86%B7%E8%90%83",
+        "title": "Bathe Coffee (永康路店)-菜-植物园冷萃图片-上海-大众点评网",
+        "shop": "ESCH1woNXdWIq6sZ"
+      },
+      {
+        "url": "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos/tag-%E8%8F%9C-%E6%9C%89%E6%A2%85%E6%9C%89%E8%82%AF%E5%B0%BC%E4%BA%9A",
+        "title": "Bathe Coffee (永康路店)-菜-有梅有肯尼亚图片-上海-大众点评网",
+        "shop": "ESCH1woNXdWIq6sZ"
+      },
+      {
+        "url": "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos/tag-%E8%8F%9C-%E6%A2%85%E6%A2%85%E7%BB%86%E9%9B%A8?pg=9",
+        "title": "Bathe Coffee (永康路店)-菜-梅梅细雨图片-上海-第9页-大众点评网",
+        "shop": "ESCH1woNXdWIq6sZ"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      }
+    ],
+    "pick": {
+      "shop": "ESCH1woNXdWIq6sZ",
+      "score": 15,
+      "freq": 8,
+      "titles": [
+        "Bathe Coffee (永康路店)-图片-上海-大众点评网",
+        "Bathe Coffee (永康路店)-价目表图片-上海-大众点评网",
+        "Bathe Coffee (永康路店)-环境-包房图片-上海-大众点评网",
+        "Bathe Coffee (永康路店)-环境-门面图片-上海-第2页-大众点评网",
+        "Bathe Coffee (永康路店)-菜-一块肥皂图片-上海-大众点评网",
+        "Bathe Coffee (永康路店)-菜-植物园冷萃图片-上海-大众点评网",
+        "Bathe Coffee (永康路店)-菜-有梅有肯尼亚图片-上海-大众点评网",
+        "Bathe Coffee (永康路店)-菜-梅梅细雨图片-上海-第9页-大众点评网"
+      ],
+      "urls": [
+        "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos",
+        "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos/tag-%E7%8E%AF%E5%A2%83-%E5%8C%85%E6%88%BF",
+        "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos/tag-%E7%8E%AF%E5%A2%83-%E9%97%A8%E9%9D%A2?pg=2",
+        "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos/tag-%E8%8F%9C-%E4%B8%80%E5%9D%97%E8%82%A5%E7%9A%82",
+        "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos/tag-%E8%8F%9C-%E6%A4%8D%E7%89%A9%E5%9B%AD%E5%86%B7%E8%90%83",
+        "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos/tag-%E8%8F%9C-%E6%9C%89%E6%A2%85%E6%9C%89%E8%82%AF%E5%B0%BC%E4%BA%9A",
+        "https://www.dianping.com/shop/ESCH1woNXdWIq6sZ/photos/tag-%E8%8F%9C-%E6%A2%85%E6%A2%85%E7%BB%86%E9%9B%A8?pg=9"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "ESCH1woNXdWIq6sZ",
+        "score": 15,
+        "freq": 8,
+        "titles": [
+          "Bathe Coffee (永康路店)-图片-上海-大众点评网",
+          "Bathe Coffee (永康路店)-价目表图片-上海-大众点评网",
+          "Bathe Coffee (永康路店)-环境-包房图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "130828231",
+        "score": 15,
+        "freq": 1,
+        "titles": [
+          "【BATHE COFFEE (永康路店)】电话_地址_价格_营业时间_音乐学院/五官科医院咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1728337528",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bigsur",
+    "name": "BIG SUR COFFEE（永嘉路）",
+    "address": "徐汇区永嘉路277号底层",
+    "street": "永嘉路",
+    "query": "site:dianping.com/shop BIG SUR COFFEE（永嘉路） 永嘉路 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "softfocus",
+    "name": "纽巷咖啡 SOFTFOCUS",
+    "address": "徐汇区天平路街道襄阳南路500号巴黎时韵2511室",
+    "street": "天平路街道襄阳南路",
+    "query": "site:dianping.com/shop 纽巷咖啡 SOFTFOCUS 天平路街道襄阳南路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1692055566",
+        "title": "大众点评网",
+        "shop": "1692055566"
+      },
+      {
+        "url": "https://m.dianping.com/shop/455",
+        "title": "【大众点评】电话_地址_价格_营业时间_团购 - [undefined] - 大众点评网",
+        "shop": "455"
+      },
+      {
+        "url": "https://m.dianping.com/shop/l9qwmkX3FoD9tExc/review_all",
+        "title": "大众点评网 - m.dianping.com",
+        "shop": "l9qwmkX3FoD9tExc"
+      },
+      {
+        "url": "https://www.dianping.com/shop/90104816",
+        "title": "大众点评网",
+        "shop": "90104816"
+      },
+      {
+        "url": "https://m.dianping.com/shop/10487840",
+        "title": "【麦考夫手感烘焙 (新窑路店)】电话_地址_价格_营业时间_瓶窑商圈甜品团购 - [undefined] - 大众点评网",
+        "shop": "10487840"
+      },
+      {
+        "url": "https://m.dianping.com/shop/545830748",
+        "title": "【棉里咖啡MulyCoffee&Bistro】电话_地址_价格_营业时间_张江商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "545830748"
+      },
+      {
+        "url": "https://m.dianping.com/shop/524782659",
+        "title": "【山谷パン屋】电话_地址_价格_营业时间_欧亚南三环面包蛋糕团购 - [undefined] - 大众点评网",
+        "shop": "524782659"
+      },
+      {
+        "url": "https://m.dianping.com/shop/kaNynSx4y7dZgoii/review_all",
+        "title": "大众点评网 - m.dianping.com",
+        "shop": "kaNynSx4y7dZgoii"
+      },
+      {
+        "url": "https://m.dianping.com/shop/22450586",
+        "title": "【唯麦精酿啤酒餐吧 (闽江路店)】电话_地址_价格_营业时间_云霄路西餐团购 - [undefined] - 大众点评网",
+        "shop": "22450586"
+      }
+    ],
+    "pick": {
+      "shop": "545830748",
+      "score": 3,
+      "freq": 1,
+      "titles": [
+        "【棉里咖啡MulyCoffee&Bistro】电话_地址_价格_营业时间_张江商圈咖啡团购 - [undefined] - 大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/545830748"
+      ]
+    },
+    "confidence": "low",
+    "ranked": [
+      {
+        "shop": "545830748",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【棉里咖啡MulyCoffee&Bistro】电话_地址_价格_营业时间_张江商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "70368634",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "1692055566",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "455",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "【大众点评】电话_地址_价格_营业时间_团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "l9qwmkX3FoD9tExc",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网 - m.dianping.com"
+        ]
+      },
+      {
+        "shop": "90104816",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "threehalf",
+    "name": "3½ 三又二分之一",
+    "address": "徐汇区太原路305弄1-10号太原路305弄",
+    "street": "太原路",
+    "query": "site:dianping.com/shop 3½ 三又二分之一 太原路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://m.dianping.com/shop/925254837",
+        "title": "【CUBIC3三立方咖啡 (徐汇万科店)】电话_地址_价格_营业时间_上海南站咖啡团购 - [undefined] - 大众点评网",
+        "shop": "925254837"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://m.dianping.com/shop/G7pdSYtGxfYgX9qf",
+        "title": "【叁叁coffee】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "G7pdSYtGxfYgX9qf"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1298755934",
+        "title": "【Manner Coffee (建国门六号店)】电话_地址_价格_营业时间_建外大街咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1298755934"
+      },
+      {
+        "url": "https://m.dianping.com/shop/H33f6SzGPXO7gQzm",
+        "title": "【Rumors Coffee Roastery鲁马滋咖啡 (兴国路店)】电话_地址_价格_营业时间_上海影城/新华路咖啡团购 ...",
+        "shop": "H33f6SzGPXO7gQzm"
+      },
+      {
+        "url": "https://www.dianping.com/shop/3487297",
+        "title": "大众点评网",
+        "shop": "3487297"
+      },
+      {
+        "url": "https://m.dianping.com/shop/841037626",
+        "title": "【上海牌咖啡·上海老字号 (淮海中路店)】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "841037626"
+      },
+      {
+        "url": "https://www.dianping.com/shop/laHj6t1l1CmTfnjy/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "3号仓库·创意中国菜 (上海首店)-价目表-菜单图片-上海-大众点评网",
+        "shop": "laHj6t1l1CmTfnjy"
+      },
+      {
+        "url": "https://m.dianping.com/shop/110633501",
+        "title": "【Café上海之巅】电话_地址_价格_营业时间_陆家嘴商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "110633501"
+      }
+    ],
+    "pick": {
+      "shop": "G7pdSYtGxfYgX9qf",
+      "score": 3,
+      "freq": 1,
+      "titles": [
+        "【叁叁coffee】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/G7pdSYtGxfYgX9qf"
+      ]
+    },
+    "confidence": "low",
+    "ranked": [
+      {
+        "shop": "G7pdSYtGxfYgX9qf",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【叁叁coffee】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1298755934",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【Manner Coffee (建国门六号店)】电话_地址_价格_营业时间_建外大街咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "70368634",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "925254837",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "【CUBIC3三立方咖啡 (徐汇万科店)】电话_地址_价格_营业时间_上海南站咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1728337528",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "3487297",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ops",
+    "name": "O.P.S. CAFE（太原路）",
+    "address": "徐汇区太原路177弄1号临(近建国西路)",
+    "street": "太原路",
+    "query": "site:dianping.com/shop O.P.S. CAFE（太原路） 太原路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos",
+        "title": "O.p.s. Cafe-图片-上海-大众点评网",
+        "shop": "l2p6Zk0OLjKMt9UG"
+      },
+      {
+        "url": "https://m.dianping.com/shop/93378921",
+        "title": "【O.P.S. CAFE】电话_地址_价格_营业时间_衡山路/复兴西路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "93378921"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos?pg=1",
+        "title": "O.p.s. Cafe-图片-上海-大众点评网",
+        "shop": "l2p6Zk0OLjKMt9UG"
+      },
+      {
+        "url": "https://m.dianping.com/shop/F4hRFRudPD0GoLKj",
+        "title": "【上海和平饭店维克多咖啡厅 Victor's Cafe】电话_地址_价格_营业时间_外滩商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "F4hRFRudPD0GoLKj"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos/tag-%E8%8F%9C",
+        "title": "O.p.s. Cafe-菜图片-上海-大众点评网",
+        "shop": "l2p6Zk0OLjKMt9UG"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos/tag-%E7%8E%AF%E5%A2%83-%E9%97%A8%E9%9D%A2",
+        "title": "O.p.s. Cafe-环境-门面图片-上海-大众点评网",
+        "shop": "l2p6Zk0OLjKMt9UG"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos?pg=2",
+        "title": "O.p.s. Cafe-图片-上海-第2页-大众点评网",
+        "shop": "l2p6Zk0OLjKMt9UG"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "title": "O.p.s. Cafe-价目表图片-上海-大众点评网",
+        "shop": "l2p6Zk0OLjKMt9UG"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos/tag-%E8%8F%9C-%E5%B0%8F%E6%8B%BF%E9%93%81",
+        "title": "O.p.s. Cafe-菜-小拿铁图片-上海-大众点评网",
+        "shop": "l2p6Zk0OLjKMt9UG"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos/tag-%E8%8F%9C-Euphoria",
+        "title": "O.P.S. CAFE-菜-Euphoria图片-上海-大众点评网",
+        "shop": "l2p6Zk0OLjKMt9UG"
+      }
+    ],
+    "pick": {
+      "shop": "l2p6Zk0OLjKMt9UG",
+      "score": 6,
+      "freq": 8,
+      "titles": [
+        "O.p.s. Cafe-图片-上海-大众点评网",
+        "O.p.s. Cafe-图片-上海-大众点评网",
+        "O.p.s. Cafe-菜图片-上海-大众点评网",
+        "O.p.s. Cafe-环境-门面图片-上海-大众点评网",
+        "O.p.s. Cafe-图片-上海-第2页-大众点评网",
+        "O.p.s. Cafe-价目表图片-上海-大众点评网",
+        "O.p.s. Cafe-菜-小拿铁图片-上海-大众点评网",
+        "O.P.S. CAFE-菜-Euphoria图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos",
+        "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos?pg=1",
+        "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos/tag-%E8%8F%9C",
+        "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos/tag-%E7%8E%AF%E5%A2%83-%E9%97%A8%E9%9D%A2",
+        "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos?pg=2",
+        "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos/tag-%E8%8F%9C-%E5%B0%8F%E6%8B%BF%E9%93%81",
+        "https://www.dianping.com/shop/l2p6Zk0OLjKMt9UG/photos/tag-%E8%8F%9C-Euphoria"
+      ]
+    },
+    "confidence": "medium",
+    "ranked": [
+      {
+        "shop": "l2p6Zk0OLjKMt9UG",
+        "score": 6,
+        "freq": 8,
+        "titles": [
+          "O.p.s. Cafe-图片-上海-大众点评网",
+          "O.p.s. Cafe-图片-上海-大众点评网",
+          "O.p.s. Cafe-菜图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "93378921",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【O.P.S. CAFE】电话_地址_价格_营业时间_衡山路/复兴西路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "F4hRFRudPD0GoLKj",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【上海和平饭店维克多咖啡厅 Victor's Cafe】电话_地址_价格_营业时间_外滩商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "captain",
+    "name": "Captain George 风味博物馆",
+    "address": "徐汇区太原路236号",
+    "street": "太原路",
+    "query": "site:dianping.com/shop Captain George 风味博物馆 太原路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/1501140189",
+        "title": "【CaptainGeorge乔治队长 (太平路店)】电话_地址_价格_营业时间_喷水池咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1501140189"
+      },
+      {
+        "url": "https://m.dianping.com/shop/l2uoPeyoQSj1VRn8",
+        "title": "【PETITGEORGECAFE小乔治咖啡馆】电话_地址_价格_营业时间_中山公园/江苏路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "l2uoPeyoQSj1VRn8"
+      },
+      {
+        "url": "https://www.dianping.com/shop/867791495",
+        "title": "大众点评网",
+        "shop": "867791495"
+      },
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1518187487",
+        "title": "【GEORGE COFFEE】电话_地址_价格_营业时间_尖沙咀咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1518187487"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l2uoPeyoQSj1VRn8/photos",
+        "title": "Petitgeorgecafe小乔治咖啡馆-图片-上海-大众点评网",
+        "shop": "l2uoPeyoQSj1VRn8"
+      },
+      {
+        "url": "https://m.dianping.com/shop/616772244",
+        "title": "【captain coffee】电话_地址_价格_营业时间_中山路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "616772244"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k6oZGGivijDUmyD5",
+        "title": "大众点评网",
+        "shop": "k6oZGGivijDUmyD5"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1741013855",
+        "title": "【船长Captain Coffee&Bar】电话_地址_价格_营业时间_华侨城咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1741013855"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1383842345",
+        "title": "【Captain Coffee船长咖啡】电话_地址_价格_营业时间_金贸西路沿线咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1383842345"
+      }
+    ],
+    "pick": {
+      "shop": "l2uoPeyoQSj1VRn8",
+      "score": 3,
+      "freq": 2,
+      "titles": [
+        "【PETITGEORGECAFE小乔治咖啡馆】电话_地址_价格_营业时间_中山公园/江苏路咖啡团购 - [undefined] - 大众点评网",
+        "Petitgeorgecafe小乔治咖啡馆-图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/l2uoPeyoQSj1VRn8",
+        "https://www.dianping.com/shop/l2uoPeyoQSj1VRn8/photos"
+      ]
+    },
+    "confidence": "low",
+    "ranked": [
+      {
+        "shop": "l2uoPeyoQSj1VRn8",
+        "score": 3,
+        "freq": 2,
+        "titles": [
+          "【PETITGEORGECAFE小乔治咖啡馆】电话_地址_价格_营业时间_中山公园/江苏路咖啡团购 - [undefined] - 大众点评网",
+          "Petitgeorgecafe小乔治咖啡馆-图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "1518187487",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【GEORGE COFFEE】电话_地址_价格_营业时间_尖沙咀咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "616772244",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【captain coffee】电话_地址_价格_营业时间_中山路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1741013855",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【船长Captain Coffee&Bar】电话_地址_价格_营业时间_华侨城咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1383842345",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【Captain Coffee船长咖啡】电话_地址_价格_营业时间_金贸西路沿线咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1501140189",
+        "score": 1,
+        "freq": 1,
+        "titles": [
+          "【CaptainGeorge乔治队长 (太平路店)】电话_地址_价格_营业时间_喷水池咖啡团购 - [undefined] - 大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "asayuki",
+    "name": "浅行深作咖啡坊",
+    "address": "徐汇区太原路315-2号",
+    "street": "太原路",
+    "query": "site:dianping.com/shop 浅行深作咖啡坊 太原路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://www.dianping.com/shop/GaDyjzaqcXjmOl5E/photos?pg=10",
+        "title": "浅行深作咖啡坊-图片-上海-第10页-大众点评网",
+        "shop": "GaDyjzaqcXjmOl5E"
+      },
+      {
+        "url": "https://www.dianping.com/shop/GaDyjzaqcXjmOl5E/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "浅行深作咖啡坊-价目表-菜单图片-上海-大众点评网",
+        "shop": "GaDyjzaqcXjmOl5E"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1843067298",
+        "title": "【浅行深作咖啡坊】电话_地址_价格_营业时间_衡山路/复兴西路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1843067298"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1399569614",
+        "title": "【WH.浅咖啡】电话_地址_价格_营业时间_运河西路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1399569614"
+      },
+      {
+        "url": "https://www.dianping.com/shop/GaDyjzaqcXjmOl5E/photos/tag-%E8%8F%9C-%E5%86%B0%E6%8B%BF%E9%93%81",
+        "title": "浅行深作咖啡坊-菜-冰拿铁图片-上海-大众点评网",
+        "shop": "GaDyjzaqcXjmOl5E"
+      },
+      {
+        "url": "https://www.dianping.com/shop/GaDyjzaqcXjmOl5E/photos/tag-%E7%8E%AF%E5%A2%83-%E9%A4%90%E5%85%B7%E6%91%86%E8%AE%BE",
+        "title": "浅行深作咖啡坊-环境-餐具摆设图片-上海-大众点评网",
+        "shop": "GaDyjzaqcXjmOl5E"
+      },
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1987769039",
+        "title": "【0566咖啡製作所 (陆家嘴中心店)】电话_地址_价格_营业时间_陆家嘴商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1987769039"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k2k4uvtjU0MSZIwm/photos",
+        "title": "八角屿咖啡-图片-上海-大众点评网",
+        "shop": "k2k4uvtjU0MSZIwm"
+      }
+    ],
+    "pick": {
+      "shop": "GaDyjzaqcXjmOl5E",
+      "score": 6,
+      "freq": 4,
+      "titles": [
+        "浅行深作咖啡坊-图片-上海-第10页-大众点评网",
+        "浅行深作咖啡坊-价目表-菜单图片-上海-大众点评网",
+        "浅行深作咖啡坊-菜-冰拿铁图片-上海-大众点评网",
+        "浅行深作咖啡坊-环境-餐具摆设图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://www.dianping.com/shop/GaDyjzaqcXjmOl5E/photos?pg=10",
+        "https://www.dianping.com/shop/GaDyjzaqcXjmOl5E/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "https://www.dianping.com/shop/GaDyjzaqcXjmOl5E/photos/tag-%E8%8F%9C-%E5%86%B0%E6%8B%BF%E9%93%81",
+        "https://www.dianping.com/shop/GaDyjzaqcXjmOl5E/photos/tag-%E7%8E%AF%E5%A2%83-%E9%A4%90%E5%85%B7%E6%91%86%E8%AE%BE"
+      ]
+    },
+    "confidence": "medium",
+    "ranked": [
+      {
+        "shop": "GaDyjzaqcXjmOl5E",
+        "score": 6,
+        "freq": 4,
+        "titles": [
+          "浅行深作咖啡坊-图片-上海-第10页-大众点评网",
+          "浅行深作咖啡坊-价目表-菜单图片-上海-大众点评网",
+          "浅行深作咖啡坊-菜-冰拿铁图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "1843067298",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【浅行深作咖啡坊】电话_地址_价格_营业时间_衡山路/复兴西路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1399569614",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "【WH.浅咖啡】电话_地址_价格_营业时间_运河西路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "70368634",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "1728337528",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "1987769039",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "【0566咖啡製作所 (陆家嘴中心店)】电话_地址_价格_营业时间_陆家嘴商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "siddhartha",
+    "name": "悉达多咖啡工作室",
+    "address": "徐汇区建国西路395弄小区门口内右边第一楼302",
+    "street": "建国西路",
+    "query": "site:dianping.com/shop 悉达多咖啡工作室 建国西路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://www.dianping.com/shop/867791495",
+        "title": "大众点评网",
+        "shop": "867791495"
+      },
+      {
+        "url": "https://m.dianping.com/shop/455",
+        "title": "【大众点评】电话_地址_价格_营业时间_团购 - [undefined] - 大众点评网",
+        "shop": "455"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1824949876",
+        "title": "【咖啡丢了Combo专门店 (建国西路店)】电话_地址_价格_营业时间_肇嘉浜路/中山医院咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1824949876"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G8mPsdgnwKcJgO2U/photos",
+        "title": "P+ Coffee咖啡 (建国西路店)-图片-上海-大众点评网",
+        "shop": "G8mPsdgnwKcJgO2U"
+      },
+      {
+        "url": "https://m.dianping.com/shop/l9qwmkX3FoD9tExc/review_all",
+        "title": "大众点评网 - m.dianping.com",
+        "shop": "l9qwmkX3FoD9tExc"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1249518482/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%B4%A6%E5%8D%95",
+        "title": "% Arabica阿拉比卡咖啡 (建国西路店)-价目表-账单图片-上海-大众点评网",
+        "shop": "1249518482"
+      },
+      {
+        "url": "https://m.dianping.com/shop/G8Aqnb9zHK3tLhEL",
+        "title": "【Conred Coffee】电话_地址_价格_营业时间_建国大学咖啡团购 - [undefined] - 大众点评网",
+        "shop": "G8Aqnb9zHK3tLhEL"
+      },
+      {
+        "url": "https://m.dianping.com/shop/kaNynSx4y7dZgoii/review_all",
+        "title": "大众点评网 - m.dianping.com",
+        "shop": "kaNynSx4y7dZgoii"
+      }
+    ],
+    "pick": {
+      "shop": "G8mPsdgnwKcJgO2U",
+      "score": 9,
+      "freq": 1,
+      "titles": [
+        "P+ Coffee咖啡 (建国西路店)-图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://www.dianping.com/shop/G8mPsdgnwKcJgO2U/photos"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "G8mPsdgnwKcJgO2U",
+        "score": 9,
+        "freq": 1,
+        "titles": [
+          "P+ Coffee咖啡 (建国西路店)-图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "1824949876",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【咖啡丢了Combo专门店 (建国西路店)】电话_地址_价格_营业时间_肇嘉浜路/中山医院咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1249518482",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "% Arabica阿拉比卡咖啡 (建国西路店)-价目表-账单图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "G8Aqnb9zHK3tLhEL",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【Conred Coffee】电话_地址_价格_营业时间_建国大学咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "70368634",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "867791495",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dealer",
+    "name": "COFFEE DEALER 咖啡丢了",
+    "address": "徐汇区建国西路310号",
+    "street": "建国西路",
+    "query": "site:dianping.com/shop COFFEE DEALER 咖啡丢了 建国西路 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "roastery",
+    "name": "星巴克臻选上海烘焙工坊",
+    "address": "静安区南京西路789号兴业太古汇N110-N201",
+    "street": "南京西路",
+    "query": "site:dianping.com/shop 星巴克臻选上海烘焙工坊 南京西路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/91629192",
+        "title": "【星巴克臻选上海烘焙工坊】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "91629192"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l1FSz8PBU4DPgF36/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "星巴克臻选上海烘焙工坊-价目表-菜单图片-上海-大众点评网",
+        "shop": "l1FSz8PBU4DPgF36"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1051372240",
+        "title": "【星巴克臻选 (上海恒隆广场4F店)】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1051372240"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l1FSz8PBU4DPgF36/photos",
+        "title": "星巴克臻选上海烘焙工坊-图片-上海-大众点评网",
+        "shop": "l1FSz8PBU4DPgF36"
+      },
+      {
+        "url": "https://m.dianping.com/shop/714125190",
+        "title": "【星巴克臻选 (上海香港兴业中心二座店)】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "714125190"
+      },
+      {
+        "url": "https://m.dianping.com/shop/k73NKwS5eIFeGDZs",
+        "title": "【星巴克臻选 (波特曼店)】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "k73NKwS5eIFeGDZs"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l1FSz8PBU4DPgF36/photos/tag-%E7%8E%AF%E5%A2%83-%E5%A4%A7%E5%A0%82",
+        "title": "星巴克臻选上海烘焙工坊-环境-大堂图片-上海-大众点评网",
+        "shop": "l1FSz8PBU4DPgF36"
+      },
+      {
+        "url": "https://www.dianping.com/shop/91629192/photos/tag-%E8%8F%9C",
+        "title": "星巴克臻选上海烘焙工坊-菜图片-上海-大众点评网",
+        "shop": "91629192"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l1FSz8PBU4DPgF36/photos/tag-%E8%8F%9C",
+        "title": "星巴克臻选上海烘焙工坊-菜图片-上海-大众点评网",
+        "shop": "l1FSz8PBU4DPgF36"
+      },
+      {
+        "url": "https://www.dianping.com/shop/91629192/photos/tag-%E8%8F%9C-%E7%84%99%E6%84%8F%E4%B9%8B%E6%8F%90%E6%8B%89%E7%B1%B3%E8%8B%8F",
+        "title": "星巴克臻选上海烘焙工坊-菜-焙意之提拉米苏图片-上海-大众点评网",
+        "shop": "91629192"
+      }
+    ],
+    "pick": {
+      "shop": "91629192",
+      "score": 9,
+      "freq": 3,
+      "titles": [
+        "【星巴克臻选上海烘焙工坊】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined] - 大众点评网",
+        "星巴克臻选上海烘焙工坊-菜图片-上海-大众点评网",
+        "星巴克臻选上海烘焙工坊-菜-焙意之提拉米苏图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/91629192",
+        "https://www.dianping.com/shop/91629192/photos/tag-%E8%8F%9C",
+        "https://www.dianping.com/shop/91629192/photos/tag-%E8%8F%9C-%E7%84%99%E6%84%8F%E4%B9%8B%E6%8F%90%E6%8B%89%E7%B1%B3%E8%8B%8F"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "91629192",
+        "score": 9,
+        "freq": 3,
+        "titles": [
+          "【星巴克臻选上海烘焙工坊】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined] - 大众点评网",
+          "星巴克臻选上海烘焙工坊-菜图片-上海-大众点评网",
+          "星巴克臻选上海烘焙工坊-菜-焙意之提拉米苏图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "1051372240",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【星巴克臻选 (上海恒隆广场4F店)】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "714125190",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【星巴克臻选 (上海香港兴业中心二座店)】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "k73NKwS5eIFeGDZs",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【星巴克臻选 (波特曼店)】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "l1FSz8PBU4DPgF36",
+        "score": 3,
+        "freq": 4,
+        "titles": [
+          "星巴克臻选上海烘焙工坊-价目表-菜单图片-上海-大众点评网",
+          "星巴克臻选上海烘焙工坊-图片-上海-大众点评网",
+          "星巴克臻选上海烘焙工坊-环境-大堂图片-上海-大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "manner",
+    "name": "Manner Coffee（南阳路 205 号窗口）",
+    "address": "静安区南阳路205号",
+    "street": "南阳路",
+    "query": "site:dianping.com/shop Manner Coffee（南阳路 205 号窗口） 南阳路 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "coffeespot",
+    "name": "Coffee Spot（北京西路 838 弄）",
+    "address": "静安区北京西路838弄4号(南京西路地铁站1号口步行320米)",
+    "street": "北京西路",
+    "query": "site:dianping.com/shop Coffee Spot（北京西路 838 弄） 北京西路 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "page",
+    "name": "page coffee",
+    "address": "静安区陕西北路495号",
+    "street": "陕西北路",
+    "query": "site:dianping.com/shop page coffee 陕西北路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/1350479790",
+        "title": "【THE PAGE CAFE】电话_地址_价格_营业时间_五一广场咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1350479790"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1168210095",
+        "title": "【1691Cafe&Bar】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1168210095"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://www.dianping.com/shop/867791495",
+        "title": "大众点评网",
+        "shop": "867791495"
+      },
+      {
+        "url": "https://m.dianping.com/shop/737085831",
+        "title": "【P COFFEE by夏朵】电话_地址_价格_营业时间_上海影城/新华路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "737085831"
+      },
+      {
+        "url": "https://m.dianping.com/shop/545830748",
+        "title": "【棉里咖啡MulyCoffee&Bistro】电话_地址_价格_营业时间_张江商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "545830748"
+      },
+      {
+        "url": "https://m.dianping.com/shop/iEnm0GnIWYI5YQZM",
+        "title": "【一期一会·Better Together Coffee】电话_地址_价格_营业时间_上海影城/新华路咖啡团购 - [undefined ...",
+        "shop": "iEnm0GnIWYI5YQZM"
+      },
+      {
+        "url": "https://m.dianping.com/shop/770105561",
+        "title": "【上海牌咖啡·上海老字号 (华山路店)】电话_地址_价格_营业时间_静安寺商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "770105561"
+      },
+      {
+        "url": "https://m.dianping.com/shop/G6LNHsGUchw6G97f",
+        "title": "【巴黎春天 (陕西路店)】电话_地址_价格_营业时间_长寿路商圈商场团购 - [undefined] - 大众点评网",
+        "shop": "G6LNHsGUchw6G97f"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1880019406",
+        "title": "【Peet's 皮爷咖啡 (上海世博源店)】电话_地址_价格_营业时间_世博源咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1880019406"
+      }
+    ],
+    "pick": {
+      "shop": "1350479790",
+      "score": 3,
+      "freq": 1,
+      "titles": [
+        "【THE PAGE CAFE】电话_地址_价格_营业时间_五一广场咖啡团购 - [undefined] - 大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/1350479790"
+      ]
+    },
+    "confidence": "low",
+    "ranked": [
+      {
+        "shop": "1350479790",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【THE PAGE CAFE】电话_地址_价格_营业时间_五一广场咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "737085831",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【P COFFEE by夏朵】电话_地址_价格_营业时间_上海影城/新华路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "545830748",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【棉里咖啡MulyCoffee&Bistro】电话_地址_价格_营业时间_张江商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "iEnm0GnIWYI5YQZM",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【一期一会·Better Together Coffee】电话_地址_价格_营业时间_上海影城/新华路咖啡团购 - [undefined ..."
+        ]
+      },
+      {
+        "shop": "1168210095",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "【1691Cafe&Bar】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1728337528",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gms",
+    "name": "GMS coffee lab",
+    "address": "静安区陕西北路143号(南京西路地铁站12号口步行470米)",
+    "street": "陕西北路",
+    "query": "site:dianping.com/shop GMS coffee lab 陕西北路 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "luckydraw",
+    "name": "有容乃大 LuckyDraw",
+    "address": "静安区北京西路1622号(静安寺地铁站出入口步行470米)",
+    "street": "北京西路",
+    "query": "site:dianping.com/shop 有容乃大 LuckyDraw 北京西路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://www.dianping.com/shop/k1S8UDo60FhHs40F/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "title": "有容乃大 LuckyDraw (北京西路店)-价目表图片-上海-大众点评网",
+        "shop": "k1S8UDo60FhHs40F"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k1S8UDo60FhHs40F/photos",
+        "title": "有容乃大 LuckyDraw (北京西路店)-图片-上海-大众点评网",
+        "shop": "k1S8UDo60FhHs40F"
+      },
+      {
+        "url": "https://m.dianping.com/shop/128695681",
+        "title": "【luckincoffee瑞幸咖啡 (上港国际客运中心店)】电话_地址_价格_营业时间_北外滩/外白渡桥咖啡团购 - [undefined ...",
+        "shop": "128695681"
+      },
+      {
+        "url": "https://m.dianping.com/shop/101913704",
+        "title": "【有容乃大 LovelyThoughts (芳华路店)】电话_地址_价格_营业时间_花木商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "101913704"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k1S8UDo60FhHs40F/photos/tag-%E8%8F%9C-%E5%9F%83%E5%A1%9E%E4%BF%84%E6%AF%94%E4%BA%9A%E8%80%B6%E5%8A%A0%E9%9B%AA%E8%8F%B2%E6%97%A5%E6%99%92",
+        "title": "有容乃大 LuckyDraw (北京西路店)-菜-埃塞俄比亚耶加雪菲日晒图片-上海-大众点评网",
+        "shop": "k1S8UDo60FhHs40F"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G3DYXcaayunl5XuG/photos",
+        "title": "有容乃大 LovelyThoughts (芳华路店)-图片-上海-大众点评网",
+        "shop": "G3DYXcaayunl5XuG"
+      },
+      {
+        "url": "https://www.dianping.com/shop/90104816",
+        "title": "大众点评网",
+        "shop": "90104816"
+      },
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://m.dianping.com/shop/G6UVuZYb8VGsVOTm",
+        "title": "【泓0871臻选云南菜 (上海北外滩店)】电话_地址_价格_营业时间_北外滩/外白渡桥云南菜|滇菜团购 - [undefined] - 大众点评网",
+        "shop": "G6UVuZYb8VGsVOTm"
+      }
+    ],
+    "pick": {
+      "shop": "k1S8UDo60FhHs40F",
+      "score": 12,
+      "freq": 3,
+      "titles": [
+        "有容乃大 LuckyDraw (北京西路店)-价目表图片-上海-大众点评网",
+        "有容乃大 LuckyDraw (北京西路店)-图片-上海-大众点评网",
+        "有容乃大 LuckyDraw (北京西路店)-菜-埃塞俄比亚耶加雪菲日晒图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://www.dianping.com/shop/k1S8UDo60FhHs40F/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "https://www.dianping.com/shop/k1S8UDo60FhHs40F/photos",
+        "https://www.dianping.com/shop/k1S8UDo60FhHs40F/photos/tag-%E8%8F%9C-%E5%9F%83%E5%A1%9E%E4%BF%84%E6%AF%94%E4%BA%9A%E8%80%B6%E5%8A%A0%E9%9B%AA%E8%8F%B2%E6%97%A5%E6%99%92"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "k1S8UDo60FhHs40F",
+        "score": 12,
+        "freq": 3,
+        "titles": [
+          "有容乃大 LuckyDraw (北京西路店)-价目表图片-上海-大众点评网",
+          "有容乃大 LuckyDraw (北京西路店)-图片-上海-大众点评网",
+          "有容乃大 LuckyDraw (北京西路店)-菜-埃塞俄比亚耶加雪菲日晒图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "128695681",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【luckincoffee瑞幸咖啡 (上港国际客运中心店)】电话_地址_价格_营业时间_北外滩/外白渡桥咖啡团购 - [undefined ..."
+        ]
+      },
+      {
+        "shop": "1728337528",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "90104816",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "70368634",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "G6UVuZYb8VGsVOTm",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "【泓0871臻选云南菜 (上海北外滩店)】电话_地址_价格_营业时间_北外滩/外白渡桥云南菜|滇菜团购 - [undefined] - 大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dorino",
+    "name": "D.ORINO COFFEE",
+    "address": "静安区康定路833号(昌平路地铁站3号口步行380米)",
+    "street": "康定路",
+    "query": "site:dianping.com/shop D.ORINO COFFEE 康定路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/1728944562",
+        "title": "【D.ORINO COFFEE】电话_地址_价格_营业时间_同乐坊/江宁路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1728944562"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://m.dianping.com/shop/22169714",
+        "title": "【DOE coffee (铜仁路店)】电话_地址_价格_营业时间_静安寺商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "22169714"
+      },
+      {
+        "url": "https://www.dianping.com/shop/22169714/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "DOE coffee (铜仁路店)-价目表-菜单图片-上海-大众点评网",
+        "shop": "22169714"
+      },
+      {
+        "url": "https://m.dianping.com/shop/l6S6Uv4N2ACxH0gS",
+        "title": "【POURNIL糕点铺】电话_地址_价格_营业时间_同乐坊/江宁路甜品团购 - [undefined] - 大众点评网",
+        "shop": "l6S6Uv4N2ACxH0gS"
+      },
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://m.dianping.com/shop/6356150",
+        "title": "【伊诺咖啡 (东川路店)】电话_地址_价格_营业时间_交大闵行校区咖啡团购 - [undefined] - 大众点评网",
+        "shop": "6356150"
+      },
+      {
+        "url": "https://m.dianping.com/shop/848997167",
+        "title": "【Plusone 咖啡 (巨鹿路Landing店)】电话_地址_价格_营业时间_静安寺商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "848997167"
+      },
+      {
+        "url": "https://m.dianping.com/shop/2115859",
+        "title": "【Alt Coffee】电话_地址_价格_营业时间_海宁路/七浦路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "2115859"
+      },
+      {
+        "url": "https://m.dianping.com/shop/545830748",
+        "title": "【棉里咖啡MulyCoffee&Bistro】电话_地址_价格_营业时间_张江商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "545830748"
+      }
+    ],
+    "pick": {
+      "shop": "1728944562",
+      "score": 6,
+      "freq": 1,
+      "titles": [
+        "【D.ORINO COFFEE】电话_地址_价格_营业时间_同乐坊/江宁路咖啡团购 - [undefined] - 大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/1728944562"
+      ]
+    },
+    "confidence": "medium",
+    "ranked": [
+      {
+        "shop": "1728944562",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【D.ORINO COFFEE】电话_地址_价格_营业时间_同乐坊/江宁路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "2115859",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【Alt Coffee】电话_地址_价格_营业时间_海宁路/七浦路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "545830748",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【棉里咖啡MulyCoffee&Bistro】电话_地址_价格_营业时间_张江商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1728337528",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "l6S6Uv4N2ACxH0gS",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "【POURNIL糕点铺】电话_地址_价格_营业时间_同乐坊/江宁路甜品团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "70368634",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arecoffee",
+    "name": "Are Coffee Roasters Living Room",
+    "address": "静安区襄阳北路44弄3号",
+    "street": "襄阳北路",
+    "query": "site:dianping.com/shop Are Coffee Roasters Living Room 襄阳北路 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "oaks19",
+    "name": "Oaks 19",
+    "address": "静安区南阳路72-1号",
+    "street": "南阳路",
+    "query": "site:dianping.com/shop Oaks 19 南阳路 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "cancompany",
+    "name": "CAN COMPANY（延平路）",
+    "address": "静安区延平路247号",
+    "street": "延平路",
+    "query": "site:dianping.com/shop CAN COMPANY（延平路） 延平路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://www.dianping.com/shop/labOJpzgD0LDQiXR/photos",
+        "title": "Can Company (延平社区店)-图片-上海-大众点评网",
+        "shop": "labOJpzgD0LDQiXR"
+      },
+      {
+        "url": "https://www.dianping.com/shop/labOJpzgD0LDQiXR/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "title": "Can Company (延平社区店)-价目表图片-上海-大众点评网",
+        "shop": "labOJpzgD0LDQiXR"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1483218113",
+        "title": "【SOSO盐面包 (延平路店)】电话_地址_价格_营业时间_曹家渡商圈面包蛋糕团购 - [undefined] - 大众点评网",
+        "shop": "1483218113"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1800646159",
+        "title": "【Can cafe】电话_地址_价格_营业时间_江汉路/南京路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1800646159"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G9xL1PIXEdFbeQTc/photos",
+        "title": "一方咖啡-图片-上海-大众点评网",
+        "shop": "G9xL1PIXEdFbeQTc"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G63QgQUAdoqRQy7G/photos",
+        "title": "Can舞蹈工作室-图片-上海丽人-大众点评网",
+        "shop": "G63QgQUAdoqRQy7G"
+      },
+      {
+        "url": "https://www.dianping.com/shop/867791495",
+        "title": "大众点评网",
+        "shop": "867791495"
+      },
+      {
+        "url": "https://m.dianping.com/shop/770105561",
+        "title": "【上海牌咖啡·上海老字号 (华山路店)】电话_地址_价格_营业时间_静安寺商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "770105561"
+      },
+      {
+        "url": "https://m.dianping.com/shop/455",
+        "title": "【大众点评】电话_地址_价格_营业时间_团购 - [undefined] - 大众点评网",
+        "shop": "455"
+      }
+    ],
+    "pick": {
+      "shop": "1483218113",
+      "score": 9,
+      "freq": 1,
+      "titles": [
+        "【SOSO盐面包 (延平路店)】电话_地址_价格_营业时间_曹家渡商圈面包蛋糕团购 - [undefined] - 大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/1483218113"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "1483218113",
+        "score": 9,
+        "freq": 1,
+        "titles": [
+          "【SOSO盐面包 (延平路店)】电话_地址_价格_营业时间_曹家渡商圈面包蛋糕团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "labOJpzgD0LDQiXR",
+        "score": 6,
+        "freq": 2,
+        "titles": [
+          "Can Company (延平社区店)-图片-上海-大众点评网",
+          "Can Company (延平社区店)-价目表图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "1800646159",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【Can cafe】电话_地址_价格_营业时间_江汉路/南京路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "G63QgQUAdoqRQy7G",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "Can舞蹈工作室-图片-上海丽人-大众点评网"
+        ]
+      },
+      {
+        "shop": "1728337528",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "G9xL1PIXEdFbeQTc",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "一方咖啡-图片-上海-大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "miaclement",
+    "name": "Mia&Clément's Brand",
+    "address": "静安区愚园路472号",
+    "street": "愚园路",
+    "query": "site:dianping.com/shop Mia&Clément's Brand 愚园路 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "bluebottle",
+    "name": "Blue Bottle Coffee 蓝瓶咖啡（裕通店）",
+    "address": "静安区长安路908号",
+    "street": "长安路",
+    "query": "site:dianping.com/shop Blue Bottle Coffee 蓝瓶咖啡（裕通店） 长安路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/543050760",
+        "title": "【BlueBottleCoffee蓝瓶咖啡 (裕通店)】电话_地址_价格_营业时间_上海火车站/客运汽车总站咖啡团购 - [undefined ...",
+        "shop": "543050760"
+      },
+      {
+        "url": "https://www.dianping.com/shop/HaTG2ul2D8x1Bidm/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "title": "BlueBottleCoffee蓝瓶咖啡 (裕通店)-价目表图片-上海-大众点评网",
+        "shop": "HaTG2ul2D8x1Bidm"
+      },
+      {
+        "url": "https://m.dianping.com/shop/EeaPNU6E4rlMR3A7",
+        "title": "【BLUE BOTTLE COFFEE】电话_地址_价格_营业时间_后湾咖啡团购 - [undefined] - 大众点评网",
+        "shop": "EeaPNU6E4rlMR3A7"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H2eTPZE6NzIYKCRg/photos",
+        "title": "BlueBottleCoffee蓝瓶咖啡 (张园店)-图片-上海-大众点评网",
+        "shop": "H2eTPZE6NzIYKCRg"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1270401925",
+        "title": "【BlueBottleCoffee蓝瓶咖啡 (静安嘉里中心店)】电话_地址_价格_营业时间_静安寺商圈咖啡团购 - [undefined ...",
+        "shop": "1270401925"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1627077544",
+        "title": "【BlueBottleCoffee蓝瓶咖啡 (蟠龙新天地店)】电话_地址_价格_营业时间_国家会展中心咖啡团购 - [undefined ...",
+        "shop": "1627077544"
+      },
+      {
+        "url": "https://m.dianping.com/shop/35800773",
+        "title": "【BLUE BOTTLE COFFEE (清澄白河店)】电话_地址_价格_营业时间_江东区更多美食团购 - [undefined] - 大众点评网",
+        "shop": "35800773"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H1APtSXe713w4XlH/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "BlueBottleCoffee蓝瓶咖啡 (静安嘉里中心店)-价目表-菜单图片-上海-大众点评网",
+        "shop": "H1APtSXe713w4XlH"
+      },
+      {
+        "url": "https://m.dianping.com/shop/533445205",
+        "title": "【BlueBottleCoffee蓝瓶咖啡 (西岸梦中心店)】电话_地址_价格_营业时间_龙华/西岸咖啡团购 - [undefined ...",
+        "shop": "533445205"
+      },
+      {
+        "url": "https://www.dianping.com/shop/867791495",
+        "title": "大众点评网",
+        "shop": "867791495"
+      }
+    ],
+    "pick": {
+      "shop": "543050760",
+      "score": 17,
+      "freq": 1,
+      "titles": [
+        "【BlueBottleCoffee蓝瓶咖啡 (裕通店)】电话_地址_价格_营业时间_上海火车站/客运汽车总站咖啡团购 - [undefined ..."
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/543050760"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "543050760",
+        "score": 17,
+        "freq": 1,
+        "titles": [
+          "【BlueBottleCoffee蓝瓶咖啡 (裕通店)】电话_地址_价格_营业时间_上海火车站/客运汽车总站咖啡团购 - [undefined ..."
+        ]
+      },
+      {
+        "shop": "HaTG2ul2D8x1Bidm",
+        "score": 17,
+        "freq": 1,
+        "titles": [
+          "BlueBottleCoffee蓝瓶咖啡 (裕通店)-价目表图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "H2eTPZE6NzIYKCRg",
+        "score": 14,
+        "freq": 1,
+        "titles": [
+          "BlueBottleCoffee蓝瓶咖啡 (张园店)-图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "1270401925",
+        "score": 14,
+        "freq": 1,
+        "titles": [
+          "【BlueBottleCoffee蓝瓶咖啡 (静安嘉里中心店)】电话_地址_价格_营业时间_静安寺商圈咖啡团购 - [undefined ..."
+        ]
+      },
+      {
+        "shop": "1627077544",
+        "score": 14,
+        "freq": 1,
+        "titles": [
+          "【BlueBottleCoffee蓝瓶咖啡 (蟠龙新天地店)】电话_地址_价格_营业时间_国家会展中心咖啡团购 - [undefined ..."
+        ]
+      },
+      {
+        "shop": "H1APtSXe713w4XlH",
+        "score": 14,
+        "freq": 1,
+        "titles": [
+          "BlueBottleCoffee蓝瓶咖啡 (静安嘉里中心店)-价目表-菜单图片-上海-大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "radar",
+    "name": "RADAR COFFEE（思南路）",
+    "address": "黄浦区思南路27号(淮海中路地铁站1号口步行230米)",
+    "street": "思南路",
+    "query": "site:dianping.com/shop RADAR COFFEE（思南路） 思南路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/665595739",
+        "title": "【Radar Coffee (思南路店)】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "665595739"
+      },
+      {
+        "url": "https://m.dianping.com/shop/k6b0VyLeaAT7oou6",
+        "title": "【Radar Coffee (思南路店)】电话_地址_价格_营业时间_淮海路咖啡厅团购 - [undefined] - 大众点评网",
+        "shop": "k6b0VyLeaAT7oou6"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k6b0VyLeaAT7oou6/photos",
+        "title": "Radar Coffee (思南路店)-图片-上海-大众点评网",
+        "shop": "k6b0VyLeaAT7oou6"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k6b0VyLeaAT7oou6/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "Radar Coffee (思南路店)-价目表-菜单图片-上海-大众点评网",
+        "shop": "k6b0VyLeaAT7oou6"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k6b0VyLeaAT7oou6/officialphotos",
+        "title": "Radar Coffee (思南路店)-商户官方图片-上海美食-大众点评网",
+        "shop": "k6b0VyLeaAT7oou6"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k6b0VyLeaAT7oou6/photos/tag-%E8%8F%9C-%E8%8E%B2%E8%97%95%E9%81%87",
+        "title": "Radar Coffee (思南路店)-菜-莲藕遇图片-上海-大众点评网",
+        "shop": "k6b0VyLeaAT7oou6"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k6b0VyLeaAT7oou6/photos/tag-%E8%8F%9C-%E8%8A%B1%E9%AD%81%E5%86%B0%E7%BE%8E%E5%BC%8F",
+        "title": "Radar Coffee (思南路店)-菜-花魁冰美式图片-上海-大众点评网",
+        "shop": "k6b0VyLeaAT7oou6"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://m.dianping.com/shop/545830748",
+        "title": "【棉里咖啡MulyCoffee&Bistro】电话_地址_价格_营业时间_张江商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "545830748"
+      },
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      }
+    ],
+    "pick": {
+      "shop": "k6b0VyLeaAT7oou6",
+      "score": 15,
+      "freq": 6,
+      "titles": [
+        "【Radar Coffee (思南路店)】电话_地址_价格_营业时间_淮海路咖啡厅团购 - [undefined] - 大众点评网",
+        "Radar Coffee (思南路店)-图片-上海-大众点评网",
+        "Radar Coffee (思南路店)-价目表-菜单图片-上海-大众点评网",
+        "Radar Coffee (思南路店)-商户官方图片-上海美食-大众点评网",
+        "Radar Coffee (思南路店)-菜-莲藕遇图片-上海-大众点评网",
+        "Radar Coffee (思南路店)-菜-花魁冰美式图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/k6b0VyLeaAT7oou6",
+        "https://www.dianping.com/shop/k6b0VyLeaAT7oou6/photos",
+        "https://www.dianping.com/shop/k6b0VyLeaAT7oou6/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "https://www.dianping.com/shop/k6b0VyLeaAT7oou6/officialphotos",
+        "https://www.dianping.com/shop/k6b0VyLeaAT7oou6/photos/tag-%E8%8F%9C-%E8%8E%B2%E8%97%95%E9%81%87",
+        "https://www.dianping.com/shop/k6b0VyLeaAT7oou6/photos/tag-%E8%8F%9C-%E8%8A%B1%E9%AD%81%E5%86%B0%E7%BE%8E%E5%BC%8F"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "k6b0VyLeaAT7oou6",
+        "score": 15,
+        "freq": 6,
+        "titles": [
+          "【Radar Coffee (思南路店)】电话_地址_价格_营业时间_淮海路咖啡厅团购 - [undefined] - 大众点评网",
+          "Radar Coffee (思南路店)-图片-上海-大众点评网",
+          "Radar Coffee (思南路店)-价目表-菜单图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "665595739",
+        "score": 15,
+        "freq": 1,
+        "titles": [
+          "【Radar Coffee (思南路店)】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "545830748",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【棉里咖啡MulyCoffee&Bistro】电话_地址_价格_营业时间_张江商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1728337528",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "70368634",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blacksheep",
+    "name": "BLACKSHEEP ESPRESSO",
+    "address": "黄浦区茂名南路124号(陕西南路地铁站4号口步行260米)",
+    "street": "茂名南路",
+    "query": "site:dianping.com/shop BLACKSHEEP ESPRESSO 茂名南路 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "liveliness",
+    "name": "禧兴 Liveliness coffee shop",
+    "address": "黄浦区重庆南路12号乙",
+    "street": "重庆南路",
+    "query": "site:dianping.com/shop 禧兴 Liveliness coffee shop 重庆南路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/1613301456",
+        "title": "【禧兴 Liveliness coffee shop】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1613301456"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k8OdvQEPtYtlAZMa/photos",
+        "title": "禧兴 Liveliness coffee shop-图片-上海-大众点评网",
+        "shop": "k8OdvQEPtYtlAZMa"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k8OdvQEPtYtlAZMa/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "禧兴 Liveliness coffee shop-价目表-菜单图片-上海-大众点评网",
+        "shop": "k8OdvQEPtYtlAZMa"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k8OdvQEPtYtlAZMa/photos/tag-%E8%8F%9C",
+        "title": "禧兴 Liveliness coffee shop-菜图片-上海-大众点评网",
+        "shop": "k8OdvQEPtYtlAZMa"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k8OdvQEPtYtlAZMa/photos/tag-%E8%8F%9C-%E6%8A%B9%E8%8C%B6%E6%8B%BF%E9%93%81",
+        "title": "禧兴 Liveliness coffee shop-菜-抹茶拿铁图片-上海-大众点评网",
+        "shop": "k8OdvQEPtYtlAZMa"
+      },
+      {
+        "url": "https://www.dianping.com/shop/90104816",
+        "title": "大众点评网",
+        "shop": "90104816"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k8OdvQEPtYtlAZMa/photos/tag-%E7%8E%AF%E5%A2%83?pg=3",
+        "title": "禧兴 Liveliness coffee shop-环境图片-上海-第3页-大众点评网",
+        "shop": "k8OdvQEPtYtlAZMa"
+      },
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://m.dianping.com/shop/689727356",
+        "title": "【掬咖啡 (JUJU COFFEE)】电话_地址_价格_营业时间_大坪咖啡团购 - [undefined] - 大众点评网",
+        "shop": "689727356"
+      }
+    ],
+    "pick": {
+      "shop": "k8OdvQEPtYtlAZMa",
+      "score": 11,
+      "freq": 5,
+      "titles": [
+        "禧兴 Liveliness coffee shop-图片-上海-大众点评网",
+        "禧兴 Liveliness coffee shop-价目表-菜单图片-上海-大众点评网",
+        "禧兴 Liveliness coffee shop-菜图片-上海-大众点评网",
+        "禧兴 Liveliness coffee shop-菜-抹茶拿铁图片-上海-大众点评网",
+        "禧兴 Liveliness coffee shop-环境图片-上海-第3页-大众点评网"
+      ],
+      "urls": [
+        "https://www.dianping.com/shop/k8OdvQEPtYtlAZMa/photos",
+        "https://www.dianping.com/shop/k8OdvQEPtYtlAZMa/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "https://www.dianping.com/shop/k8OdvQEPtYtlAZMa/photos/tag-%E8%8F%9C",
+        "https://www.dianping.com/shop/k8OdvQEPtYtlAZMa/photos/tag-%E8%8F%9C-%E6%8A%B9%E8%8C%B6%E6%8B%BF%E9%93%81",
+        "https://www.dianping.com/shop/k8OdvQEPtYtlAZMa/photos/tag-%E7%8E%AF%E5%A2%83?pg=3"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "k8OdvQEPtYtlAZMa",
+        "score": 11,
+        "freq": 5,
+        "titles": [
+          "禧兴 Liveliness coffee shop-图片-上海-大众点评网",
+          "禧兴 Liveliness coffee shop-价目表-菜单图片-上海-大众点评网",
+          "禧兴 Liveliness coffee shop-菜图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "1613301456",
+        "score": 11,
+        "freq": 1,
+        "titles": [
+          "【禧兴 Liveliness coffee shop】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "689727356",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【掬咖啡 (JUJU COFFEE)】电话_地址_价格_营业时间_大坪咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "90104816",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "1728337528",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "70368634",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cunkou",
+    "name": "村口大树（长乐路）",
+    "address": "黄浦区长乐路366弄1-32号幸福公寓",
+    "street": "长乐路",
+    "query": "site:dianping.com/shop 村口大树（长乐路） 长乐路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/916837935",
+        "title": "【村口大树 (长乐路店)】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "916837935"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G67S2fD06xikImG8/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "村口大树 (长乐路店)-价目表-菜单图片-上海-大众点评网",
+        "shop": "G67S2fD06xikImG8"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G67S2fD06xikImG8/photos/tag-%E7%8E%AF%E5%A2%83-%E9%97%A8%E9%9D%A2",
+        "title": "村口大树 (长乐路店)-环境-门面图片-上海-大众点评网",
+        "shop": "G67S2fD06xikImG8"
+      },
+      {
+        "url": "https://m.dianping.com/shop/756437364",
+        "title": "【村口大树咖啡酒吧】电话_地址_价格_营业时间_鼓楼咖啡团购 - [undefined] - 大众点评网",
+        "shop": "756437364"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G67S2fD06xikImG8/photos/tag-%E8%8F%9C",
+        "title": "村口大树 (长乐路店)-菜图片-上海-大众点评网",
+        "shop": "G67S2fD06xikImG8"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1099729874",
+        "title": "【大树咖啡BIG TREE COFFEE】电话_地址_价格_营业时间_南苑路/农贸市场咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1099729874"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G67S2fD06xikImG8/photos/tag-%E8%8F%9C-%E5%A4%A7%E5%AF%8C%E5%A4%A7%E6%A1%82",
+        "title": "村口大树 (长乐路店)-菜-大富大桂图片-上海-大众点评网",
+        "shop": "G67S2fD06xikImG8"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G67S2fD06xikImG8/photos",
+        "title": "村口大树-图片-上海-大众点评网",
+        "shop": "G67S2fD06xikImG8"
+      },
+      {
+        "url": "https://m.dianping.com/shop/97772606",
+        "title": "Horiguchi Coffee 堀口咖啡 (洛克外滩源店)",
+        "shop": "97772606"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1594057142",
+        "title": "【村口井树】电话_地址_价格_营业时间_大沙地咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1594057142"
+      }
+    ],
+    "pick": {
+      "shop": "G67S2fD06xikImG8",
+      "score": 12,
+      "freq": 5,
+      "titles": [
+        "村口大树 (长乐路店)-价目表-菜单图片-上海-大众点评网",
+        "村口大树 (长乐路店)-环境-门面图片-上海-大众点评网",
+        "村口大树 (长乐路店)-菜图片-上海-大众点评网",
+        "村口大树 (长乐路店)-菜-大富大桂图片-上海-大众点评网",
+        "村口大树-图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://www.dianping.com/shop/G67S2fD06xikImG8/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "https://www.dianping.com/shop/G67S2fD06xikImG8/photos/tag-%E7%8E%AF%E5%A2%83-%E9%97%A8%E9%9D%A2",
+        "https://www.dianping.com/shop/G67S2fD06xikImG8/photos/tag-%E8%8F%9C",
+        "https://www.dianping.com/shop/G67S2fD06xikImG8/photos/tag-%E8%8F%9C-%E5%A4%A7%E5%AF%8C%E5%A4%A7%E6%A1%82",
+        "https://www.dianping.com/shop/G67S2fD06xikImG8/photos"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "G67S2fD06xikImG8",
+        "score": 12,
+        "freq": 5,
+        "titles": [
+          "村口大树 (长乐路店)-价目表-菜单图片-上海-大众点评网",
+          "村口大树 (长乐路店)-环境-门面图片-上海-大众点评网",
+          "村口大树 (长乐路店)-菜图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "916837935",
+        "score": 12,
+        "freq": 1,
+        "titles": [
+          "【村口大树 (长乐路店)】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "756437364",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【村口大树咖啡酒吧】电话_地址_价格_营业时间_鼓楼咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1099729874",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "【大树咖啡BIG TREE COFFEE】电话_地址_价格_营业时间_南苑路/农贸市场咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "97772606",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "Horiguchi Coffee 堀口咖啡 (洛克外滩源店)"
+        ]
+      },
+      {
+        "shop": "1594057142",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "【村口井树】电话_地址_价格_营业时间_大沙地咖啡团购 - [undefined] - 大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "omnibus",
+    "name": "Omnibus Coffee",
+    "address": "黄浦区云南北路16号",
+    "street": "云南北路",
+    "query": "site:dianping.com/shop Omnibus Coffee 云南北路 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "always",
+    "name": "Always Coffee Roaster",
+    "address": "黄浦区九江路501号106室(南京东路地铁站4号口步行100米)",
+    "street": "九江路",
+    "query": "site:dianping.com/shop Always Coffee Roaster 九江路 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "horiguchi",
+    "name": "HORIGUCHI COFFEE 堀口珈琲（外滩源）",
+    "address": "黄浦区圆明园路133号女青年会大楼1层",
+    "street": "圆明园路",
+    "query": "site:dianping.com/shop HORIGUCHI COFFEE 堀口珈琲（外滩源） 圆明园路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/97772606",
+        "title": "Horiguchi Coffee 堀口咖啡 (洛克外滩源店)",
+        "shop": "97772606"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G93LwlujWfNVAY7K/photos",
+        "title": "Horiguchi Coffee 堀口咖啡 (洛克外滩源店)-图片-上海-大众点评网",
+        "shop": "G93LwlujWfNVAY7K"
+      },
+      {
+        "url": "https://www.dianping.com/shop/97772606/photos/tag-%E8%8F%9C",
+        "title": "Horiguchi Coffee 堀口咖啡 (洛克外滩源店)-菜图片-上海-大众点评网",
+        "shop": "97772606"
+      },
+      {
+        "url": "https://m.dianping.com/shop/710703425",
+        "title": "【HORIGUCHI COFFEE 堀口咖啡 (恒隆广场店)】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined ...",
+        "shop": "710703425"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G93LwlujWfNVAY7K/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "title": "Horiguchi Coffee 堀口咖啡 (洛克外滩源店)-价目表图片-上海-大众点评网",
+        "shop": "G93LwlujWfNVAY7K"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G93LwlujWfNVAY7K/photos/tag-%E7%8E%AF%E5%A2%83-%E6%99%AF%E8%A7%82%E4%BD%8D",
+        "title": "Horiguchi Coffee堀口咖啡 (洛克·外滩源店)-环境-景观位图片-上海-大众点评网",
+        "shop": "G93LwlujWfNVAY7K"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G93LwlujWfNVAY7K/photos/tag-%E8%8F%9C-%E5%8F%8C%E5%B1%82%E8%8A%9D%E5%A3%AB%E8%9B%8B%E7%B3%95",
+        "title": "Horiguchi Coffee堀口咖啡 (洛克·外滩源店)-菜-双层芝士蛋糕图片-上海-大众点评网",
+        "shop": "G93LwlujWfNVAY7K"
+      },
+      {
+        "url": "https://www.dianping.com/shop/97772606/officialphotos",
+        "title": "Horiguchi Coffee堀口咖啡 (洛克·外滩源店)-商户官方图片-上海美食-大众点评网",
+        "shop": "97772606"
+      },
+      {
+        "url": "https://m.dianping.com/shop/93547183",
+        "title": "【逸道 (益丰·外滩源店)】电话_地址_价格_营业时间_外滩商圈淮扬菜团购 - [undefined] - 大众点评网",
+        "shop": "93547183"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1692055566",
+        "title": "大众点评网",
+        "shop": "1692055566"
+      }
+    ],
+    "pick": {
+      "shop": "G93LwlujWfNVAY7K",
+      "score": 9,
+      "freq": 4,
+      "titles": [
+        "Horiguchi Coffee 堀口咖啡 (洛克外滩源店)-图片-上海-大众点评网",
+        "Horiguchi Coffee 堀口咖啡 (洛克外滩源店)-价目表图片-上海-大众点评网",
+        "Horiguchi Coffee堀口咖啡 (洛克·外滩源店)-环境-景观位图片-上海-大众点评网",
+        "Horiguchi Coffee堀口咖啡 (洛克·外滩源店)-菜-双层芝士蛋糕图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://www.dianping.com/shop/G93LwlujWfNVAY7K/photos",
+        "https://www.dianping.com/shop/G93LwlujWfNVAY7K/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "https://www.dianping.com/shop/G93LwlujWfNVAY7K/photos/tag-%E7%8E%AF%E5%A2%83-%E6%99%AF%E8%A7%82%E4%BD%8D",
+        "https://www.dianping.com/shop/G93LwlujWfNVAY7K/photos/tag-%E8%8F%9C-%E5%8F%8C%E5%B1%82%E8%8A%9D%E5%A3%AB%E8%9B%8B%E7%B3%95"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "G93LwlujWfNVAY7K",
+        "score": 9,
+        "freq": 4,
+        "titles": [
+          "Horiguchi Coffee 堀口咖啡 (洛克外滩源店)-图片-上海-大众点评网",
+          "Horiguchi Coffee 堀口咖啡 (洛克外滩源店)-价目表图片-上海-大众点评网",
+          "Horiguchi Coffee堀口咖啡 (洛克·外滩源店)-环境-景观位图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "97772606",
+        "score": 9,
+        "freq": 3,
+        "titles": [
+          "Horiguchi Coffee 堀口咖啡 (洛克外滩源店)",
+          "Horiguchi Coffee 堀口咖啡 (洛克外滩源店)-菜图片-上海-大众点评网",
+          "Horiguchi Coffee堀口咖啡 (洛克·外滩源店)-商户官方图片-上海美食-大众点评网"
+        ]
+      },
+      {
+        "shop": "710703425",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【HORIGUCHI COFFEE 堀口咖啡 (恒隆广场店)】电话_地址_价格_营业时间_南京西路商圈咖啡团购 - [undefined ..."
+        ]
+      },
+      {
+        "shop": "93547183",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【逸道 (益丰·外滩源店)】电话_地址_价格_营业时间_外滩商圈淮扬菜团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1692055566",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yuanli",
+    "name": "into the force 原力飞行",
+    "address": "长宁区愚园路1107号A106(入口位于凤冈路)",
+    "street": "愚园路",
+    "query": "site:dianping.com/shop into the force 原力飞行 愚园路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/k1ThmcPJDO7lepMU",
+        "title": "【into_the force 原力飞行】电话_地址_价格_营业时间_中山公园/江苏路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "k1ThmcPJDO7lepMU"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1622499955",
+        "title": "【into_the force 原力飞行】电话_地址_价格_营业时间_中山公园/江苏路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1622499955"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k1ThmcPJDO7lepMU/photos/tag-%E8%8F%9C-8%E5%8F%B7%E5%92%96%E5%95%A1",
+        "title": "into_the force 原力飞行-菜-8号咖啡图片-上海-大众点评网",
+        "shop": "k1ThmcPJDO7lepMU"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k1ThmcPJDO7lepMU/officialphotos",
+        "title": "into_the force 原力飞行-商户官方图片-上海美食-大众点评网",
+        "shop": "k1ThmcPJDO7lepMU"
+      },
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://www.dianping.com/shop/867791495",
+        "title": "大众点评网",
+        "shop": "867791495"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1551721929",
+        "title": "【3号仓库·创意中国菜 (城隍庙·豫园店)】电话_地址_价格_营业时间_城隍庙/豫园创意菜团购 - [undefined] - 大众点评网",
+        "shop": "1551721929"
+      },
+      {
+        "url": "https://m.dianping.com/shop/l6S6Uv4N2ACxH0gS",
+        "title": "【POURNIL糕点铺】电话_地址_价格_营业时间_同乐坊/江宁路甜品团购 - [undefined] - 大众点评网",
+        "shop": "l6S6Uv4N2ACxH0gS"
+      },
+      {
+        "url": "https://m.dianping.com/shop/455",
+        "title": "【大众点评】电话_地址_价格_营业时间_团购 - [undefined] - 大众点评网",
+        "shop": "455"
+      }
+    ],
+    "pick": {
+      "shop": "k1ThmcPJDO7lepMU",
+      "score": 12,
+      "freq": 3,
+      "titles": [
+        "【into_the force 原力飞行】电话_地址_价格_营业时间_中山公园/江苏路咖啡团购 - [undefined] - 大众点评网",
+        "into_the force 原力飞行-菜-8号咖啡图片-上海-大众点评网",
+        "into_the force 原力飞行-商户官方图片-上海美食-大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/k1ThmcPJDO7lepMU",
+        "https://www.dianping.com/shop/k1ThmcPJDO7lepMU/photos/tag-%E8%8F%9C-8%E5%8F%B7%E5%92%96%E5%95%A1",
+        "https://www.dianping.com/shop/k1ThmcPJDO7lepMU/officialphotos"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "k1ThmcPJDO7lepMU",
+        "score": 12,
+        "freq": 3,
+        "titles": [
+          "【into_the force 原力飞行】电话_地址_价格_营业时间_中山公园/江苏路咖啡团购 - [undefined] - 大众点评网",
+          "into_the force 原力飞行-菜-8号咖啡图片-上海-大众点评网",
+          "into_the force 原力飞行-商户官方图片-上海美食-大众点评网"
+        ]
+      },
+      {
+        "shop": "1622499955",
+        "score": 12,
+        "freq": 1,
+        "titles": [
+          "【into_the force 原力飞行】电话_地址_价格_营业时间_中山公园/江苏路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "70368634",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "1728337528",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "867791495",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "1551721929",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "【3号仓库·创意中国菜 (城隍庙·豫园店)】电话_地址_价格_营业时间_城隍庙/豫园创意菜团购 - [undefined] - 大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sweetback",
+    "name": "SWEETBACK COFFEE",
+    "address": "长宁区法华镇路889号",
+    "street": "法华镇路",
+    "query": "site:dianping.com/shop SWEETBACK COFFEE 法华镇路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/66652257",
+        "title": "【Seesaw Coffee (环贸iapm店)】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "66652257"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1900929191",
+        "title": "Fortunate Vegan Café (上海幸福咖啡店) - dianping.com",
+        "shop": "1900929191"
+      },
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://m.dianping.com/shop/571301",
+        "title": "【法华汤包馆 (法华镇路店)】电话_地址_价格_营业时间_上海影城/新华路包子团购 - [undefined] - 大众点评网",
+        "shop": "571301"
+      },
+      {
+        "url": "https://m.dianping.com/shop/455",
+        "title": "【大众点评】电话_地址_价格_营业时间_团购 - [undefined] - 大众点评网",
+        "shop": "455"
+      },
+      {
+        "url": "https://www.dianping.com/shop/3487297",
+        "title": "大众点评网",
+        "shop": "3487297"
+      },
+      {
+        "url": "https://m.dianping.com/shop/9965646",
+        "title": "【COSTA COFFEE (上海五玠坊店)】电话_地址_价格_营业时间_三林地区咖啡团购 - [undefined] - 大众点评网",
+        "shop": "9965646"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1983174824",
+        "title": "【空咖 (大华老镇嘉年华店)】电话_地址_价格_营业时间_上海大学咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1983174824"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1618259602",
+        "title": "【悦悦咖啡·YUEYUE COFFEE】电话_地址_价格_营业时间_五角场/大学路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1618259602"
+      }
+    ],
+    "pick": {
+      "shop": "571301",
+      "score": 6,
+      "freq": 1,
+      "titles": [
+        "【法华汤包馆 (法华镇路店)】电话_地址_价格_营业时间_上海影城/新华路包子团购 - [undefined] - 大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/571301"
+      ]
+    },
+    "confidence": "medium",
+    "ranked": [
+      {
+        "shop": "571301",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【法华汤包馆 (法华镇路店)】电话_地址_价格_营业时间_上海影城/新华路包子团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "66652257",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【Seesaw Coffee (环贸iapm店)】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "9965646",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【COSTA COFFEE (上海五玠坊店)】电话_地址_价格_营业时间_三林地区咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1618259602",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【悦悦咖啡·YUEYUE COFFEE】电话_地址_价格_营业时间_五角场/大学路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1728337528",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "大众点评网"
+        ]
+      },
+      {
+        "shop": "1900929191",
+        "score": 0,
+        "freq": 0,
+        "titles": [
+          "Fortunate Vegan Café (上海幸福咖啡店) - dianping.com"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "goat",
+    "name": "Goat is Dancing cafe",
+    "address": "徐汇区广元路194号",
+    "street": "广元路",
+    "query": "site:dianping.com/shop Goat is Dancing cafe 广元路 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "hawside",
+    "name": "Haw Side Coffee",
+    "address": "徐汇区中山南二路2031-4号",
+    "street": "中山南二路",
+    "query": "site:dianping.com/shop Haw Side Coffee 中山南二路 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "aftertaste",
+    "name": "aftertaste Coffee（前滩）",
+    "address": "浦东新区江泳路86号W3-102单元（前滩公园巷）",
+    "street": "江泳路",
+    "query": "site:dianping.com/shop aftertaste Coffee（前滩） 江泳路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/642487805",
+        "title": "【aftertaste Coffee】电话_地址_价格_营业时间_前滩咖啡团购 - [undefined] - 大众点评网",
+        "shop": "642487805"
+      },
+      {
+        "url": "https://m.dianping.com/shop/699926938",
+        "title": "【Seesaw Coffee (前滩中心店)】电话_地址_价格_营业时间_前滩咖啡团购 - [undefined] - 大众点评网",
+        "shop": "699926938"
+      },
+      {
+        "url": "https://www.dianping.com/shop/867791495",
+        "title": "大众点评网",
+        "shop": "867791495"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1210937181",
+        "title": "【星巴克 (上海前滩太古里B1F店)】电话_地址_价格_营业时间_前滩咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1210937181"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1014412205",
+        "title": "【一尺花园 (前滩休闲公园店)】电话_地址_价格_营业时间_前滩咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1014412205"
+      },
+      {
+        "url": "https://m.dianping.com/shop/538346471",
+        "title": "【Komeda's Coffee口美达咖啡 (前滩店)】电话_地址_价格_营业时间_前滩咖啡团购 - [undefined] - 大众点评网",
+        "shop": "538346471"
+      },
+      {
+        "url": "https://dianping.com/shop/70368634",
+        "title": "大众点评网",
+        "shop": "70368634"
+      },
+      {
+        "url": "https://m.dianping.com/shop/737085831",
+        "title": "【P COFFEE by夏朵】电话_地址_价格_营业时间_上海影城/新华路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "737085831"
+      },
+      {
+        "url": "https://m.dianping.com/shop/2115859",
+        "title": "【Alt Coffee】电话_地址_价格_营业时间_海宁路/七浦路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "2115859"
+      }
+    ],
+    "pick": {
+      "shop": "642487805",
+      "score": 8,
+      "freq": 1,
+      "titles": [
+        "【aftertaste Coffee】电话_地址_价格_营业时间_前滩咖啡团购 - [undefined] - 大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/642487805"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "642487805",
+        "score": 8,
+        "freq": 1,
+        "titles": [
+          "【aftertaste Coffee】电话_地址_价格_营业时间_前滩咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "699926938",
+        "score": 5,
+        "freq": 1,
+        "titles": [
+          "【Seesaw Coffee (前滩中心店)】电话_地址_价格_营业时间_前滩咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "538346471",
+        "score": 5,
+        "freq": 1,
+        "titles": [
+          "【Komeda's Coffee口美达咖啡 (前滩店)】电话_地址_价格_营业时间_前滩咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "737085831",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【P COFFEE by夏朵】电话_地址_价格_营业时间_上海影城/新华路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "2115859",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【Alt Coffee】电话_地址_价格_营业时间_海宁路/七浦路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1210937181",
+        "score": 2,
+        "freq": 1,
+        "titles": [
+          "【星巴克 (上海前滩太古里B1F店)】电话_地址_价格_营业时间_前滩咖啡团购 - [undefined] - 大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stop",
+    "name": "STOP COFFEE（福山路）",
+    "address": "浦东新区福山路309号1幢临4(世纪大道地铁站6号口步行120米)",
+    "street": "福山路",
+    "query": "site:dianping.com/shop STOP COFFEE（福山路） 福山路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://www.dianping.com/shop/k22rAUTjobYuhY7z/photos",
+        "title": "Stop Coffee (福山路店)-图片-上海-大众点评网",
+        "shop": "k22rAUTjobYuhY7z"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k22rAUTjobYuhY7z/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "Stop Coffee (福山路店)-价目表-菜单图片-上海-大众点评网",
+        "shop": "k22rAUTjobYuhY7z"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1661410420",
+        "title": "【士多咖啡·Stop Coffee】电话_地址_价格_营业时间_江南大道沿线咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1661410420"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1373857669",
+        "title": "【COFFEE AROUND (花城广场店)】电话_地址_价格_营业时间_花城汇/高德置地咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1373857669"
+      },
+      {
+        "url": "https://www.dianping.com/shop/102384368/officialphotos",
+        "title": "Stop Coffee (福山路店)-商户官方图片-上海美食-大众点评网",
+        "shop": "102384368"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1617182916",
+        "title": "【STOP COFFEE (漕河泾店)】电话_地址_价格_营业时间_漕河泾/田林咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1617182916"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1692055566",
+        "title": "大众点评网",
+        "shop": "1692055566"
+      },
+      {
+        "url": "https://m.dianping.com/shop/770105561",
+        "title": "【上海牌咖啡·上海老字号 (华山路店)】电话_地址_价格_营业时间_静安寺商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "770105561"
+      },
+      {
+        "url": "https://m.dianping.com/shop/9965646",
+        "title": "【COSTA COFFEE (上海五玠坊店)】电话_地址_价格_营业时间_三林地区咖啡团购 - [undefined] - 大众点评网",
+        "shop": "9965646"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1900929191",
+        "title": "【Fortunate Vegan Café (上海幸福咖啡店)】电话_地址_价格_营业时间_衡山路/复兴西路咖啡团购 - [undefined ...",
+        "shop": "1900929191"
+      }
+    ],
+    "pick": {
+      "shop": "k22rAUTjobYuhY7z",
+      "score": 15,
+      "freq": 2,
+      "titles": [
+        "Stop Coffee (福山路店)-图片-上海-大众点评网",
+        "Stop Coffee (福山路店)-价目表-菜单图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://www.dianping.com/shop/k22rAUTjobYuhY7z/photos",
+        "https://www.dianping.com/shop/k22rAUTjobYuhY7z/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "k22rAUTjobYuhY7z",
+        "score": 15,
+        "freq": 2,
+        "titles": [
+          "Stop Coffee (福山路店)-图片-上海-大众点评网",
+          "Stop Coffee (福山路店)-价目表-菜单图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "102384368",
+        "score": 15,
+        "freq": 1,
+        "titles": [
+          "Stop Coffee (福山路店)-商户官方图片-上海美食-大众点评网"
+        ]
+      },
+      {
+        "shop": "1661410420",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【士多咖啡·Stop Coffee】电话_地址_价格_营业时间_江南大道沿线咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1617182916",
+        "score": 6,
+        "freq": 1,
+        "titles": [
+          "【STOP COFFEE (漕河泾店)】电话_地址_价格_营业时间_漕河泾/田林咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1373857669",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【COFFEE AROUND (花城广场店)】电话_地址_价格_营业时间_花城汇/高德置地咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "9965646",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【COSTA COFFEE (上海五玠坊店)】电话_地址_价格_营业时间_三林地区咖啡团购 - [undefined] - 大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blatage",
+    "name": "BLATAGE COFFEE",
+    "address": "浦东新区滨江大道4594号",
+    "street": "滨江大道",
+    "query": "site:dianping.com/shop BLATAGE COFFEE 滨江大道 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/95687428",
+        "title": "【BLATAGE COFFEE】电话_地址_价格_营业时间_塘桥商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "95687428"
+      },
+      {
+        "url": "https://m.dianping.com/shop/H6M7h0NsRR7ZMxKl",
+        "title": "【BLATAGE COFFEE】电话_地址_价格_营业时间_塘桥咖啡团购 - [undefined] - 大众点评网",
+        "shop": "H6M7h0NsRR7ZMxKl"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H6M7h0NsRR7ZMxKl/photos",
+        "title": "Blatage Coffee-图片-上海-大众点评网",
+        "shop": "H6M7h0NsRR7ZMxKl"
+      },
+      {
+        "url": "https://www.dianping.com/shop/95687428/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "Blatage Coffee-价目表-菜单图片-上海-大众点评网",
+        "shop": "95687428"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H6M7h0NsRR7ZMxKl/photos/tag-%E7%8E%AF%E5%A2%83",
+        "title": "Blatage Coffee-环境图片-上海-大众点评网",
+        "shop": "H6M7h0NsRR7ZMxKl"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H6M7h0NsRR7ZMxKl/photos?pg=3",
+        "title": "Blatage Coffee-图片-上海-第3页-大众点评网",
+        "shop": "H6M7h0NsRR7ZMxKl"
+      },
+      {
+        "url": "https://www.dianping.com/shop/95687428/photos/tag-%E8%8F%9C-%E9%9F%A9%E5%BC%8F%E9%A3%8E%E5%91%B3%E9%BB%91%E7%83%AD%E7%8B%97",
+        "title": "Blatage Coffee-菜-韩式风味黑热狗图片-上海-大众点评网",
+        "shop": "95687428"
+      },
+      {
+        "url": "https://www.dianping.com/shop/95687428/photos/tag-%E8%8F%9C-%E8%9C%82%E8%9C%9C%E6%A4%B0%E5%A5%B6",
+        "title": "Blatage Coffee-菜-蜂蜜椰奶图片-上海-大众点评网",
+        "shop": "95687428"
+      },
+      {
+        "url": "https://m.dianping.com/shop/113966600",
+        "title": "【BLATAGE】电话_地址_价格_营业时间_深圳湾咖啡团购 - [undefined] - 大众点评网",
+        "shop": "113966600"
+      },
+      {
+        "url": "https://www.dianping.com/shop/95687428/officialphotos",
+        "title": "Blatage Coffee-商户官方图片-上海美食-大众点评网",
+        "shop": "95687428"
+      }
+    ],
+    "pick": {
+      "shop": "95687428",
+      "score": 6,
+      "freq": 5,
+      "titles": [
+        "【BLATAGE COFFEE】电话_地址_价格_营业时间_塘桥商圈咖啡团购 - [undefined] - 大众点评网",
+        "Blatage Coffee-价目表-菜单图片-上海-大众点评网",
+        "Blatage Coffee-菜-韩式风味黑热狗图片-上海-大众点评网",
+        "Blatage Coffee-菜-蜂蜜椰奶图片-上海-大众点评网",
+        "Blatage Coffee-商户官方图片-上海美食-大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/95687428",
+        "https://www.dianping.com/shop/95687428/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "https://www.dianping.com/shop/95687428/photos/tag-%E8%8F%9C-%E9%9F%A9%E5%BC%8F%E9%A3%8E%E5%91%B3%E9%BB%91%E7%83%AD%E7%8B%97",
+        "https://www.dianping.com/shop/95687428/photos/tag-%E8%8F%9C-%E8%9C%82%E8%9C%9C%E6%A4%B0%E5%A5%B6",
+        "https://www.dianping.com/shop/95687428/officialphotos"
+      ]
+    },
+    "confidence": "medium",
+    "ranked": [
+      {
+        "shop": "95687428",
+        "score": 6,
+        "freq": 5,
+        "titles": [
+          "【BLATAGE COFFEE】电话_地址_价格_营业时间_塘桥商圈咖啡团购 - [undefined] - 大众点评网",
+          "Blatage Coffee-价目表-菜单图片-上海-大众点评网",
+          "Blatage Coffee-菜-韩式风味黑热狗图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "H6M7h0NsRR7ZMxKl",
+        "score": 6,
+        "freq": 4,
+        "titles": [
+          "【BLATAGE COFFEE】电话_地址_价格_营业时间_塘桥咖啡团购 - [undefined] - 大众点评网",
+          "Blatage Coffee-图片-上海-大众点评网",
+          "Blatage Coffee-环境图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "113966600",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【BLATAGE】电话_地址_价格_营业时间_深圳湾咖啡团购 - [undefined] - 大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brewisland",
+    "name": "煮屿 BREW ISLAND",
+    "address": "虹口区溧阳路739号",
+    "street": "溧阳路",
+    "query": "site:dianping.com/shop 煮屿 BREW ISLAND 溧阳路 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "baima",
+    "name": "白马咖啡馆 White Horse Inn",
+    "address": "虹口区长阳路67号犹太难民纪念馆对面",
+    "street": "长阳路",
+    "query": "site:dianping.com/shop 白马咖啡馆 White Horse Inn 长阳路 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "core",
+    "name": "CORE COFFEE（星汇广场）",
+    "address": "杨浦区国安路758弄45-46号（星汇广场一期步行街）",
+    "street": "国安路",
+    "query": "site:dianping.com/shop CORE COFFEE（星汇广场） 国安路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://m.dianping.com/shop/l7ndYlfG63t0iHig",
+        "title": "【CORE COFFEE】电话_地址_价格_营业时间_新江湾城商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "l7ndYlfG63t0iHig"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l7ndYlfG63t0iHig/photos",
+        "title": "Core Coffee-图片-上海-大众点评网",
+        "shop": "l7ndYlfG63t0iHig"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l7ndYlfG63t0iHig/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "title": "Core Coffee-价目表-菜单图片-上海-大众点评网",
+        "shop": "l7ndYlfG63t0iHig"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1644766896",
+        "title": "【CORNER COFFEE 咖啡角外带店】电话_地址_价格_营业时间_购物公园咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1644766896"
+      },
+      {
+        "url": "https://www.dianping.com/shop/l7ndYlfG63t0iHig/photos/tag-%E8%8F%9C-%E8%B6%85%E8%90%83%E5%92%96%E5%95%A1",
+        "title": "Core Coffee-菜-超萃咖啡图片-上海-大众点评网",
+        "shop": "l7ndYlfG63t0iHig"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1067251517",
+        "title": "【core by THE CORNER】电话_地址_价格_营业时间_上海影城/新华路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1067251517"
+      },
+      {
+        "url": "https://m.dianping.com/shop/G7pdSYtGxfYgX9qf",
+        "title": "【叁叁coffee】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "G7pdSYtGxfYgX9qf"
+      },
+      {
+        "url": "https://m.dianping.com/shop/9965646",
+        "title": "【COSTA COFFEE (上海五玠坊店)】电话_地址_价格_营业时间_三林地区咖啡团购 - [undefined] - 大众点评网",
+        "shop": "9965646"
+      },
+      {
+        "url": "https://m.dianping.com/shop/GabsA83ZMj0jjNkO",
+        "title": "【COSTA COFFEE (上海紫竹店)】电话_地址_价格_营业时间_老闵行/交大师大咖啡团购 - [undefined] - 大众点评网",
+        "shop": "GabsA83ZMj0jjNkO"
+      },
+      {
+        "url": "https://m.dianping.com/shop/H9kWgk2eSvrcM9BP",
+        "title": "【COSTA COFFEE (上海国贸中心店)】电话_地址_价格_营业时间_虹桥/古北咖啡团购 - [undefined] - 大众点评网",
+        "shop": "H9kWgk2eSvrcM9BP"
+      }
+    ],
+    "pick": {
+      "shop": "l7ndYlfG63t0iHig",
+      "score": 6,
+      "freq": 4,
+      "titles": [
+        "【CORE COFFEE】电话_地址_价格_营业时间_新江湾城商圈咖啡团购 - [undefined] - 大众点评网",
+        "Core Coffee-图片-上海-大众点评网",
+        "Core Coffee-价目表-菜单图片-上海-大众点评网",
+        "Core Coffee-菜-超萃咖啡图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://m.dianping.com/shop/l7ndYlfG63t0iHig",
+        "https://www.dianping.com/shop/l7ndYlfG63t0iHig/photos",
+        "https://www.dianping.com/shop/l7ndYlfG63t0iHig/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8-%E8%8F%9C%E5%8D%95",
+        "https://www.dianping.com/shop/l7ndYlfG63t0iHig/photos/tag-%E8%8F%9C-%E8%B6%85%E8%90%83%E5%92%96%E5%95%A1"
+      ]
+    },
+    "confidence": "medium",
+    "ranked": [
+      {
+        "shop": "l7ndYlfG63t0iHig",
+        "score": 6,
+        "freq": 4,
+        "titles": [
+          "【CORE COFFEE】电话_地址_价格_营业时间_新江湾城商圈咖啡团购 - [undefined] - 大众点评网",
+          "Core Coffee-图片-上海-大众点评网",
+          "Core Coffee-价目表-菜单图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "1644766896",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【CORNER COFFEE 咖啡角外带店】电话_地址_价格_营业时间_购物公园咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1067251517",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【core by THE CORNER】电话_地址_价格_营业时间_上海影城/新华路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "G7pdSYtGxfYgX9qf",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【叁叁coffee】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "9965646",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【COSTA COFFEE (上海五玠坊店)】电话_地址_价格_营业时间_三林地区咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "GabsA83ZMj0jjNkO",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【COSTA COFFEE (上海紫竹店)】电话_地址_价格_营业时间_老闵行/交大师大咖啡团购 - [undefined] - 大众点评网"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tuanzi",
+    "name": "团子咖啡（凤城巷）",
+    "address": "杨浦区凤城路1号同和凤城巷5号107单元",
+    "street": "凤城路1号同和凤城巷",
+    "query": "site:dianping.com/shop 团子咖啡（凤城巷） 凤城路1号同和凤城巷 上海 咖啡",
+    "rows": [],
+    "pick": null,
+    "confidence": "none",
+    "error": "TypeError(\"'int' object is not subscriptable\")"
+  },
+  {
+    "id": "tictactoe",
+    "name": "井字棋 Tic-Tac-Toe Coffee",
+    "address": "松江区谷阳北路138-1号底层",
+    "street": "谷阳北路",
+    "query": "site:dianping.com/shop 井字棋 Tic-Tac-Toe Coffee 谷阳北路 上海 咖啡",
+    "rows": [
+      {
+        "url": "https://www.dianping.com/shop/k2EEmWYaYK6SnwFp/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "title": "井字棋咖啡 Tic-Tac-Toe Coffee-价目表图片-上海-大众点评网",
+        "shop": "k2EEmWYaYK6SnwFp"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k2EEmWYaYK6SnwFp/photos/tag-%E8%8F%9C-%E8%80%B6%E5%8A%A0%E9%9B%AA%E8%8F%B2%E6%8B%BF%E9%93%81",
+        "title": "井字棋咖啡 Tic-Tac-Toe Coffee-菜-耶加雪菲拿铁图片-上海-大众点评网",
+        "shop": "k2EEmWYaYK6SnwFp"
+      },
+      {
+        "url": "https://m.dianping.com/shop/G7pdSYtGxfYgX9qf",
+        "title": "【叁叁coffee】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "G7pdSYtGxfYgX9qf"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1779535485",
+        "title": "【TAC COFFEE】电话_地址_价格_营业时间_大石商圈咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1779535485"
+      },
+      {
+        "url": "https://www.dianping.com/shop/1728337528",
+        "title": "大众点评网",
+        "shop": "1728337528"
+      },
+      {
+        "url": "https://www.dianping.com/shop/k7JMtCILZ4erfTkQ/photos",
+        "title": "Tie Coffee (天钥桥路店)-图片-上海-大众点评网",
+        "shop": "k7JMtCILZ4erfTkQ"
+      },
+      {
+        "url": "https://www.dianping.com/shop/G6hoV2H8e6SgeFid/photos",
+        "title": "coffee enough 咖啡足矣-图片-上海-大众点评网",
+        "shop": "G6hoV2H8e6SgeFid"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H4LHBVHY2AN1PMDQ/photos",
+        "title": "Three Thirds Coffee-图片-上海-大众点评网",
+        "shop": "H4LHBVHY2AN1PMDQ"
+      },
+      {
+        "url": "https://m.dianping.com/shop/1618259602",
+        "title": "【悦悦咖啡·YUEYUE COFFEE】电话_地址_价格_营业时间_五角场/大学路咖啡团购 - [undefined] - 大众点评网",
+        "shop": "1618259602"
+      },
+      {
+        "url": "https://www.dianping.com/shop/H8e7SjnK3lvUkGFa/photos",
+        "title": "TuTu Coffee (长乐路店)-图片-上海-大众点评网",
+        "shop": "H8e7SjnK3lvUkGFa"
+      }
+    ],
+    "pick": {
+      "shop": "k2EEmWYaYK6SnwFp",
+      "score": 9,
+      "freq": 2,
+      "titles": [
+        "井字棋咖啡 Tic-Tac-Toe Coffee-价目表图片-上海-大众点评网",
+        "井字棋咖啡 Tic-Tac-Toe Coffee-菜-耶加雪菲拿铁图片-上海-大众点评网"
+      ],
+      "urls": [
+        "https://www.dianping.com/shop/k2EEmWYaYK6SnwFp/photos/tag-%E4%BB%B7%E7%9B%AE%E8%A1%A8",
+        "https://www.dianping.com/shop/k2EEmWYaYK6SnwFp/photos/tag-%E8%8F%9C-%E8%80%B6%E5%8A%A0%E9%9B%AA%E8%8F%B2%E6%8B%BF%E9%93%81"
+      ]
+    },
+    "confidence": "high",
+    "ranked": [
+      {
+        "shop": "k2EEmWYaYK6SnwFp",
+        "score": 9,
+        "freq": 2,
+        "titles": [
+          "井字棋咖啡 Tic-Tac-Toe Coffee-价目表图片-上海-大众点评网",
+          "井字棋咖啡 Tic-Tac-Toe Coffee-菜-耶加雪菲拿铁图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "G7pdSYtGxfYgX9qf",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【叁叁coffee】电话_地址_价格_营业时间_淮海路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "1779535485",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【TAC COFFEE】电话_地址_价格_营业时间_大石商圈咖啡团购 - [undefined] - 大众点评网"
+        ]
+      },
+      {
+        "shop": "G6hoV2H8e6SgeFid",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "coffee enough 咖啡足矣-图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "H4LHBVHY2AN1PMDQ",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "Three Thirds Coffee-图片-上海-大众点评网"
+        ]
+      },
+      {
+        "shop": "1618259602",
+        "score": 3,
+        "freq": 1,
+        "titles": [
+          "【悦悦咖啡·YUEYUE COFFEE】电话_地址_价格_营业时间_五角场/大学路咖啡团购 - [undefined] - 大众点评网"
+        ]
+      }
+    ]
+  }
+]

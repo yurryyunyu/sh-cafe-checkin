@@ -1,0 +1,156 @@
+{
+  "updated": "2026-11-23",
+  "cityId": 1,
+  "shopUrl": "https://www.dianping.com/shop/{id}",
+  "reviewUrl": "https://www.dianping.com/shop/{id}/review_all",
+  "searchUrl": "https://www.dianping.com/search/keyword/1/0_{query}",
+  "verified": {
+    "arabica": {
+      "shop": "98535546",
+      "note": "% Arabica阿拉比卡咖啡(武康路店)"
+    },
+    "rumors": {
+      "shop": "4677586",
+      "note": "RUMORS COFFEE ROASTERY鲁马滋咖啡(湖南路店)"
+    },
+    "gregorius": {
+      "shop": "587357260",
+      "note": "Gregorius SHADE(安福路店)"
+    },
+    "atticlab": {
+      "shop": "l3UIUqtMRI9eLXZI",
+      "note": "AtticLab Kaffe，与武康路98号地址交叉核对"
+    },
+    "voyage": {
+      "shop": "982280426",
+      "note": "VOYAGE COFFEE(永嘉路店)"
+    },
+    "moon": {
+      "shop": "94305266",
+      "note": "月球咖啡，点评商圈为复兴西路/丁香花园（永嘉路527弄一带）；未使用南京西路「月球咖啡retro」"
+    },
+    "lumiere": {
+      "shop": "katHXbVXOnNtE8Kv",
+      "note": "珈琲光景 Lumière Cafe"
+    },
+    "yushan": {
+      "shop": "H2yuq55LbscApFSR",
+      "note": "雨山咖啡(吴兴路店)"
+    },
+    "dingmu": {
+      "shop": "1434161025",
+      "note": "酊暮 Coffee Laboratory，商圈中山公园/江苏路（平武路一带）"
+    },
+    "volcan": {
+      "shop": "6210774",
+      "note": "Cafe del Volcan(永康路店)"
+    },
+    "bathe": {
+      "shop": "130828231",
+      "note": "BATHE COFFEE(永康路店)"
+    },
+    "softfocus": {
+      "shop": "G8hWo6Sso68tXZQC",
+      "note": "纽巷咖啡 SOFTFOCUS COFFEE(锦和巴黎时韵店)"
+    },
+    "ops": {
+      "shop": "93378921",
+      "note": "O.P.S. CAFE，商圈衡山路/复兴西路（太原路一带）"
+    },
+    "asayuki": {
+      "shop": "1843067298",
+      "note": "浅行深作咖啡坊，商圈衡山路/复兴西路"
+    },
+    "dealer": {
+      "shop": "1824949876",
+      "note": "咖啡丢了Combo专门店(建国西路店)"
+    },
+    "roastery": {
+      "shop": "91629192",
+      "note": "星巴克臻选上海烘焙工坊"
+    },
+    "manner": {
+      "shop": "G71ih0Jmnq9QMUnD",
+      "note": "Manner Coffee(南阳路一店)，交叉核对为南阳路205号"
+    },
+    "luckydraw": {
+      "shop": "k1S8UDo60FhHs40F",
+      "note": "有容乃大 LuckyDraw(北京西路店)"
+    },
+    "dorino": {
+      "shop": "1728944562",
+      "note": "D.ORINO COFFEE，商圈同乐坊/江宁路（康定路一带）"
+    },
+    "cancompany": {
+      "shop": "labOJpzgD0LDQiXR",
+      "note": "Can Company(延平社区店)；未使用同路「SOSO盐面包」"
+    },
+    "bluebottle": {
+      "shop": "543050760",
+      "note": "BlueBottleCoffee蓝瓶咖啡(裕通店)"
+    },
+    "radar": {
+      "shop": "665595739",
+      "note": "Radar Coffee(思南路店)"
+    },
+    "liveliness": {
+      "shop": "1613301456",
+      "note": "禧兴 Liveliness coffee shop"
+    },
+    "cunkou": {
+      "shop": "916837935",
+      "note": "村口大树(长乐路店)"
+    },
+    "horiguchi": {
+      "shop": "97772606",
+      "note": "Horiguchi Coffee 堀口咖啡(洛克外滩源店)"
+    },
+    "yuanli": {
+      "shop": "1622499955",
+      "note": "into_the force 原力飞行，商圈中山公园/江苏路（愚园路1107一带）"
+    },
+    "aftertaste": {
+      "shop": "642487805",
+      "note": "aftertaste Coffee，商圈前滩"
+    },
+    "stop": {
+      "shop": "102384368",
+      "note": "Stop Coffee(福山路店)"
+    },
+    "blatage": {
+      "shop": "95687428",
+      "note": "BLATAGE COFFEE，商圈塘桥（滨江大道一带）"
+    },
+    "tictactoe": {
+      "shop": "k2EEmWYaYK6SnwFp",
+      "note": "井字棋咖啡 Tic-Tac-Toe Coffee"
+    }
+  },
+  "searchFallback": [
+    "bigsur",
+    "threehalf",
+    "captain",
+    "siddhartha",
+    "coffeespot",
+    "page",
+    "gms",
+    "arecoffee",
+    "oaks19",
+    "miaclement",
+    "blacksheep",
+    "omnibus",
+    "always",
+    "sweetback",
+    "goat",
+    "hawside",
+    "brewisland",
+    "baima",
+    "core",
+    "tuanzi"
+  ],
+  "counts": {
+    "verified": 30,
+    "fallback": 20,
+    "total": 50
+  }
+}
