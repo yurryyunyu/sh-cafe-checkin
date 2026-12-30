@@ -114,6 +114,23 @@ function separateCircles(nos) {
   }
 }
 
+// ---- number circles cut by the map frame edge (e.g. Yongkang 1 and 2 at the top): nudge them fully inside ----
+function clampCirclesToFrame(nos, wr) {
+  const pad = 3;
+  const L = wr.left + pad, R = wr.right - pad, T = wr.top + pad, B = wr.bottom - pad;
+  for (const e of nos) {
+    const r = e.getBoundingClientRect();
+    if (!visible(r)) continue;
+    let dx = 0, dy = 0;
+    if (r.top < T) dy = T - r.top; else if (r.bottom > B) dy = B - r.bottom;
+    if (r.left < L) dx = L - r.left; else if (r.right > R) dx = R - r.right;
+    if (!dx && !dy) continue;
+    const m = /(-?[\d.]+)px\s+(-?[\d.]+)px/.exec(e.style.translate || '');
+    const cx = m ? parseFloat(m[1]) : 0, cy = m ? parseFloat(m[2]) : 0;
+    e.style.translate = (cx + dx).toFixed(1) + 'px ' + (cy + dy).toFixed(1) + 'px';
+  }
+}
+
 // ---- region pill (.m3d-pill, e.g. YONGKANG): keep it inside the map frame and the screen ----
 function clampPills(root) {
   const pills = [...root.querySelectorAll('.m3d-pill')];
@@ -143,6 +160,10 @@ function separateMap(container) {
   const nos = mks.map(mk => mk.querySelector('.m3d-no')).filter(Boolean);
   nos.forEach(e => { e.style.translate = ''; });
   separateCircles(nos);
+  {
+    const w0 = (root.querySelector && root.querySelector('.m3d-wrap')) || (nos[0] && nos[0].closest('.m3d-wrap')) || document.querySelector('.m3d-wrap');
+    if (w0) { clampCirclesToFrame(nos, w0.getBoundingClientRect()); separateCircles(nos); clampCirclesToFrame(nos, w0.getBoundingClientRect()); }
+  }
   const labels = names.map(e => {
     const no = e.parentElement.querySelector('.m3d-no');
     return {r0: rect(e), anchor: no ? rect(no) : null, apply(dx, dy) { e.style.transform = 'translateY(-50%) translate(' + dx.toFixed(1) + 'px, ' + dy.toFixed(1) + 'px)'; }};

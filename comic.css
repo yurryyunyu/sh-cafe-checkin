@@ -158,3 +158,8 @@ html[data-theme=foundation] #fpMap .sk-pilltext{fill:var(--ui-ink);stroke:none;f
 html[data-theme=foundation] #fpMap .sk-pill rect:first-child{fill:var(--ui-surface);opacity:1}
 /* r2-5. home: 「老焙的小铺」 description wraps instead of being cut with an ellipsis */
 html[data-theme=foundation] #idleEntry .ee-t small{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.35}
+
+/* ================= 风格复查第 5 轮 (style review r5) ================= */
+/* r5-1. footprint mini-map cafe numbers: ink text, rendered >= 12px; pink ring kept */
+html[data-theme=foundation] #fpMap text.sk-no{fill:var(--ui-ink);font-size:36px}
+html[data-theme=foundation] #fpMap text.sk-no.done{fill:#fff}
