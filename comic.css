@@ -168,3 +168,39 @@ html[data-theme=foundation] #fpMap text.sk-no.done{fill:var(--ui-ink);stroke:non
 /* r6-2. footprint 「区域收集」 cards: subtitle runs horizontally under the name instead of one character per line */
 html[data-theme=foundation] .rg-top{flex-wrap:wrap;align-items:baseline}
 html[data-theme=foundation] .rg-top>small{flex:1 0 100%;margin:2px 0 0!important;line-height:1.3}
+
+/* ================= 风格复查第 8 轮 (style review r8) ================= */
+/* r8-a. language toggle: unselected side fully opaque ink; underline marks the selected side */
+#langToggle [data-l]{opacity:1;color:#1A1613}
+/* r8-b. text >= 12px */
+html[data-theme=foundation] small.fd-time,.fd-r small.fd-time{font-size:12px}
+html[data-theme=foundation] .card .sig-line b{font-size:12px}
+@media(max-width:350px){html[data-lang=en] #tabbar a{font-size:13px}}
+html[data-theme=foundation] #fpMap text.sk-no{font-size:42px}
+/* r8-c. off-palette control colours -> locked palette / city accents */
+html[data-theme=foundation] a#fdDay.fd-r.day rect[stroke="#5a3c22"],html[data-theme=foundation] a#fdDay.fd-r.day path[stroke="#5a3c22"]{stroke:#5A524C}
+html[data-theme=foundation] a#fdDay.fd-r.day rect[fill="#c8643c"]{fill:#E2402F}
+html[data-theme=foundation] a#fdDay.fd-r.day rect[fill="#f6ead0"]{fill:#EFE8DC}
+html[data-theme=foundation] a#fdDay.fd-r.day svg path{fill:none}
+html[data-theme=foundation] a.fd-r.coin circle[stroke="#8a6420"]{stroke:#856832}
+html[data-theme=foundation] a.fd-r.coin circle[fill="#e8b84a"]{fill:#FFD23F}
+html[data-theme=foundation] a.fd-r.coin circle[stroke="#fff2c2"]{stroke:#EFE8DC}
+html[data-theme=foundation] a#fdDay.fd-r.day small.fd-time,html[data-theme=foundation] .vl-quests span.vqf-n{color:#EFE8DC}
+html[data-theme=foundation] a#fdDay.fd-r.day small.fd-time{opacity:1}
+html[data-theme=foundation] .cam-circle{background:radial-gradient(circle at 40% 35%,#FFD23F,#FFD23F)}
+html[data-theme=foundation] a.fd-r.coin b#fdGold,html[data-theme=foundation] a#fdDay.fd-r.day b{color:#EFE8DC}
+html[data-theme=foundation] select#sub,html[data-theme=foundation] button.chip,html[data-theme=foundation] a.card div.sig-line{color:#2A2623}
+html[data-theme=foundation] button.chip.on{border-color:#1B1410}
+html[data-theme=foundation] a.card .sig-line b{color:#B8322A;background:#EFE8DC}
+html[data-theme=foundation] .section-title a{color:#1A1613!important}
+html[data-theme=foundation] a.card span.fd-bic.cx-house:not(.built){background-color:#FBF8F2}
+html[data-theme=foundation] .vl-quests span.vqf-n{background:#5A524C}
+html[data-theme=foundation] input#q::placeholder{color:#5A524C;opacity:1}
+html[data-theme=foundation] .vl-quests span.vqf-s{color:#856832}
+html[data-theme=foundation] a#npcEntry span.npc-ava.sil{background:#9C9794}
+html[data-theme=foundation] a#npcEntry span.npc-ava{border-color:#C49A4A}
+html[data-theme=foundation] a.card circle[fill="#fde7a8"]{fill:#FFD23F}
+/* structural black/white outside their permitted uses */
+html[data-theme=foundation] button.chip,html[data-theme=foundation] input#q,html[data-theme=foundation] select#sub,html[data-theme=foundation] a.card span.cx-logo.sm{background-color:#FBF8F2}
+html[data-theme=foundation] a.fd-r.coin,html[data-theme=foundation] a#fdDay.fd-r.day,html[data-theme=foundation] button.fd-r.mus{background-color:rgba(26,22,19,.45)}
+html[data-theme=foundation] #eduEntry .ee-bar,html[data-theme=foundation] #scaEntry .ee-bar{background:rgba(26,22,19,.08)}
