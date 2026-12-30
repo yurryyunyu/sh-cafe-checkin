@@ -16,7 +16,7 @@ function inflate(r, p) { return {left: r.left - p, right: r.right + p, top: r.to
 
 // labels: [{r0 (original rect), anchor: rect of its marker or null, apply(dx, dy)}]
 // fixed: rects of immovable texts / markers
-function candsFor(l) {
+function candsFor(l, wide) {
   const r0 = l.r0, h = r0.height;
   const cands = [[0, 0]];
   if (l.anchor) {
@@ -29,13 +29,22 @@ function candsFor(l) {
       cands.push([cx - lc + ddx, (ac + half + PAD + h / 2) - rc]);
     }
   }
+  // mini-map on desktop: labels are ~80px tall, so search farther (scaled to the label height), like the a9cb6e0 vertical steps
+  if (wide) {
+    for (let k = 1; k <= 8; k++) { cands.push([0, -k * (h * 0.5 + 1)]); cands.push([0, k * (h * 0.5 + 1)]); }
+    const step = Math.max(4, h * 0.25), ry = Math.max(120, h * 5), rx = Math.max(80, l.r0.width * 0.5);
+    for (let dy = -ry; dy <= ry; dy += step) for (let dx = -rx; dx <= rx; dx += 8) {
+      if (dx || Math.abs(dy) > 0.1) cands.push([dx, dy]);
+    }
+    return cands;
+  }
   const step = Math.max(4, h * 0.3);
   for (let dy = -120; dy <= 120; dy += step) for (let dx = -80; dx <= 80; dx += 8) {
     if (dx || Math.abs(dy) > 0.1) cands.push([dx, dy]);
   }
   return cands;
 }
-function place(labels, fixed, bounds) {
+function place(labels, fixed, bounds, wide) {
   const obstacles = fixed.map(r => inflate(r, PAD));
   const order = labels.map((l, i) => i).sort((i, j) => labels[j].r0.width - labels[i].r0.width);
   const spot = new Map(); // label index -> {dx, dy, r}
@@ -43,7 +52,7 @@ function place(labels, fixed, bounds) {
   const search = (i, extraOk) => {
     const l = labels[i];
     let best = null;
-    for (const [dx, dy] of candsFor(l)) {
+    for (const [dx, dy] of candsFor(l, wide)) {
       const r = moved(l.r0, dx, dy);
       if (!inside(r, bounds)) continue;
       if (conflicts(r, i)) continue;
@@ -67,7 +76,7 @@ function place(labels, fixed, bounds) {
       const lj = labels[j];
       let done = false;
       const opts = [];
-      for (const [dx, dy] of candsFor(lj)) {
+      for (const [dx, dy] of candsFor(lj, wide)) {
         const r = moved(lj.r0, dx, dy);
         if (!inside(r, bounds) || conflicts(r, j)) continue;
         opts.push({dx, dy, r, cost: Math.hypot(dx, dy)});
@@ -85,6 +94,26 @@ function place(labels, fixed, bounds) {
   for (const [i, s] of spot.entries()) labels[i].apply(s.dx, s.dy);
 }
 
+// ---- number circles that overlap each other: nudge the circles apart (the buildings stay put) ----
+function separateCircles(nos) {
+  const items = nos.filter(e => visible(e.getBoundingClientRect())).map(e => ({el: e, dx: 0, dy: 0, r: rect(e)}));
+  const mv = (m, dx, dy) => { m.dx += dx; m.dy += dy; m.r = moved(m.r, dx, dy); m.el.style.translate = m.dx.toFixed(1) + 'px ' + m.dy.toFixed(1) + 'px'; };
+  for (let it = 0; it < 60; it++) {
+    let any = false;
+    for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) {
+      const a = items[i], b = items[j];
+      const ix = Math.min(a.r.right, b.r.right) - Math.max(a.r.left, b.r.left);
+      const iy = Math.min(a.r.bottom, b.r.bottom) - Math.max(a.r.top, b.r.top);
+      if (ix > -2 && iy > -2) {
+        any = true;
+        if (iy <= ix) { const d = (a.r.top + a.r.bottom) <= (b.r.top + b.r.bottom) ? 1 : -1; const amt = (iy + 3) / 2; mv(a, 0, -d * amt); mv(b, 0, d * amt); }
+        else { const d = (a.r.left + a.r.right) <= (b.r.left + b.r.right) ? 1 : -1; const amt = (ix + 3) / 2; mv(a, -d * amt, 0); mv(b, d * amt, 0); }
+      }
+    }
+    if (!any) break;
+  }
+}
+
 // ---- 3D region map ----
 function separateMap(container) {
   if (document.documentElement.dataset.theme !== 'foundation') return;
@@ -93,12 +122,18 @@ function separateMap(container) {
   const names = mks.map(mk => mk.querySelector('.m3d-name')).filter(e => e && visible(e.getBoundingClientRect()));
   if (!names.length) return;
   names.forEach(e => { e.style.transform = ''; });
+  const nos = mks.map(mk => mk.querySelector('.m3d-no')).filter(Boolean);
+  nos.forEach(e => { e.style.translate = ''; });
+  separateCircles(nos);
   const labels = names.map(e => {
     const no = e.parentElement.querySelector('.m3d-no');
     return {r0: rect(e), anchor: no ? rect(no) : null, apply(dx, dy) { e.style.transform = 'translateY(-50%) translate(' + dx.toFixed(1) + 'px, ' + dy.toFixed(1) + 'px)'; }};
   });
   // number circles are obstacles so a name never slides under a neighbouring marker
-  const fixed = mks.map(mk => mk.querySelector('.m3d-no')).filter(e => e && visible(e.getBoundingClientRect())).map(rect);
+  const fixed = nos.filter(e => visible(e.getBoundingClientRect())).map(rect);
+  // the region sign (e.g. HENGFU) drawn on the map is an obstacle too
+  const labelRoot = names[0].closest('.m3d-labels') || document;
+  labelRoot.querySelectorAll('.m3d-pill').forEach(e => { if (visible(e.getBoundingClientRect())) fixed.push(rect(e)); });
   const wrap = names[0].closest('.m3d-wrap') || names[0].parentElement;
   const wr = wrap.getBoundingClientRect();
   place(labels, fixed, {left: Math.max(wr.left, 0), right: Math.min(wr.right, innerWidth), top: Math.max(wr.top, 0), bottom: Math.min(wr.bottom, innerHeight)});
@@ -123,7 +158,7 @@ function separateMini() {
   const fixed = [...svg.querySelectorAll('text')].filter(e => !e.classList.contains('sk-label') && !e.classList.contains('sk-street') && visible(e.getBoundingClientRect())).map(rect);
   if (!labels.length) return;
   const box = svg.closest('#fpMap').getBoundingClientRect();
-  place(labels, fixed, {left: Math.max(box.left, 0), right: Math.min(box.right, innerWidth), top: box.top, bottom: box.bottom});
+  place(labels, fixed, {left: Math.max(box.left, 0), right: Math.min(box.right, innerWidth), top: box.top, bottom: box.bottom}, true);
 }
 let miniTimer = 0;
 function scheduleMini() { clearTimeout(miniTimer); miniTimer = setTimeout(() => { try { separateMini(); } catch (e) { console.warn('mini labels', e); } }, 60); }

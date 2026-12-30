@@ -141,3 +141,20 @@ html[data-theme=foundation] #tabbar a.active span:last-child{background:none}
 html[data-theme=foundation] .cam-circle{color:var(--city-sh-ink);font-size:0}
 html[data-theme=foundation] .cam-circle .nav-ic{width:32px;height:32px;stroke-width:1.5}
 html[data-theme=foundation] .cam-label{color:var(--city-sh-yellow)}
+
+/* ================= 风格复查第 2 轮 (style review r2) ================= */
+/* r2-2. shared palette on page and card backgrounds; halftone dots stay as comic texture */
+html[data-theme=foundation],html[data-theme=foundation] body{background-color:var(--ui-paper)}
+html[data-theme=foundation] body{background-image:var(--cx-dots);background-size:9px 9px;background-attachment:fixed}
+html[data-theme=foundation] .card,html[data-theme=foundation] .stat,html[data-theme=foundation] .bdg,html[data-theme=foundation] .region,html[data-theme=foundation] .player,
+html[data-theme=foundation] .rec,html[data-theme=foundation] .hero,html[data-theme=foundation] .settings,html[data-theme=foundation] .map-legend,html[data-theme=foundation] .cel-card,
+html[data-theme=foundation] .fd-panel,html[data-theme=foundation] .cal,html[data-theme=foundation] .vl-quests,html[data-theme=foundation] .fest-banner,html[data-theme=foundation] .empty,
+html[data-theme=foundation] .vwin,html[data-theme=foundation] .jwin{background-color:var(--ui-surface)}
+html[data-theme=foundation] .edu-entry.ready,html[data-theme=foundation] .idle-entry.ready{background-color:var(--ui-surface)}
+/* r2-3. all five bottom-bar icons: 1 source-pixel stroke */
+html[data-theme=foundation] #tabbar .nav-ic,html[data-theme=foundation] #tabbar .cam-circle .nav-ic{stroke-width:1}
+/* r2-4. footprint mini-map region pill: ink text, no slate stroke, rendered >= 12px */
+html[data-theme=foundation] #fpMap .sk-pilltext{fill:var(--ui-ink);stroke:none;font-size:40px}
+html[data-theme=foundation] #fpMap .sk-pill rect:first-child{fill:var(--ui-surface);opacity:1}
+/* r2-5. home: 「老焙的小铺」 description wraps instead of being cut with an ellipsis */
+html[data-theme=foundation] #idleEntry .ee-t small{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.35}
