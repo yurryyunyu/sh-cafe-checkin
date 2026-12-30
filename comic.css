@@ -98,3 +98,46 @@ html[data-theme=foundation] .fd-banner.cx-art>div{background:rgba(255,246,220,.9
 html[data-theme=foundation] .fd-banner.cx-art .rb-name{display:inline-block;margin:8px 0 0;background:#ffd23f;font-family:var(--cx-display);letter-spacing:.05em;color:#1b1410;font-size:20px;box-shadow:2px 2px 0 #1b1410;border-left:0}
 html[data-theme=foundation] .fd-banner.cx-art .rb-sub{border-top:0;color:#1b1410;font-weight:600}
 html[data-theme=foundation] .fd-banner.cx-art .rb-time{border-top:0;color:#3b2a1c;margin-bottom:8px;box-shadow:2px 2px 0 #1b1410}
+
+/* ================= 风格复查第 1 轮 (style review r1) =================
+   Shared UI palette (see palette.css in the style guide). Day values only: the comic theme has no night UI.
+   Comic scene art keeps its accent colours (--city-sh-yellow / red / blue). The opening (#fdSplash, .fs-*) is untouched. */
+html[data-theme=foundation]{
+  --ui-paper:#F6F1E8;--ui-surface:#FBF8F2;--ui-paper-deep:#EFE8DC;--ui-ink:#1A1613;--ui-muted:#5A524C;
+  --ui-gold:#C49A4A;--ui-gold-text:#856832;--ui-seal:#B8322A;--ui-seal-text:#B8322A;--ui-on-accent:#F6F1E8;--ui-on-gold:#1A1613;--ui-line:#C49A4A;
+  --ui-border:1px solid var(--ui-line);--ui-border-strong:2px solid var(--ui-ink);--ui-radius:6px;
+  --city-sh-yellow:#FFD23F;--city-sh-red:#E2402F;--city-sh-blue:#2E7DC8;--city-sh-ink:#1B1410}
+/* 8. skeleton text uses the shared ink / muted colours */
+html[data-theme=foundation] body{color:var(--ui-ink)}
+html[data-theme=foundation] .card .name{color:var(--ui-ink)}
+html[data-theme=foundation] .card .sub,html[data-theme=foundation] .hint{color:var(--ui-muted)}
+/* 1. map region label: no text shadow on the yellow plate (jrpg.css sets one on .rb-name) */
+html[data-theme=foundation] .fd-banner .rb-name,html[data-theme=foundation] .fd-banner.cx-art .rb-name{text-shadow:none}
+/* 2. map cafe names: >= 12px, ink on paper, no dimming */
+html[data-theme=foundation] .m3d-mk .m3d-name,html[data-theme=foundation] .m3d-mk.locked .m3d-name{
+  font-size:12px;color:var(--ui-ink);background:var(--ui-surface);border:1.5px solid var(--city-sh-ink);opacity:1;text-shadow:none}
+html[data-theme=foundation] .m3d-mk .m3d-name{transition:none}
+/* 3. footprint mini-map: hide the secondary street names (they render at 4-9px there) */
+html[data-theme=foundation] #fpMap .sk-street{display:none}
+html[data-theme=foundation] #fpMap .sk-label{fill:var(--ui-ink)}
+/* 4. locked badge */
+html[data-theme=foundation] .badge-new{color:var(--ui-muted);background:var(--ui-surface);border-color:var(--ui-muted);opacity:1}
+/* 5. locked story chapters: no opacity dimming, muted ink on paper */
+html[data-theme=foundation] .story-ch.locked{opacity:1;background:var(--ui-surface)}
+html[data-theme=foundation] .story-ch.locked .ec-t b,html[data-theme=foundation] .story-ch.locked .ec-t small,html[data-theme=foundation] .story-ch.locked .ec-n{color:var(--ui-muted);opacity:1}
+/* 6. red primary buttons: seal red with paper text (5.29:1) */
+html[data-theme=foundation] .btn,html[data-theme=foundation] #stGo{background:var(--ui-seal);color:var(--ui-on-accent);text-shadow:none}
+html[data-theme=foundation] .btn.ghost{background:#fff;color:var(--city-sh-ink)}
+html[data-theme=foundation] .dp-btn.btn.ghost{background:var(--cx-yellow)}
+html[data-theme=foundation] #dpReviewLink.btn.ghost{background:#fff}
+/* 7 + 9. bottom bar: 16x16 line icons shown at 32x32, no grayscale / opacity, no bar under the active label */
+html[data-theme=foundation] #tabbar{border-top-color:var(--city-sh-yellow)}
+html[data-theme=foundation] #tabbar a{color:var(--ui-on-accent)}
+html[data-theme=foundation] #tabbar a.active{color:var(--city-sh-yellow)}
+html[data-theme=foundation] #tabbar a .ti{display:flex;align-items:center;justify-content:center;width:32px;height:32px;font-size:0;line-height:0;filter:none;opacity:1;color:var(--ui-on-accent)}
+html[data-theme=foundation] #tabbar a.active .ti{color:var(--city-sh-yellow);filter:none;opacity:1}
+html[data-theme=foundation] #tabbar .nav-ic{display:block;width:32px;height:32px}
+html[data-theme=foundation] #tabbar a.active span:last-child{background:none}
+html[data-theme=foundation] .cam-circle{color:var(--city-sh-ink);font-size:0}
+html[data-theme=foundation] .cam-circle .nav-ic{width:32px;height:32px;stroke-width:1.5}
+html[data-theme=foundation] .cam-label{color:var(--city-sh-yellow)}

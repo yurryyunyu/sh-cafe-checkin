@@ -342,7 +342,7 @@ export async function create(el, region, opt) {
   let raf = null, alive = true, interacting = false, frames = 0;
   const anims = [];
   const slowT = []; let slowTold = false;
-  const draw = () => { frames++; const t0 = performance.now(); renderer.render(scene, camera); labels.render(scene, camera);
+  const draw = () => { frames++; const t0 = performance.now(); renderer.render(scene, camera); labels.render(scene, camera); if (window.SHLabels) { try { SHLabels.separateMap(labels.domElement); } catch (e) {} }
     if (opt.onSlow && !slowTold && frames > 2 && slowT.length < 12) { slowT.push(performance.now() - t0); if (slowT.length === 12) { const md = slowT.slice().sort((a, b) => a - b)[6]; if (md > 60 || window.__force3dSlow) { slowTold = true; setTimeout(() => alive && opt.onSlow(), 0); } } } };
   const tick = (now) => {
     raf = null; if (!alive) return;
