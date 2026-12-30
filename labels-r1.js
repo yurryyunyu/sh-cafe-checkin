@@ -114,10 +114,28 @@ function separateCircles(nos) {
   }
 }
 
+// ---- region pill (.m3d-pill, e.g. YONGKANG): keep it inside the map frame and the screen ----
+function clampPills(root) {
+  const pills = [...root.querySelectorAll('.m3d-pill')];
+  for (const e of pills) {
+    const wrap = e.closest('.m3d-wrap') || document.querySelector('.m3d-wrap');
+    if (!wrap) continue;
+    const wr = wrap.getBoundingClientRect();
+    const L = Math.max(wr.left, 0) + 2, R = Math.min(wr.right, innerWidth) - 2;
+    const r = e.getBoundingClientRect();
+    if (!visible(r)) continue;
+    let dx = 0;
+    if (r.left < L) dx = L - r.left;
+    if (r.right + dx > R) dx = R - r.right;
+    if (dx) e.style.transform = e.style.transform + ' translate(' + dx.toFixed(1) + 'px, 0px)';
+  }
+}
+
 // ---- 3D region map ----
 function separateMap(container) {
   if (document.documentElement.dataset.theme !== 'foundation') return;
   const root = container || document;
+  try { clampPills(root); } catch (e) {}
   const mks = [...root.querySelectorAll('.m3d-mk')];
   const names = mks.map(mk => mk.querySelector('.m3d-name')).filter(e => e && visible(e.getBoundingClientRect()));
   if (!names.length) return;
