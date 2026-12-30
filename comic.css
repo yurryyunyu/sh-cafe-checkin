@@ -162,4 +162,9 @@ html[data-theme=foundation] #idleEntry .ee-t small{white-space:normal;overflow:v
 /* ================= 风格复查第 5 轮 (style review r5) ================= */
 /* r5-1. footprint mini-map cafe numbers: ink text, rendered >= 12px; pink ring kept */
 html[data-theme=foundation] #fpMap text.sk-no{fill:var(--ui-ink);font-size:36px}
-html[data-theme=foundation] #fpMap text.sk-no.done{fill:#fff}
+html[data-theme=foundation] #fpMap text.sk-no.done{fill:var(--ui-ink);stroke:none}
+
+/* ================= 风格复查第 6 轮 (style review r6) ================= */
+/* r6-2. footprint 「区域收集」 cards: subtitle runs horizontally under the name instead of one character per line */
+html[data-theme=foundation] .rg-top{flex-wrap:wrap;align-items:baseline}
+html[data-theme=foundation] .rg-top>small{flex:1 0 100%;margin:2px 0 0!important;line-height:1.3}
