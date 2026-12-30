@@ -16,40 +16,73 @@ function inflate(r, p) { return {left: r.left - p, right: r.right + p, top: r.to
 
 // labels: [{r0 (original rect), anchor: rect of its marker or null, apply(dx, dy)}]
 // fixed: rects of immovable texts / markers
+function candsFor(l) {
+  const r0 = l.r0, h = r0.height;
+  const cands = [[0, 0]];
+  if (l.anchor) {
+    const cx = (l.anchor.left + l.anchor.right) / 2, lc = (r0.left + r0.right) / 2;
+    cands.push([2 * cx - lc - lc, 0]);
+    const ac = (l.anchor.top + l.anchor.bottom) / 2, rc = (r0.top + r0.bottom) / 2;
+    const half = (l.anchor.bottom - l.anchor.top) / 2;
+    for (const ddx of [0, -20, 20, -40, 40]) {
+      cands.push([cx - lc + ddx, (ac - half - PAD - h / 2) - rc]);
+      cands.push([cx - lc + ddx, (ac + half + PAD + h / 2) - rc]);
+    }
+  }
+  const step = Math.max(4, h * 0.3);
+  for (let dy = -120; dy <= 120; dy += step) for (let dx = -80; dx <= 80; dx += 8) {
+    if (dx || Math.abs(dy) > 0.1) cands.push([dx, dy]);
+  }
+  return cands;
+}
 function place(labels, fixed, bounds) {
   const obstacles = fixed.map(r => inflate(r, PAD));
   const order = labels.map((l, i) => i).sort((i, j) => labels[j].r0.width - labels[i].r0.width);
-  const placed = [];
-  for (const i of order) {
-    const l = labels[i], r0 = l.r0, h = r0.height, w = r0.width;
-    const cands = [[0, 0]];
-    // flip to the other side of its own marker
-    if (l.anchor) {
-      const cx = (l.anchor.left + l.anchor.right) / 2, lc = (r0.left + r0.right) / 2;
-      const mirrored = 2 * cx - lc; cands.push([mirrored - lc, 0]);
-      // above / below own marker
-      const ac = (l.anchor.top + l.anchor.bottom) / 2, rc = (r0.top + r0.bottom) / 2;
-      const half = (l.anchor.bottom - l.anchor.top) / 2;
-      cands.push([cx - lc, (ac - half - PAD - h / 2) - rc]);
-      cands.push([cx - lc, (ac + half + PAD + h / 2) - rc]);
-    }
-    for (let k = 1; k <= 8; k++) { cands.push([0, -k * (h * 0.5 + 1)]); cands.push([0, k * (h * 0.5 + 1)]); }
-    for (let k = 1; k <= 6; k++) { cands.push([-k * 8, 0]); cands.push([k * 8, 0]); }
-    for (let k = 1; k <= 4; k++) { cands.push([-k * 10, -k * (h * 0.6)]); cands.push([-k * 10, k * (h * 0.6)]); cands.push([k * 10, -k * (h * 0.6)]); cands.push([k * 10, k * (h * 0.6)]); }
+  const spot = new Map(); // label index -> {dx, dy, r}
+  const conflicts = (r, skip) => obstacles.some(o => hits(r, o)) || [...spot.entries()].some(([k, s]) => k !== skip && hits(r, inflate(s.r, PAD)));
+  const search = (i, extraOk) => {
+    const l = labels[i];
     let best = null;
-    for (const [dx, dy] of cands) {
-      const r = moved(r0, dx, dy);
+    for (const [dx, dy] of candsFor(l)) {
+      const r = moved(l.r0, dx, dy);
       if (!inside(r, bounds)) continue;
-      if (obstacles.some(o => hits(r, o)) || placed.some(o => hits(r, o))) continue;
-      // prefer staying near its marker and near its original spot
-      const cost = Math.hypot(dx, dy);
+      if (conflicts(r, i)) continue;
+      if (extraOk && !extraOk(r)) continue;
+      const cost = Math.hypot(dx, dy) + (l.anchor ? 0 : 0);
       if (!best || cost < best.cost) best = {dx, dy, cost, r};
-      if (dx === 0 && dy === 0) break;
     }
-    if (!best) best = {dx: 0, dy: 0, r: r0};
-    l.apply(best.dx, best.dy);
-    placed.push(inflate(best.r, PAD));
+    return best;
+  };
+  for (const i of order) {
+    const best = search(i);
+    if (best) { spot.set(i, best); continue; }
+    // no free spot: try moving one already-placed label elsewhere, then place this one
+    let solved = false;
+    for (const j of order) {
+      if (!spot.has(j) || solved) continue;
+      const saved = spot.get(j);
+      spot.delete(j);
+      const alt = search(j, r => !hits(r, inflate(labels[i].r0, PAD)) || true);
+      // find alt spots for j that leave room for i
+      const lj = labels[j];
+      let done = false;
+      const opts = [];
+      for (const [dx, dy] of candsFor(lj)) {
+        const r = moved(lj.r0, dx, dy);
+        if (!inside(r, bounds) || conflicts(r, j)) continue;
+        opts.push({dx, dy, r, cost: Math.hypot(dx, dy)});
+      }
+      opts.sort((a, b) => a.cost - b.cost);
+      for (const o of opts.slice(0, 40)) {
+        spot.set(j, o);
+        const bi = search(i);
+        if (bi) { spot.set(i, bi); done = true; break; }
+      }
+      if (!done) spot.set(j, saved); else solved = true;
+    }
+    if (!solved) spot.set(i, {dx: 0, dy: 0, r: labels[i].r0});
   }
+  for (const [i, s] of spot.entries()) labels[i].apply(s.dx, s.dy);
 }
 
 // ---- 3D region map ----
