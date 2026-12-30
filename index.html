@@ -42,6 +42,7 @@
 <link rel="stylesheet" href="story.css">
 <link rel="stylesheet" href="idle.css">
 <link rel="stylesheet" href="comic.css">
+<link rel="stylesheet" href="i18n.css">
 </head>
 <body>
 <div id="boot"><div class="cup">☕</div><div>上海咖啡打卡 加载中…</div><div class="err" id="bootErr">加载有点慢或出错了，请检查网络后重试。</div><button id="bootRetry" style="display:none" onclick="location.reload()">重新加载</button></div>
@@ -57,11 +58,11 @@
 <input type="file" id="camInput" accept="image/*" capture="environment" hidden>
 <input type="file" id="pickInput" accept="image/*" hidden>
 <nav id="tabbar">
-  <a href="#/list" data-tab="list"><span class="ti">☕</span><span>发现</span></a>
-  <a href="#/map" data-tab="map"><span class="ti">🗺️</span><span>地图</span></a>
-  <button id="camBtn" aria-label="拍照：打卡 / 拍豆子"><span class="cam-circle">📷</span><span class="cam-label">拍照</span></button>
-  <a href="#/records" data-tab="records"><span class="ti">📒</span><span>记录</span></a>
-  <a href="#/footprint" data-tab="footprint"><span class="ti">👣</span><span>足迹</span></a>
+  <a href="#/list" data-tab="list"><span class="ti">☕</span><span data-i18n="发现">发现</span></a>
+  <a href="#/map" data-tab="map"><span class="ti">🗺️</span><span data-i18n="地图">地图</span></a>
+  <button id="camBtn" aria-label="拍照：打卡 / 拍豆子"><span class="cam-circle">📷</span><span class="cam-label" data-i18n="拍照">拍照</span></button>
+  <a href="#/records" data-tab="records"><span class="ti">📒</span><span data-i18n="记录">记录</span></a>
+  <a href="#/footprint" data-tab="footprint"><span class="ti">👣</span><span data-i18n="足迹">足迹</span></a>
 </nav>
 <div id="sheetWrap" class="hidden"><div id="sheetBg"></div><div id="sheet"></div></div>
 <div id="toast"></div>
@@ -91,6 +92,8 @@
 <script src="foundation.js"></script>
 <script src="beans.js"></script>
 <script src="pixelmap.js"></script>
+<script src="i18n-en.js"></script>
+<script src="i18n.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

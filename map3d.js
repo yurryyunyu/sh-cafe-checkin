@@ -78,6 +78,7 @@ async function fontsReady() {
   await Promise.race([Promise.all(['700 40px "Josefin Sans"', '700 40px "Caveat"', '12px "FusionPixel"'].map(f => document.fonts.load(f).catch(() => {}))), new Promise(r => setTimeout(r, 1200))]);
 }
 function streetLabelTex(text, fsPx) {
+  if (window.I18N) text = I18N.t(text);
   const font = `700 ${fsPx}px ${LABEL_FONT}`, sp = fsPx * 0.3;
   const m = document.createElement('canvas').getContext('2d'); m.font = font;
   const chars = [...text], w = Math.ceil(chars.reduce((s, ch) => s + m.measureText(ch).width + sp, 0) + fsPx), h = Math.ceil(fsPx * 1.5);

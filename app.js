@@ -1247,7 +1247,7 @@ const views = {
       <div class="hint">已解锁 ${v.size} / ${allCafes().length} 家</div><div id="cards"></div>`;
     const draw = () => {
       const q = listState.q.trim().toLowerCase();
-      let L = allCafes().filter(c => (!q || (c.name + ' ' + c.address + ' ' + c.suburb + ' ' + (c.tags || []).join(' ')).toLowerCase().includes(q))
+      let L = allCafes().filter(c => (!q || (c.name + ' ' + c.address + ' ' + c.suburb + ' ' + (c.tags || []).join(' ') + (window.I18N && I18N.lang === 'en' ? ' ' + [c.en || '', I18N.t(c.name), I18N.t(c.address || ''), I18N.t(c.suburb || ''), ...(c.tags || []).map(x => I18N.t(x))].join(' ') : '')).toLowerCase().includes(q))
         && (!listState.suburb || regionOf(c.id).r.id === listState.suburb)
         && (listState.filter !== 'todo' || !v.has(c.id)) && (listState.filter !== 'done' || v.has(c.id)));
       if (listState.filter === 'near' && lastPos) L.sort((a, b) => isClosed(a) - isClosed(b) || distM(lastPos, [a.lat, a.lng]) - distM(lastPos, [b.lat, b.lng]));
@@ -1362,7 +1362,7 @@ const views = {
         <div class="body"><div class="top"><span class="cname">${c ? `<a href="#/cafe/${c.id}" style="color:inherit;text-decoration:none">${esc(c.name)}</a>` : '未选择咖啡馆'}</span><span class="date">${esc(ci.date)}</span></div>
         ${c ? `<div class="hint" style="margin:2px 0">${esc(c.suburb)}</div>` : `<button class="warn" data-assign="${ci.id}" style="border:0">📍 点击选择咖啡馆</button>`}
         ${ci.rating ? `<div class="stars">${stars(ci.rating)}</div>` : ''}
-        ${ci.drink ? `<div class="note">🥤 ${esc(ci.drink)}</div>` : ''}${ci.taste || ci.look || ci.value ? `<div class="hint" style="margin:2px 0">口味 ${ci.taste || '-'} · 颜值 ${ci.look || '-'} · 性价比 ${ci.value || '-'}</div>` : ''}${ci.note ? `<div class="note">${esc(ci.note)}</div>` : ''}
+        ${ci.drink ? `<div class="note">🥤 ${esc(ci.drink)}</div>` : ''}${ci.taste || ci.look || ci.value ? `<div class="hint" style="margin:2px 0">口味 ${ci.taste || '-'} · 颜值 ${ci.look || '-'} · 性价比 ${ci.value || '-'}</div>` : ''}${ci.note ? `<div class="note" data-no-i18n>${esc(ci.note)}</div>` : ''}
         <div style="text-align:right;margin-top:6px">${ci.formStatus === 'sent' ? '<span class="hint" style="float:left">📨 已提交表单</span>' : ''}<button class="edit" data-edit="${ci.id}">${ci.rating || ci.note || ci.drink ? '编辑' : '＋ 补充评分/心得'}</button></div></div></div>`;
     }).join('');
     app.onclick = e => {
@@ -1417,7 +1417,7 @@ const views = {
     app.innerHTML = `${b.photo ? `<img class="hero-photo" src="${b.photo}" alt="">` : ''}
       <div class="hero bean-hero"><h2>🫘 ${esc(b.name || '未命名豆子')}</h2><div class="addr">${esc([b.roaster, b.weight].filter(Boolean).join(' · '))}</div></div>
       <div class="card bean-fields"><dl>${Beans.FIELDS.filter(([k]) => k !== 'name' && b[k]).map(([k, zh]) => `<dt>${zh}</dt><dd data-f="${k}">${esc(b[k])}</dd>`).join('') || '<dd class="hint">没有字段，可以点编辑补充</dd>'}
-        ${c ? `<dt>购于</dt><dd><a href="#/cafe/${c.id}">${esc(c.name)}</a></dd>` : ''}${b.memo ? `<dt>备注</dt><dd>${esc(b.memo)}</dd>` : ''}<dt>记录</dt><dd>${esc(b.date || '')}</dd></dl></div>
+        ${c ? `<dt>购于</dt><dd><a href="#/cafe/${c.id}">${esc(c.name)}</a></dd>` : ''}${b.memo ? `<dt>备注</dt><dd data-no-i18n>${esc(b.memo)}</dd>` : ''}<dt>记录</dt><dd>${esc(b.date || '')}</dd></dl></div>
       <div class="row"><button class="btn" id="bCopy">📋 复制文字</button><button class="btn ghost" id="bShare">📤 分享</button></div>
       <div class="row"><button class="btn ghost" id="bEdit">✏️ 编辑</button><button class="btn danger" id="bDel">🗑️ 删除</button></div>
       <details class="bean-raw"${b.raw ? '' : ' hidden'}><summary>识别原文</summary><pre>${esc(b.raw || '')}</pre></details>`;
@@ -1448,7 +1448,7 @@ const views = {
       <button class="btn${isClosed(c) ? ' ghost' : ''}" id="ciBtn">${isClosed(c) ? ic('quill', '📝') + ' 补记一次以前的打卡' : ic('cup', '☕') + ' 在这里打卡'}</button>
       ${isClosed(c) ? '' : `<button class="btn ghost" id="mapBtn">${ic('map', '🗺️')} 地图上看</button>`}
       <div class="section-title">我的打卡（${cis.length}）</div>
-      ${cis.map(ci => `<div class="rec">${ci.photo ? `<img src="${ci.photo}" alt="">` : ''}<div class="body"><div class="top"><span class="stars">${stars(ci.rating) || '<span class="hint">未评分</span>'}</span><span class="date">${esc(ci.date)}</span></div>${ci.drink ? `<div class="note">🥤 ${esc(ci.drink)}</div>` : ''}${ci.note ? `<div class="note">${esc(ci.note)}</div>` : ''}<div style="text-align:right"><button class="edit" data-edit="${ci.id}">编辑</button></div></div></div>`).join('') || '<div class="hint">还没在这里打过卡</div>'}
+      ${cis.map(ci => `<div class="rec">${ci.photo ? `<img src="${ci.photo}" alt="">` : ''}<div class="body"><div class="top"><span class="stars">${stars(ci.rating) || '<span class="hint">未评分</span>'}</span><span class="date">${esc(ci.date)}</span></div>${ci.drink ? `<div class="note">🥤 ${esc(ci.drink)}</div>` : ''}${ci.note ? `<div class="note" data-no-i18n>${esc(ci.note)}</div>` : ''}<div style="text-align:right"><button class="edit" data-edit="${ci.id}">编辑</button></div></div></div>`).join('') || '<div class="hint">还没在这里打过卡</div>'}
       ${c.custom ? '<button class="btn danger" id="delCafe">删除这家咖啡馆</button>' : ''}`;
     if (PXI() && !hero) PixUI.mountScene($('#vlScene'), c.id, {visited: cis.length > 0, closed: isClosed(c)});
     // 地图和评价改为打开大众点评，不再拉取 Google 评价面板
@@ -1551,6 +1551,7 @@ function settingsHtml() {
   const on = window.JRPG && JRPG.SFX.on;
   return `<div class="section-title">${ic('gear', '⚙️')} 设置</div><div class="settings">
     <div class="set-row"><span>界面主题</span><span class="dim-toggle theme-sel" id="themeSel"><button data-theme="foundation" class="${THEME === 'foundation' ? 'on' : ''}" ${window.FD ? '' : 'disabled'}>🏰 城镇</button><button data-theme="ranch" class="${THEME === 'ranch' ? 'on' : ''}" ${window.JRPG && window.Valley ? '' : 'disabled'}>🐄 牧场</button><button data-theme="valley" class="${THEME === 'valley' ? 'on' : ''}" ${window.JRPG && window.Valley ? '' : 'disabled'}>🌾 田园</button><button data-theme="jrpg" class="${THEME === 'jrpg' ? 'on' : ''}" ${window.JRPG ? '' : 'disabled'}>⚔️ 古风</button><button data-theme="sketch" class="${THEME === 'sketch' ? 'on' : ''}">✏️ 手绘</button></span></div>
+    <div class="set-row"><span>🌐 语言</span><span class="lang-setting"><button type="button" data-set-lang="zh" lang="zh-CN" data-no-i18n>中文</button><button type="button" data-set-lang="en" lang="en">English</button></span></div>
     <div class="set-row"><span>📅 日历与节日</span><a class="btn ghost sm" href="#/calendar">打开日历 ›</a></div>
     <div class="set-row"><span>${isV() ? '🎵 小音效' : isXuan() ? '🎐 古风音效' : '8-bit 音效'}</span><button class="snd-btn" data-snd id="sndT" aria-pressed="${!!on}">${on ? '🔊' : '🔇'}</button></div>
     <div class="set-row"><span>${isV() ? '🎶 背景音乐' : isXuan() ? '🎶 古风背景音乐' : '🎶 像素背景音乐'} <small class="hint">${isXuan() ? '原创五声音阶拨弦小曲（似古筝），白天宫调、夜晚羽调' : isF() ? '原创拨弦小曲（像鲁特琴），白天温暖、夜晚安静' : isR() ? '原创 8-bit 小曲，春夏秋冬各一首，夜晚安静' : '原创 8-bit 小曲，白天轻快、夜晚安静'}</small></span><button class="snd-btn mus-set" data-music id="musT" aria-pressed="${musicOn()}">${musicOn() ? '开' : '关'}</button></div>
@@ -1572,7 +1573,7 @@ function diaryV(sorted) {
         ${c ? '' : `<button class="warn" data-assign="${ci.id}" style="border:0">📍 点击选择咖啡馆</button>`}
         <div class="ve-line">${ci.drink ? `<b>${esc(zh || ci.drink)}</b>${zh && zh !== ci.drink ? ` <small>${esc(ci.drink)}</small>` : ''}` : '<span class="hint">没记点了什么</span>'}</div>
         <div class="ve-line">${ci.rating ? pxStars(ci.rating) : '<span class="hint">未评分</span>'}${ci.taste || ci.look || ci.value ? `<span class="hint ve-sub">口味 ${ci.taste || '-'} · 颜值 ${ci.look || '-'} · 性价比 ${ci.value || '-'}</span>` : ''}</div>
-        ${ci.note ? `<div class="note ve-note">“${esc(ci.note)}”</div>` : ''}
+        ${ci.note ? `<div class="note ve-note" data-no-i18n>“${esc(ci.note)}”</div>` : ''}
         <div class="ve-foot">${ci.formStatus === 'sent' ? '<span class="hint">📨 已提交表单</span>' : '<span></span>'}<button class="edit" data-edit="${ci.id}">${ci.rating || ci.note || ci.drink ? '编辑' : '＋ 补充评分/心得'}</button></div></div>
         ${ci.photo ? `<img class="ve-photo" src="${ci.photo}" alt="" loading="lazy">` : ''}</div>`; }).join('') + '</div>'; }).join('');
   app.onclick = e => {
@@ -1684,6 +1685,13 @@ render();
 if (window.Idle) setTimeout(idleAwayTry, 1200);
 // quietly fetch location if already permitted (for distances), never prompt on load
 if (navigator.permissions) navigator.permissions.query({name: 'geolocation'}).then(p => { if (p.state === 'granted') locate().then(() => render()); }).catch(() => {});
+if (window.I18N) {
+  window.addEventListener('scc:lang', () => {
+    // Street labels on the 3D map are canvas textures; rebuild the map in the new language.
+    if (app.dataset.view === 'map') { const y = window.scrollY; render(); window.scrollTo(0, y); }
+  });
+  I18N.refresh();
+}
 if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 window.__mcc = {storyCtx, idleCtx, regionId: id => regionOf(id).r.id, stamina, today, xp: () => totalXP(), badges: () => BADGES.filter(b => b.test(stats())).map(b => b.id), get checkins() { return checkins; }, get beans() { return beans; }, get map() { return mapRef; }, get theme() { return THEME; }, coins: () => totalCoins(), collection: () => [...collection().values()], hearts: heartsOf, quests: () => dailyQuests(), questXP: () => questXP(), earned: () => earnedCoins(), level: () => levelInfo()}; // for testing
 window.__appBooted = true; document.documentElement.classList.add('booted');
